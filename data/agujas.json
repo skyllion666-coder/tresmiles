@@ -1,0 +1,12 @@
+[
+ {
+  "id": "el-puro-riglos",
+  "nombre": "El Puro",
+  "modelo": "models/aguja-el-puro-riglos.glb",
+  "x": -68577.79,
+  "z": 47293.28,
+  "base": 690.5,
+  "cima": 830.5,
+  "fuente": "Forma: nube LiDAR PNOA 2023 (IGN, CC BY 4.0), tesela 687-4692; textura: foto de Frank (Skyllion). tools/aguja_lidar.py, aguja_malla.py, aguja_blender.py"
+ }
+]

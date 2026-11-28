@@ -2,8 +2,9 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/OrbitControls.js';
 import { makeGeo, EXAG } from './geo.js?v=4';
 import { Terrain, NCALOR } from './terrain.js?v=35';
-import { crearVegetacion } from './vegetacion.js?v=9';
+import { crearVegetacion } from './vegetacion.js?v=10';
 import { crearCumbres } from './cumbres.js?v=51';
+import { crearAgujas } from './agujas.js?v=1';
 import { crearBanderines, leerHechos, guardarHechos } from './banderines.js?v=5';
 import { crearTiempo, tipoTiempo } from './tiempo.js?v=8';
 import { HeightStore } from './heights.js?v=3';
@@ -113,6 +114,7 @@ async function boot() {
   const veg = crearVegetacion({ scene, geo, meta, terrain, movil: terrain.movil });
   let reajustaRutas = null;   // se define cuando ya existen las rutas (más abajo): una zona puede cargarse antes
   const cumbres = crearCumbres({ scene, geo, terrain, movil: terrain.movil, archivosM: terrain.movil, alCargar: (r) => veg.refrescar(r), alRelieve: (z) => reajustaRutas?.(z), fijo: () => S.active });
+  const agujas = crearAgujas({ scene, veg });   // agujas de roca a escala real con modelo 3D (El Puro de Riglos): el relieve no puede dibujarlas
   // paquete de zona a máxima calidad (js/paquete.js; de momento con ?paquete=<cumbre>, p. ej. ?paquete=balaitus)
   // — paquetes de zona a máxima calidad (js/paquete.js): en la app, los descargados en «Mis zonas» (window.TresmilesApp) o los que lleve dentro
   //   (data/paquetes/instalados.json, apps de prueba); en la web, solo con ?paquete=<id>. Se activa el de la zona que se mira (a menos de 3 km de su recuadro)
@@ -2365,7 +2367,7 @@ async function boot() {
     camera.updateMatrixWorld();
     sky.position.copy(camera.position); estrellas.position.copy(camera.position);   // la cúpula del cielo acompaña a la cámara (con el mapa grande, parte quedaba más allá del plano lejano)
     { const m = estrellas.material, ob = S.noche ? 0.85 * (1 - tiempo.cubierto) : 0; m.opacity += (ob - m.opacity) * Math.min(1, dt * 0.8); estrellas.visible = m.opacity > 0.01; }
-    terrain.update(camera); cumbres.update(camera); paquete?.update(camera, controls.target); veg.update(camera); banderines.update(camera, now / 1000);
+    terrain.update(camera); cumbres.update(camera); agujas.update(camera); paquete?.update(camera, controls.target); veg.update(camera); banderines.update(camera, now / 1000);
     clouds.update(dt, camera, !reduced && !S.claro);
     tiempo.update(dt, camera, renderer.domElement.height);
     updatePins();
@@ -2388,7 +2390,7 @@ async function boot() {
   requestAnimationFrame(frame);
   await window.Carga?.fin();   // el 100 % se ve un instante antes de abrir el mapa
   document.body.classList.remove('is-loading');
-  window.tresmiles = { plano, tiempo, scene, geo, veg, cumbres, nombrePico, puntoDelRelieve, openPeak, startExplore, goHome, camera, controls, terrain, S, peaks, flyTo, closeFicha, aves, fauna, lagos, sonido, rutas, panorama };
+  window.tresmiles = { plano, tiempo, scene, geo, veg, cumbres, agujas, nombrePico, puntoDelRelieve, openPeak, startExplore, goHome, camera, controls, terrain, S, peaks, flyTo, closeFicha, aves, fauna, lagos, sonido, rutas, panorama };
 }
 
 boot().catch((err) => {

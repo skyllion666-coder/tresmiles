@@ -1040,14 +1040,14 @@
   "nombre": "Mallos de Riglos",
   "detalle": "Todos los mallos de Riglos (Pisón, Puro, Firé, Visera, Colorado, Pared de los Buitres, Tornillo…), el pueblo y el Gállego. Relieve LiDAR de 1 m y ortofoto de 25 cm",
   "mb": 199,
-  "version": 1,
+  "version": 2,
   "caja": [
    -71000.0,
    45000.0,
    -65000.0,
    51000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mallo-pison-1/mallo-pison.zip",
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mallo-pison-2/mallo-pison.zip",
   "nombreFijo": true
  },
  {
