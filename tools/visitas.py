@@ -23,7 +23,8 @@ TRAMOS = ['1', '2', '3-5', '6-10', '11-20', '21+']
 
 
 def api(ruta, **q):
-    url = f'{API}/{ruta}?' + urllib.parse.urlencode(q, doseq=True)
+    q = {k: ','.join(map(str, v)) if isinstance(v, (list, tuple)) else v for k, v in q.items()}   # la API quiere las listas separadas por comas: repitiendo el parámetro solo usaba uno
+    url = f'{API}/{ruta}?' + urllib.parse.urlencode(q)
     req = urllib.request.Request(url, headers={'Authorization': f'Bearer {CLAVE}', 'Content-Type': 'application/json'})
     for intento in range(6):   # la API limita las peticiones seguidas (429): esperar y repetir
         try: return json.load(urllib.request.urlopen(req, timeout=60))
