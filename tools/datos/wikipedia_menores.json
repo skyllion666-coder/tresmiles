@@ -386,5 +386,283 @@
   "idioma": "es",
   "titulo": "Sierra de Sevil",
   "url": "https://es.wikipedia.org/wiki/Sierra_de_Sevil"
+ },
+ "pic-palas": {
+  "texto": "El pico de Palas (Pic Palas en francés) es una cumbre pirenaica en el límite entre los valles de Tena, Ossau y Azun, con una altitud de 2.974 metros. En su cima se juntan los departamentos franceses de Altos Pirineos y Pirineos Atlánticos y la comarca aragonesa del Alto Gállego. Su forma se debe a la erosión de los glaciares: estuvo rodeado de circos glaciares, y por eso es un ejemplo de horn.",
+  "idioma": "an",
+  "titulo": "Pico de Palas",
+  "url": "https://an.wikipedia.org/wiki/Pico_de_Palas",
+  "traducido": true
+ },
+ "cap-deth-horo-de-moileres": {
+  "texto": "El Cap de Toro (en aranés Cap deth Hòro de Molières) es un pico de 2.971 metros situado en el límite entre la Ribagorza (Aragón) y el Valle de Arán, cerca de la Tuca de Mulleres.",
+  "idioma": "an",
+  "titulo": "Cap de Toro",
+  "url": "https://an.wikipedia.org/wiki/Cap_de_Toro",
+  "traducido": true
+ },
+ "pico-baliner": {
+  "texto": "La Punta Baliner (en francés Pic de la Niscoude) es un pico de 2.965 metros de la cordillera pirenaica, en el límite entre los municipios de Gistaín (Aragón) y Saint-Lary (Francia).",
+  "idioma": "an",
+  "titulo": "Punta Baliner",
+  "url": "https://an.wikipedia.org/wiki/Punta_Baliner",
+  "traducido": true
+ },
+ "pico-de-la-madera": {
+  "texto": "El pico de la Madera (en francés Pic de la Madère) es un pico de 2.843 metros de la cordillera pirenaica, en el punto donde se juntan los municipios de Gistaín y Benasque (Aragón) y Loudenvielle (Francia).",
+  "idioma": "an",
+  "titulo": "Pico de la Madera",
+  "url": "https://an.wikipedia.org/wiki/Pico_de_la_Madera",
+  "traducido": true
+ },
+ "punta-mauri": {
+  "texto": "La Punta Maury (en francés Pointe Maury) es un pico de 2.840 metros de la cordillera pirenaica, en el límite entre los municipios de Benasque (Aragón) y Loudenvielle (Francia).",
+  "idioma": "an",
+  "titulo": "Punta Maury",
+  "url": "https://an.wikipedia.org/wiki/Punta_Maury",
+  "traducido": true
+ },
+ "arriouere-ibonet": {
+  "texto": "El pico del Ibonet (en francés Pic d'Arriouère) es un pico de 2.866 metros de la cordillera pirenaica, en el límite entre los municipios de Bielsa (Aragón) y Saint-Lary (Francia). No hay que confundirlo con la Punta del Ibonet (2.645 m).",
+  "idioma": "an",
+  "titulo": "Pico de l'Ibonet",
+  "url": "https://an.wikipedia.org/wiki/Pico_de_l%27Ibonet",
+  "traducido": true
+ },
+ "pico-d-arriel-punta-dero-saldiecho": {
+  "texto": "La Punta Saliecho o Punta Saldiecho (en francés Pic d'Arriel o Pic Saget) es un pico de 2.821 metros de la cordillera pirenaica, en la frontera entre Aragón y Francia.",
+  "idioma": "an",
+  "titulo": "Punta Saliecho",
+  "url": "https://an.wikipedia.org/wiki/Punta_Saliecho",
+  "traducido": true
+ },
+ "tuca-arnau": {
+  "texto": "La Tuca Arnau es una cumbre de 2.816 m entre los valles de Vallibierna y Castanesa, en la provincia de Huesca. Está en el límite entre los municipios de Benasque y Montanuy y forma parte del Parque Natural Posets-Maladeta.",
+  "idioma": "an",
+  "titulo": "Tuca Arnau",
+  "url": "https://an.wikipedia.org/wiki/Tuca_Arnau",
+  "traducido": true
+ },
+ "pic-de-la-canau": {
+  "texto": "El pico de la Canal (en francés Pic de la Canau) es un pico de 2.768 metros de la cordillera pirenaica, en el límite entre los municipios de Bielsa (Aragón) y Gèdre (Francia).",
+  "idioma": "an",
+  "titulo": "Pico de la Canal",
+  "url": "https://an.wikipedia.org/wiki/Pico_de_la_Canal",
+  "traducido": true
+ },
+ "pena-de-otal": {
+  "texto": "La Peña de Otal, pico de Otal o Arañonera es una montaña de 2.701 metros de la provincia de Huesca. Está en la sierra de Tendeñera y es su última cima importante por el este. Junto a esta montaña está el sistema Arañonera, una de las simas con más desnivel de España.",
+  "idioma": "an",
+  "titulo": "Penya d'Otal",
+  "url": "https://an.wikipedia.org/wiki/Penya_d%27Otal",
+  "traducido": true
+ },
+ "tuca-blanca-de-pomero": {
+  "texto": "La Tuca Blanca de Pomero o Tuqueta Blanca es un pico de 2.696 metros en el límite entre la Ribagorza (Aragón) y el Valle de Arán.",
+  "idioma": "an",
+  "titulo": "Tuca Blanca d'el Pomero",
+  "url": "https://an.wikipedia.org/wiki/Tuca_Blanca_d%27el_Pomero",
+  "traducido": true
+ },
+ "soum-blanc-des-especieres": {
+  "texto": "El Soum Blanc des Espécières es un pico de 2.682 metros de la cordillera pirenaica, en el límite entre los municipios de Torla (Aragón) y Gavarnie (Francia).",
+  "idioma": "an",
+  "titulo": "Soum Blanc des Espécières",
+  "url": "https://an.wikipedia.org/wiki/Soum_Blanc_des_Esp%C3%A9ci%C3%A8res",
+  "traducido": true
+ },
+ "pic-de-lourdes": {
+  "texto": "El pico de Lourdes (en francés Pic de Lourdes) es un pico de 2.647 metros de la cordillera pirenaica, en el límite entre los municipios de Torla (Aragón) y Gavarnie (Francia).",
+  "idioma": "an",
+  "titulo": "Pico de Lourdes",
+  "url": "https://an.wikipedia.org/wiki/Pico_de_Lourdes",
+  "traducido": true
+ },
+ "punta-d-ordizeto-tres-buegas": {
+  "texto": "El pico de Urdiceto o de las Tres Huegas (en francés Pic d'Ourdissetou) es un pico de 2.596 metros de la cordillera pirenaica, en el punto donde se juntan los municipios de Bielsa y Gistaín (Aragón) y Saint-Lary (Francia).",
+  "idioma": "an",
+  "titulo": "Pico d'Ordiceto",
+  "url": "https://an.wikipedia.org/wiki/Pico_d%27Ordiceto",
+  "traducido": true
+ },
+ "pena-roya": {
+  "texto": "La Peña Roya o Punta Facera es una montaña de 2.578 metros de la provincia de Huesca. Está en la sierra de Tendeñera y es su última cima importante hacia el oeste.",
+  "idioma": "an",
+  "titulo": "Penya Roya (sierra Tendennera)",
+  "url": "https://an.wikipedia.org/wiki/Penya_Roya_(sierra_Tendennera)",
+  "traducido": true
+ },
+ "corona-del-mallo": {
+  "texto": "La Corona del Mallo, también conocida como Punta Peña Blanca por ser el punto más alto de la Peña Blanca Alta, es una montaña de la sierra de la Partacua, en el valle de Tena (Alto Gállego). Tiene 2.535 metros y es la primera cima importante de la Partacua desde su extremo oriental, en la garganta de Santa Elena.",
+  "idioma": "an",
+  "titulo": "Corona de ro Mallo",
+  "url": "https://an.wikipedia.org/wiki/Corona_de_ro_Mallo",
+  "traducido": true
+ },
+ "punta-aguerri": {
+  "texto": "La Punta Agüerri, también conocida como Cima Negra, es una cumbre de 2.447 m del Pirineo occidental. Está en el valle de Hecho, en la Jacetania, al oeste del Bisaurín. No hay que confundirla con la Peña Agüerri (2.283 m).",
+  "idioma": "an",
+  "titulo": "Punta Agüerri",
+  "url": "https://an.wikipedia.org/wiki/Punta_Ag%C3%BCerri",
+  "traducido": true
+ },
+ "pena-forca": {
+  "texto": "La Peña Forca es una cumbre pirenaica en el límite entre los valles de Ansó y Hecho, de 2.391 m. Forma parte de las sierras interiores del Pirineo y es un sinclinal colgado. En su cima hay un vértice geodésico.",
+  "idioma": "an",
+  "titulo": "Penya Forca",
+  "url": "https://an.wikipedia.org/wiki/Penya_Forca",
+  "traducido": true
+ },
+ "acherito": {
+  "texto": "El Mallo Acherito (en francés Pic de l'Acherito o Chourique) es una montaña del Pirineo aragonés occidental, en la provincia de Huesca. Es una de las cimas de la divisoria entre los valles de Zuriza y Aspe.",
+  "idioma": "an",
+  "titulo": "Mallo Acherito",
+  "url": "https://an.wikipedia.org/wiki/Mallo_Acherito",
+  "traducido": true
+ },
+ "petrechema": {
+  "texto": "La Petrechema (en francés Pétragème) es una cumbre pirenaica del valle de Ansó, en la Jacetania, en la frontera con Francia. Tiene 2.371 metros de altitud.",
+  "idioma": "an",
+  "titulo": "Petrachema",
+  "url": "https://an.wikipedia.org/wiki/Petrachema",
+  "traducido": true
+ },
+ "ginebral-de-gamueta": {
+  "texto": "El Chinebral de Gamueta es una montaña del valle de Ansó de 2.329 metros. En el mismo circo están también la Foya de Gamueta (2.308 m), la Gorreta de los Gabachos (2.272 m), que a veces ansotanos y roncaleses confunden con el Chinebral por estar muy cerca una de otra, el Mallo Gorreta (2.266 m), el Anzotiello (2.214 m) y el Mallo Paco Gamueta (1.994 m).",
+  "idioma": "an",
+  "titulo": "Chinebral de Gamueta",
+  "url": "https://an.wikipedia.org/wiki/Chinebral_de_Gamueta",
+  "traducido": true
+ },
+ "mallo-gorreta": {
+  "texto": "El Mallo Gorreta es una montaña del valle de Ansó de 2.266 metros. Comparte circo con el Chinebral de Gamueta (2.329 m), la Foya de Gamueta (2.308 m), la Gorreta de los Gabachos (2.272 m), el Anzotiello (2.214 m) y el Mallo Paco Gamueta (1.994 m).",
+  "idioma": "an",
+  "titulo": "Mallo Gorreta",
+  "url": "https://an.wikipedia.org/wiki/Mallo_Gorreta",
+  "traducido": true
+ },
+ "punta-acue": {
+  "texto": "La Punta Acué o pico de Acué (en francés Pic d'Espelunguère) es un pico de 2.258 metros de la cordillera pirenaica, en la frontera entre Aragón y Francia. Forma una cima doble con la Punta Gabedallo (2.245 m).",
+  "idioma": "an",
+  "titulo": "Punta Acué",
+  "url": "https://an.wikipedia.org/wiki/Punta_Acu%C3%A9",
+  "traducido": true
+ },
+ "la-zapatilla": {
+  "texto": "La Zapatilla es un pico del Pirineo aragonés de 2.225 m, en el límite entre los municipios de Aísa y Ansó y del Parque Natural de los Valles Occidentales. Por su forma curiosa es uno de los picos más reconocibles de la estación de Candanchú. Es una losa de caliza inclinada unos 40° y partida en dos por un muro vertical: la parte de abajo se llama «tacón» y la de arriba «suela», con unos 200 m de desnivel entre ellas y no más de 100 m de anchura. Su tubo, de 35°, es conocido entre los esquiadores expertos.",
+  "idioma": "an",
+  "titulo": "A Zapatilla",
+  "url": "https://an.wikipedia.org/wiki/A_Zapatilla",
+  "traducido": true
+ },
+ "labata": {
+  "texto": "El pico Labata es un pico del Pirineo aragonés de 2.219 m. Forma una de las paredes del circo de Aspe y está en el municipio de Ansó. No hay que confundirlo con el Puntal de Labata (2.409 m).",
+  "idioma": "an",
+  "titulo": "Pico Labata",
+  "url": "https://an.wikipedia.org/wiki/Pico_Labata",
+  "traducido": true
+ },
+ "el-mandilar": {
+  "texto": "El Mandilar, también llamado Cerro Cuartalé, es una montaña de 2.211 metros de la provincia de Huesca. Está en la sierra de Tendeñera y en sus laderas están las pistas de la estación de esquí de Panticosa.",
+  "idioma": "an",
+  "titulo": "Mandilar",
+  "url": "https://an.wikipedia.org/wiki/Mandilar",
+  "traducido": true
+ },
+ "arralla-de-las-foyas": {
+  "texto": "La Punta de Arralla (en francés Pic de Larraille), también llamada pico de Larralla o Arralla de las Foyas, es un pico de 2.145 metros de la cordillera pirenaica, en la frontera entre Aragón y Francia.",
+  "idioma": "an",
+  "titulo": "Punta d'Arralla",
+  "url": "https://an.wikipedia.org/wiki/Punta_d%27Arralla",
+  "traducido": true
+ },
+ "paquiza-linzola": {
+  "texto": "La Paquiza de Linzola es una montaña de 2.104 m del Pirineo occidental. Separa los valles de Zuriza y Belagua y está cerca del límite entre Huesca y Navarra.",
+  "idioma": "an",
+  "titulo": "Paquiza Linzola",
+  "url": "https://an.wikipedia.org/wiki/Paquiza_Linzola",
+  "traducido": true
+ },
+ "sestrals": {
+  "texto": "Las Sestrales son tres puntas de la cresta que va de norte a sur separando el valle de Añisclo del de Puértolas, y forman parte del límite del Parque Nacional de Ordesa y Monte Perdido. La Sestral del Reguero o Garrot Campana (1.958 m) es la más septentrional; la Sestral Alta (2.101 m) es la más alta del conjunto, aunque su forma, más redondeada, hace que se confunda a menudo; y la Sestral Baja (2.074 m) es la más meridional, antes de la Brecha de los Aires. En sus paredes la roca se rompe a menudo por el hielo (gelifracción) y los trozos se acumulan al pie formando canchales.",
+  "idioma": "an",
+  "titulo": "Sestrals",
+  "url": "https://an.wikipedia.org/wiki/Sestrals",
+  "traducido": true
+ },
+ "pena-surta": {
+  "texto": "El Tozal de Surta o Peña Surta es un monte de 1.348 metros del municipio de Aínsa-Sobrarbe, en la sierra de Vallés, sobre el pueblo de Sasa de Surta.",
+  "idioma": "an",
+  "titulo": "Tozal de Surta",
+  "url": "https://an.wikipedia.org/wiki/Tozal_de_Surta",
+  "traducido": true
+ },
+ "pointe-de-la-defaite": {
+  "texto": "La Punta de la Derrota (en francés Pointe de la Défaite) es una cumbre de los Pirineos en la frontera entre los Altos Pirineos y la provincia de Huesca, en el macizo del Balaitús. Según la fuente, mide 2.903 o 2.878 metros.",
+  "idioma": "fr",
+  "titulo": "Pointe de la Défaite",
+  "url": "https://fr.wikipedia.org/wiki/Pointe_de_la_D%C3%A9faite",
+  "traducido": true
+ },
+ "pena-sabocos": {
+  "texto": "La Peña Sabocos, o simplemente Sabocos, es una montaña de 2.757 metros de la provincia de Huesca, en la parte occidental de la sierra de Tendeñera.",
+  "idioma": "ca",
+  "titulo": "Penya Sabocos",
+  "url": "https://ca.wikipedia.org/wiki/Penya_Sabocos",
+  "traducido": true
+ },
+ "vertice-de-anayet": {
+  "texto": "El Anayet es un antiguo volcán de los Pirineos. Está en el norte de Aragón, casi en la frontera con Francia, no lejos del volcán del Midi d'Ossau.",
+  "idioma": "es",
+  "titulo": "Anayet",
+  "url": "https://es.wikipedia.org/wiki/Anayet"
+ },
+ "punta-bisaurin": {
+  "texto": "El Bisaurín es una cumbre de 2.670 m, destacada en el Pirineo occidental. Está en la divisoria entre los valles de Hecho y de Aragüés o Lizara. Su ascensión tiene pocas dificultades técnicas, y por eso es muy popular entre los montañeros aficionados.",
+  "idioma": "es",
+  "titulo": "Bisaurín",
+  "url": "https://es.wikipedia.org/wiki/Bisaur%C3%ADn"
+ },
+ "pico-de-aspe": {
+  "texto": "El pico Aspe, o pico de la Garganta de Aísa, es un pico de los Pirineos en la provincia de Huesca, entre la zona del Somport, la cabecera del valle de Aísa y el valle de Aspe, con 2.645 m de altitud. A sus pies nacen el río Aspe y el río Estarrún.",
+  "idioma": "es",
+  "titulo": "Pico Aspe",
+  "url": "https://es.wikipedia.org/wiki/Pico_Aspe"
+ },
+ "mesa-de-los-tres-reyes": {
+  "texto": "La Mesa de los Tres Reyes es una montaña del macizo de Larra-Belagua. En su cumbre, a 2.446 metros, se juntan la frontera entre Francia y España y el límite entre Navarra y Huesca: de ahí su nombre, porque allí confluían los antiguos reinos de Navarra y Aragón y el vizcondado de Bearne. Es el punto más alto de Navarra. Unos 360 m al sureste, ya en Francia, hay una antecima de 2.421 m que a menudo se confunde con ella. Es una montaña muy frecuentada, a la que se sube desde Linza, Belagua o Lescun.",
+  "idioma": "es",
+  "titulo": "Mesa de los Tres Reyes",
+  "url": "https://es.wikipedia.org/wiki/Mesa_de_los_Tres_Reyes"
+ },
+ "castiello-dacher": {
+  "texto": "El Castillo de Acher es una cima de 2.384 m en la zona de la Selva de Oza, en la parte occidental del Pirineo aragonés. Debe su nombre al aspecto de fortaleza que presenta por todas sus vertientes.",
+  "idioma": "es",
+  "titulo": "Castillo d'Acher",
+  "url": "https://es.wikipedia.org/wiki/Castillo_d%27Acher"
+ },
+ "pena-foratata": {
+  "texto": "La Peña Foratata o Peña Foradada es una montaña de 2.321 metros en la cabecera del valle de Tena, sobre Sallent de Gállego. Forma parte del Pirineo axial. Sin tener una altura excepcional, forma una estampa imponente frente al embalse de Lanuza, camino de Formigal, y es uno de los picos más emblemáticos del Alto Gállego.",
+  "idioma": "es",
+  "titulo": "Peña Foratata",
+  "url": "https://es.wikipedia.org/wiki/Pe%C3%B1a_Foratata"
+ },
+ "tozal-del-mallo": {
+  "texto": "El Tozal del Mallo es un pico del valle de Ordesa, en el término de Torla-Ordesa. Es la estribación sur del Mondarruego y destaca desde la entrada del valle por su impresionante cara sur, aunque su altura es discreta. Su escalada se buscó desde mediados del siglo XX: en 1954 J. Santacana llegó a la gran repisa central de la pared, llamada desde entonces Plaza de Cataluña, y en la Semana Santa de 1957 Jean Ravier, con M. Khan y otros tres franceses, abrió el primer itinerario completo de la pared.",
+  "idioma": "es",
+  "titulo": "Tozal del Mallo",
+  "url": "https://es.wikipedia.org/wiki/Tozal_del_Mallo"
+ },
+ "pena-oroel": {
+  "texto": "La Peña Oroel es un monte de 1.769 m junto a la ciudad de Jaca. No es una cumbre muy alta para esta parte de los Pirineos, pero su perfil es muy familiar en Jaca, porque se ve desde cualquier punto de la ciudad: su cumbre está, en línea recta, a solo 5,5 km del centro. En su cara sur está la ermita de la Virgen de la Cueva.",
+  "idioma": "es",
+  "titulo": "Peña Oroel",
+  "url": "https://es.wikipedia.org/wiki/Pe%C3%B1a_Oroel"
+ },
+ "punta-cuculo": {
+  "texto": "El Monte Cuculo (también escrito «Cúculo») es una cima de la sierra de San Juan de la Peña, en la Jacetania, de unos 1.550 metros de altitud.",
+  "idioma": "es",
+  "titulo": "Monte Cuculo",
+  "url": "https://es.wikipedia.org/wiki/Monte_Cuculo"
  }
 }
