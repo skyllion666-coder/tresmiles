@@ -3639,5 +3639,17 @@
   "h": 429,
   "ruta": "img/menores/pic-de-burcq.webp",
   "pie": "Del pic de Burcq o del Palo hacia Quimboa, en una postal antigua de Urdos."
+ },
+ "pena-las-onze": {
+  "archivo": "Valle de Gistain desde el Cotiella - landscape.jpg",
+  "autor": "Pierre Franco",
+  "licencia": "CC BY-SA 3.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Valle_de_Gistain_desde_el_Cotiella_-_landscape.jpg",
+  "fuente": "Wikimedia Commons",
+  "w": 640,
+  "h": 404,
+  "ruta": "img/menores/pena-las-onze.webp",
+  "pie": "El valle de Gistaín desde la Peña las Once, en el macizo del Cotiella."
  }
 }
