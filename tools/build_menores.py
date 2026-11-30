@@ -58,7 +58,7 @@ RIDS = D('tools', 'datos', 'ids_menores.json')
 fijos = json.load(open(RIDS, encoding='utf-8')) if os.path.exists(RIDS) else {}
 ids = {p['id'] for p in data['picos']} | set(fijos.values())
 # la misma cumbre con otro nombre en OSM (se queda la otra entrada): Pico de l'Aguila = Pico del Águila; Gratal = Tozal de Gratal
-DUPLICADOS = {("Pico de l'Aguila", 1611), ('Gratal', 1543), ('Table des Trois Rois', 2421), ('Achar de Forca', 2390), ('la Atalaya', 1533), ("Alto d'a Portaza", 2377)}   # 28-11: Mesa de los Tres Reyes, Peña Forca, La Atalaya, Portaza (ver NOTAS: renombres a mano en menores.json)
+DUPLICADOS = {("Pico de l'Aguila", 1611), ('Gratal', 1543), ('Table des Trois Rois', 2421), ('Achar de Forca', 2390), ('la Atalaya', 1533), ("Alto d'a Portaza", 2377), ('Turbón', 2491)}   # 30-11: el Turbón estaba dos veces (se queda «el-turbon»)   # 28-11: Mesa de los Tres Reyes, Peña Forca, La Atalaya, Portaza (ver NOTAS: renombres a mano en menores.json)
 out, vistos = [], []
 for nombre, lon, lat, alt in json.load(open(D('data', 'picos_osm.json'))):
     if not (umbral(nombre, lon, lat) <= alt < 3000 and lon0 + 0.01 < lon < lon1 - 0.01 and lat1 + 0.01 < lat < lat0 - 0.01): continue
