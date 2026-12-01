@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/OrbitControls.js';
 import { makeGeo, EXAG } from './geo.js?v=4';
-import { Terrain, NCALOR } from './terrain.js?v=35';
+import { Terrain, NCALOR } from './terrain.js?v=36';
 import { crearVegetacion } from './vegetacion.js?v=10';
 import { crearCumbres } from './cumbres.js?v=51';
 import { crearAgujas } from './agujas.js?v=2';
@@ -28,7 +28,7 @@ import { zonasWebPosible, listaWeb, bajaWeb, abreArchivoWeb, borraWeb, fuenteWeb
 import { crearRealidad } from './realidad.js?v=33';
 import { crearSelector } from './selector.js?v=33';
 import { crearGlaciares, COLOR_EPOCA } from './glaciar.js?v=2';
-import { t, EN_INGLES } from './i18n.js?v=58';
+import { t, EN_INGLES } from './i18n.js?v=59';
 import { reglaTexto, reglaCampo } from './i18n_reglas.js?v=4';
 import { crearGlosario } from './glosario.js?v=6';
 import { crearEnciclopedia } from './enciclopedia.js?v=6';
@@ -1673,6 +1673,7 @@ async function boot() {
       const tx = new THREE.Texture(img); tx.colorSpace = THREE.NoColorSpace; tx.flipY = false; tx.generateMipmaps = false; tx.minFilter = THREE.LinearFilter; tx.needsUpdate = true;
       const [w, sur, e, n] = m.caja, a = geo.toXZ(w, n), c = geo.toXZ(e, sur);
       terrain.clima.uNieve.value = tx; terrain.clima.uNieveB.value.set(a.x, a.z, c.x, c.z); res(m);
+      if (m.finos?.length) terrain.nieveFina = { base, f: m.ultima, lista: new Set(m.finos) };   // trozos finos (20 m) por bloque: terrain.js los carga cerca
     };
     img.onerror = () => res(null); img.src = `${base}data/nieve/nieve.png?f=${m.ultima}`;   // la imagen cambia con la fecha (la caché no la repite)
   })).catch(() => null));
@@ -1720,6 +1721,13 @@ async function boot() {
     const d = cxNieve.getImageData(0, 0, W, H).data;
     return (lon, lat) => { const i = px(lon) - u0, j = py(lat) - v0; if (i < 0 || j < 0 || i >= W || j >= H) return null; const k = (j * W + i) * 4; return { r: d[k] / 250, visto: d[k + 1] > 127, edad: d[k + 2] }; };
   }
+  // cota de nieve de la zona por caras (tools/nieve_ahora.py: bloque del relieve de ~12 × 16 km), si se ha podido calcular; si no, ''
+  function cotaZona(p, m) {
+    const M = terrain.meta, bi = Math.floor((p.lon - M.lon0) / M.step / M.chunk) - (M.iw ?? 0), bj = Math.floor((M.lat0 - p.lat) / M.step / M.chunk), co = m.cotas?.[`${bi}_${bj}`];
+    if (!co || co['0'] == null || co['4'] == null) return '';
+    const f = (h) => Number(h).toLocaleString(EN_INGLES ? 'en' : 'es');
+    return co['0'] === co['4'] ? t('En la zona la nieve empieza hacia los {h} m en todas las caras.', { h: f(co['0']) }) : t('En la zona la nieve empieza hacia los {n} m en las caras norte y los {s} m en las sur.', { n: f(co['0']), s: f(co['4']) });
+  }
   async function pintaNieve(p) {
     const hueco = fichaBody.querySelector('.nieve-hueco'); if (!hueco || !p) return;
     const m = await cargaNieve(); if (!m || S.active !== p.id) { hueco.innerHTML = ''; return; }
@@ -1731,10 +1739,11 @@ async function boot() {
     else {
       const f = vistos.reduce((a, c) => a + c.r, 0) / vistos.length, edad = Math.min(...vistos.map((c) => c.edad));
       txt = t(f > 0.5 ? 'La cumbre tiene nieve.' : f > 0.12 ? 'Hay manchas de nieve en la cumbre.' : 'La cumbre está sin nieve.') + ' ' +
-        t(edad <= 1 ? '(visto ayer u hoy)' : '(visto hace {d} días)', { d: edad });
+        (edad >= 254 ? t('(estimado: las nubes no la han dejado ver; según la cota de nieve de la zona en su cara)') : t(edad <= 1 ? '(visto ayer u hoy)' : '(visto hace {d} días)', { d: edad }));
       // desde qué altitud hay nieve alrededor (2,5 km): el 10 % más bajo de los puntos con nieve, por encima de las manchas sueltas
       const alt = zona.filter((c) => c.visto && c.r > 0.5).map((c) => geo.heightAt(c.x, c.z) / EXAG).sort((a, b) => a - b);
-      if (alt.length > 6) txt += ' ' + t('Alrededor hay nieve desde unos {h} m (en las caras norte suele bajar más).', { h: Math.round(alt[Math.floor(alt.length * 0.1)] / 50) * 50 });
+      if (cotaZona(p, m)) txt += ' ' + cotaZona(p, m);
+      else if (alt.length > 6) txt += ' ' + t('Alrededor hay nieve desde unos {h} m (en las caras norte suele bajar más).', { h: Math.round(alt[Math.floor(alt.length * 0.1)] / 50) * 50 });
       else if (f <= 0.12) txt += ' ' + t('Tampoco hay nieve alrededor.');
     }
     // espesor en la cima hoy (modelo de Open-Meteo y balance de 14 días, el mismo que el del tiempo de la ficha): el satélite ve si hay nieve, no cuánta

@@ -20,7 +20,7 @@ uniform sampler2D uCover; uniform float uRocaL; uniform vec3 uRocaT; uniform flo
 uniform sampler2D uCong; uniform vec4 uCongB; uniform float uCongK;   // conglomerado rojizo del Prepirineo (data/terrain/conglomerado.png, tools/conglomerado.py) y su recuadro en x/z
 uniform sampler2D uGran; uniform float uGranK; uniform float uGranM;   // granito escaneado en la malla fina de las cimas de granito (uGranK = 1), uGranM: su luminancia media
 uniform float uCota, uCotaK, uAcum, uMoj, uCliR; uniform vec3 uCliC;   // tiempo real (js/tiempo.js): cota de nieve en todo el mapa, nieve que cuaja y suelo mojado alrededor de la cumbre abierta
-uniform sampler2D uNieve; uniform vec4 uNieveB; uniform float uNieveK;   // «Nieve ahora» (data/nieve, tools/nieve_ahora.py): R = fracción de nieve vista por el satélite, G = suelo visto; su recuadro en x/z; intensidad de la capa
+uniform sampler2D uNieve; uniform vec4 uNieveB; uniform float uNieveK; uniform sampler2D uNieveF; uniform float uHasNieveF;   // «Nieve ahora» (data/nieve, tools/nieve_ahora.py): R = fracción de nieve vista por el satélite, G = suelo visto; su recuadro en x/z; intensidad de la capa
 uniform sampler2D uCalor[NCALOR]; uniform vec4 uCalorB[NCALOR]; uniform float uCalorK;   // «Por dónde pasa la gente»: por zona, densidad de trazas GPS públicas de OSM y tipo de vía (data/calor), su recuadro en x/z; y la intensidad de la capa
 varying float vRoca; varying vec3 vWPos; varying vec3 vWNrm; varying vec2 vCUv;
 float h31(vec3 p){ p=fract(p*0.3183099+.1); p*=17.; return fract(p.x*p.y*p.z*(p.x+p.y+p.z)); }
@@ -148,6 +148,7 @@ if (uNieveK > .001) {
   vec2 nu = (vWPos.xz - uNieveB.xy) / (uNieveB.zw - uNieveB.xy);
   if (nu.x > 0. && nu.x < 1. && nu.y > 0. && nu.y < 1.) {
     vec2 nt = texture2D(uNieve, nu).rg;
+    if (uHasNieveF > .5) { float v = texture2D(uNieveF, vec2(vCUv.x, 1. - vCUv.y)).r; nt = vec2(min(v * 1.02, 1.), step(v, .99)); }   // cerca: el trozo fino del bloque (20 m; 255 = no visto)
     float slc = 1. - normalize(vWNrm).y;
     float sn = smoothstep(.22, .62, nt.r + (vn(vWPos * .05) - .5) * .18) * step(.5, nt.g) * (1. - .35 * smoothstep(.55, .85, slc)) * uNieveK;
     diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.92, .95, .99) * (.93 + .07 * vn(vWPos * .4)), sn * .9);
@@ -247,12 +248,12 @@ export class Terrain {
     const { chunk: CH } = this.meta, { dx, dz, ox, oz } = this.geo;
     const x0 = t.i * CH * dx - ox, z0 = t.j * CH * dz - oz;
     const mat = new THREE.MeshLambertMaterial({ color: 0x8a9488, side: THREE.DoubleSide });
-    const u = { ...this.clima, ...this.paq, uPbW: { value: 0 }, uCover: { value: null }, uHasCover: { value: 0 }, uOct: { value: this.movil ? 2 : 4 }, uBump: { value: this.movil ? 0 : 1 }, uHoles: this.holes, uGran: { value: null }, uGranK: { value: 0 }, uGranM: { value: 0.35 }, uRocaL: { value: .34 }, uRocaT: { value: new THREE.Vector3(.96, .98, 1.02) }, uOrto: { value: 0 }, uSat: { value: null }, uPb: { value: new THREE.Vector4(-1e9, -1e9, 1e9, 1e9) }, uOA: { value: new THREE.Vector3() }, uOB: { value: new THREE.Vector3(1, 1, 1) }, uOC: { value: new THREE.Vector3() } };
+    const u = { ...this.clima, ...this.paq, uPbW: { value: 0 }, uCover: { value: null }, uHasCover: { value: 0 }, uNieveF: { value: null }, uHasNieveF: { value: 0 }, uOct: { value: this.movil ? 2 : 4 }, uBump: { value: this.movil ? 0 : 1 }, uHoles: this.holes, uGran: { value: null }, uGranK: { value: 0 }, uGranM: { value: 0.35 }, uRocaL: { value: .34 }, uRocaT: { value: new THREE.Vector3(.96, .98, 1.02) }, uOrto: { value: 0 }, uSat: { value: null }, uPb: { value: new THREE.Vector4(-1e9, -1e9, 1e9, 1e9) }, uOA: { value: new THREE.Vector3() }, uOB: { value: new THREE.Vector3(1, 1, 1) }, uOC: { value: new THREE.Vector3() } };
     this._shader(mat, u);
     const c = {
       id: `${t.i - (this.meta.iw ?? 0)}_${t.j}`, t, mat, mesh: null, stride: 0, wantStride: 8,
       x0, z0, x1: x0 + CH * dx, z1: z0 + CH * dz,
-      lo: null, hi: null, hiLoading: false, u, cobTex: null, cobCarga: false,
+      lo: null, hi: null, hiLoading: false, u, cobTex: null, cobCarga: false, nfTex: null, nfCarga: false, nfKey: null,
     };
     c.loPromise = this._tex(`lo/${t.f}`).then((tex) => { c.lo = tex; if (!c.hi) { mat.map = tex; mat.color.set(0xffffff); mat.needsUpdate = true; } });
     return c;
@@ -319,6 +320,18 @@ export class Terrain {
     for (const [kk] of this.coberturas) { if (this.coberturas.size <= MAX_COBERTURA) break; this.coberturas.delete(kk); }
     return p;
   }
+  _cargaNieveFina(c, nf) {
+    const quita = () => { c.nfTex?.dispose(); c.nfTex = null; c.u.uNieveF.value = null; c.u.uHasNieveF.value = 0; };
+    c.nfKey = nf.f; if (!nf.lista.has(c.id)) { quita(); return; }   // sin trozo: en ese bloque no hay nieve (vale la imagen general)
+    c.nfCarga = true; const img = new Image(); img.crossOrigin = 'anonymous';
+    img.onload = () => {
+      c.nfCarga = false; if (c.nfKey !== nf.f) return; quita();
+      const t = new THREE.Texture(img); t.colorSpace = THREE.NoColorSpace; t.flipY = false; t.generateMipmaps = false; t.minFilter = t.magFilter = THREE.LinearFilter; t.needsUpdate = true;
+      c.nfTex = t; c.u.uNieveF.value = t; c.u.uHasNieveF.value = 1;
+    };
+    img.onerror = () => { c.nfCarga = false; quita(); };
+    img.src = `${nf.base}data/nieve/f_${c.id}.png?f=${nf.f}`;
+  }
   _cargaCobertura(c) {
     c.cobCarga = true;
     this.cobertura(c).then((a) => {
@@ -359,6 +372,10 @@ export class Terrain {
       }
       if (d < 15000 && !c.cobTex && !c.cobCarga) this._cargaCobertura(c);
       else if (d > 30000 && c.cobTex) { c.cobTex.dispose(); c.cobTex = null; c.u.uCover.value = null; c.u.uHasCover.value = 0; }
+      // «Nieve ahora» fina (20 m): el trozo del bloque, solo cerca y con la capa encendida (this.nieveFina lo pone main.js: { base, f: fecha, lista: Set de bloques })
+      const nf = this.nieveFina;
+      if (nf && this.clima.uNieveK.value > 0.001 && d < 15000) { if (c.nfKey !== nf.f && !c.nfCarga) this._cargaNieveFina(c, nf); }
+      else if (d > 30000 && c.nfTex) { c.nfTex.dispose(); c.nfTex = null; c.nfKey = null; c.u.uNieveF.value = null; c.u.uHasNieveF.value = 0; }
     }
     // pide las alturas que faltan, las más cercanas primero
     faltan.sort((a, b) => a.dist - b.dist);
