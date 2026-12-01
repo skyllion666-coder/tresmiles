@@ -28,7 +28,7 @@ import { zonasWebPosible, listaWeb, bajaWeb, abreArchivoWeb, borraWeb, fuenteWeb
 import { crearRealidad } from './realidad.js?v=33';
 import { crearSelector } from './selector.js?v=33';
 import { crearGlaciares, COLOR_EPOCA } from './glaciar.js?v=2';
-import { t, EN_INGLES } from './i18n.js?v=59';
+import { t, EN_INGLES } from './i18n.js?v=60';
 import { reglaTexto, reglaCampo } from './i18n_reglas.js?v=4';
 import { crearGlosario } from './glosario.js?v=6';
 import { crearEnciclopedia } from './enciclopedia.js?v=6';
@@ -1726,6 +1726,10 @@ async function boot() {
     const M = terrain.meta, bi = Math.floor((p.lon - M.lon0) / M.step / M.chunk) - (M.iw ?? 0), bj = Math.floor((M.lat0 - p.lat) / M.step / M.chunk), co = m.cotas?.[`${bi}_${bj}`];
     if (!co || co['0'] == null || co['4'] == null) return '';
     const f = (h) => Number(h).toLocaleString(EN_INGLES ? 'en' : 'es');
+    // «fondo»: en esas caras la nieve llega hasta lo más bajo del bloque (el fondo de los valles): no se sabe dónde empieza, solo que es ahí o más abajo
+    const fn = co.fondo?.includes('0'), fs = co.fondo?.includes('4');
+    if (fn && fs) return t('En la zona hay nieve hasta el fondo de los valles (unos {h} m) en todas las caras.', { h: f(Math.min(co['0'], co['4'])) });
+    if (fn) return t('En la zona hay nieve hasta el fondo de los valles (unos {n} m) en las caras norte; en las sur empieza hacia los {s} m.', { n: f(co['0']), s: f(co['4']) });
     return co['0'] === co['4'] ? t('En la zona la nieve empieza hacia los {h} m en todas las caras.', { h: f(co['0']) }) : t('En la zona la nieve empieza hacia los {n} m en las caras norte y los {s} m en las sur.', { n: f(co['0']), s: f(co['4']) });
   }
   async function pintaNieve(p) {

@@ -34,12 +34,15 @@ def api(ruta, **q):
 
 
 def caminos():
-    todos, despues = [], None
+    # todas las páginas y eventos con visitas desde octubre. NO con /paths y «after»: la API no los da ordenados por id y al pasar de página
+    # se saltaba muchos (entre ellos todos los «tresmiles-vez-…»: el contador de los que vuelven salía 0/1; arreglado el 01-12-2026).
+    # Con stats/hits, quitando en cada vuelta los ya vistos (exclude_paths), salen todos.
+    vistos = {}
     while True:
-        q = {'limit': 200, **({'after': despues} if despues else {})}
-        d = api('paths', **q); todos += d['paths']
-        if not d.get('more'): return todos
-        despues = d['paths'][-1]['id']
+        d = api('stats/hits', start='2026-10-01T00:00:00Z', end=iso(datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=1)),
+                limit=100, exclude_paths=list(vistos))
+        for h in d['hits']: vistos[h['path_id']] = {'id': h['path_id'], 'path': h['path'], 'title': h.get('title', ''), 'event': h['event']}
+        if not d.get('more') or not d['hits']: return list(vistos.values())
 
 
 def iso(d): return d.strftime('%Y-%m-%dT%H:%M:%SZ')

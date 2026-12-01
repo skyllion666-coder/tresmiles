@@ -125,17 +125,23 @@ def cotas_y_relleno():
                 fb = np.array(fb)
                 for q in range(len(bandas)):   # la banda más baja desde la que, hacia arriba, casi todo tiene nieve
                     resto = fb[q:][~np.isnan(fb[q:])]
-                    if resto.size and not np.isnan(fb[q]) and fb[q] >= 0.5 and resto.mean() >= 0.6: return float(bandas[q])
+                    if resto.size and not np.isnan(fb[q]) and fb[q] >= 0.5 and resto.mean() >= 0.6:
+                        # si es la banda más baja con datos, la nieve llega hasta el fondo de los valles: la cota está ahí o más abajo (el Balaitús, 01-12-2026)
+                        fondo[0] = bool(np.isnan(fb[:q]).all()) and bandas[q] <= piso + 100   # y cerca de lo más bajo de TODO el bloque (no solo de lo que no es bosque)
+                        return float(bandas[q])
                 return None
+            fondo = [False]; piso = np.floor(np.percentile(h, 0.5) / 100) * 100
             general = cota(libre)
             if general is None: continue
-            k0 = f"{i - M.get('iw', 0)}_{j}"; cotas[k0] = {'todas': general}
+            k0 = f"{i - M.get('iw', 0)}_{j}"; cotas[k0] = {'todas': general}; fg = fondo[0]; abajo = ['todas'] if fg else []
             for o in range(8):
-                co = cota(libre & (a == o)); co = general if co is None else co; cotas[k0][o] = co
+                fondo[0] = fg; co = cota(libre & (a == o)); fondo[0] = fg if co is None else fondo[0]; co = general if co is None else co; cotas[k0][o] = co
+                if fondo[0]: abajo.append(o)
                 sobre = (a == o) & (h >= co + 50)
                 hueco = ~vi & (a == o); bosque = vi & (cl == 1) & (fr < 125) & sobre
                 fr[hueco] = np.where(h[hueco] >= co, 200, 0); vi[hueco] = True; est[sl][hueco] = True
                 fr[bosque] = 150; est[sl][bosque] = True
+            if abajo: cotas[k0]['fondo'] = abajo   # caras en las que la nieve llega hasta lo más bajo del bloque
     print('relleno por cota de nieve:', f'{est.mean():.1%}', 'de la rejilla;', len(cotas), 'bloques con cota')
     return est, cotas
 estimado, cotas = cotas_y_relleno()
@@ -165,7 +171,7 @@ for u in usadas: pordia[u['fecha']] = pordia.get(u['fecha'], 0) + u['px']
 principal = max(pordia, key=pordia.get)
 json.dump({'fecha': principal, 'ultima': fechas[-1], 'desde': fechas[0], 'visto': round(float(visto.mean()) * 100, 1),
            'caja': [round(oeste, 7), round(sur, 7), round(este, 7), round(norte, 7)], 'ancho': W, 'alto': H,
-           'escenas': usadas, 'finos': finos, 'estimado': round(float(estimado.mean()) * 100, 1), 'cotas': {k: {str(o): (None if v is None else int(v)) for o, v in d.items()} for k, d in cotas.items()}, 'fuente': 'Copernicus Sentinel-2 (ESA), procesado por Tresmiles'},
+           'escenas': usadas, 'finos': finos, 'estimado': round(float(estimado.mean()) * 100, 1), 'cotas': {k: {str(o): ([str(x) for x in v] if o == 'fondo' else None if v is None else int(v)) for o, v in d.items()} for k, d in cotas.items()}, 'fuente': 'Copernicus Sentinel-2 (ESA), procesado por Tresmiles'},
           open(os.path.join(OUT, 'nieve.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 print('nieve', f'{(frac * visto).sum() / visto.sum():.1%}', 'del suelo visto;', 'visto', f'{visto.mean():.1%}', fechas[0], '→', fechas[-1],
       os.path.getsize(os.path.join(OUT, 'nieve.png')) // 1024, 'KB')
