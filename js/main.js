@@ -28,7 +28,7 @@ import { zonasWebPosible, listaWeb, bajaWeb, abreArchivoWeb, borraWeb, fuenteWeb
 import { crearRealidad } from './realidad.js?v=33';
 import { crearSelector } from './selector.js?v=33';
 import { crearGlaciares, COLOR_EPOCA } from './glaciar.js?v=2';
-import { t, EN_INGLES } from './i18n.js?v=57';
+import { t, EN_INGLES } from './i18n.js?v=58';
 import { reglaTexto, reglaCampo } from './i18n_reglas.js?v=4';
 import { crearGlosario } from './glosario.js?v=6';
 import { crearEnciclopedia } from './enciclopedia.js?v=6';
@@ -831,6 +831,7 @@ async function boot() {
       try {
         const [r, rn] = await Promise.all([fetch(u), fetch(un).catch(() => null)]); if (!r.ok) throw new Error(r.status);
         m = { t: Date.now(), d: await r.json(), n: rn?.ok ? await rn.json().catch(() => null) : null }; meteoCache.set(p.id, m);
+        if (m.n) pintaNieve(p);   // «Nieve ahora» añade el espesor del modelo
       }
       catch { if (fichaBody.contains(caja)) caja.innerHTML = `<p class="ruta-credito">${t('No se ha podido cargar la previsión (hace falta conexión).')}</p>`; aplicaTiempo(p, null); return; }
     }
@@ -1736,6 +1737,9 @@ async function boot() {
       if (alt.length > 6) txt += ' ' + t('Alrededor hay nieve desde unos {h} m (en las caras norte suele bajar más).', { h: Math.round(alt[Math.floor(alt.length * 0.1)] / 50) * 50 });
       else if (f <= 0.12) txt += ' ' + t('Tampoco hay nieve alrededor.');
     }
+    // espesor en la cima hoy (modelo de Open-Meteo y balance de 14 días, el mismo que el del tiempo de la ficha): el satélite ve si hay nieve, no cuánta
+    const mt = meteoCache.get(p.id), cm = mt?.n ? nieveSuelo(mt.n, new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' })) : null;
+    if (cm != null) txt += ' ' + (cm >= 3 ? t('Espesor calculado en la cima: unos {c} cm (modelo meteorológico, orientativo: el viento la acumula en unos sitios y la barre en otros).', { c: cm < 20 ? Math.round(cm) : Math.round(cm / 5) * 5 }) : t('El modelo meteorológico no calcula nieve acumulada en la cima.'));
     // por la ruta: el primer punto de la subida con nieve
     const ruta = rutasDe(p.id)[0]?.ruta?.puntos;
     if (ruta?.length && vistos.length) {
