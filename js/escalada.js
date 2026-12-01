@@ -1,4 +1,4 @@
-// Escaladores en las paredes de escalada (Mallos de Riglos y Vadiello): cordadas de dos que suben largo a largo (el primero trepa
+// Escaladores en las paredes de escalada (Mallos de Riglos y Vadiello a mano; las demás zonas, con tools/escalada_paredes.py): cordadas de dos que suben largo a largo (el primero trepa
 // y va pasando la cuerda por los seguros mientras el segundo le asegura; luego el primero monta la reunión y sube el segundo) y al llegar arriba bajan
 // en rápel a saltos (o andando, si la vía se baja así). Datos: data/escalada.json (vía, mallo, cara de la pared y descenso).
 // La línea de la vía no está dibujada en ningún mapa: se busca en el relieve el tramo más vertical de la cara indicada (rumbo, ±50°) bajo la cima;
@@ -46,16 +46,18 @@ export function crearEscalada({ scene, geo, agujas }) {
     return { x: P[lo].x + (P[hi].x - P[lo].x) * t, y: P[lo].y + (P[hi].y - P[lo].y) * t, z: P[lo].z + (P[hi].z - P[lo].z) * t, ang: P[lo].ang + (P[hi].ang - P[lo].ang) * t };
   }
   function paredRelieve(v) {
-    const c = geo.summitNear(v.x, v.z, 45); let mejor = null;
-    const rumbos = []; if (v.rumbo == null) for (let r = 0; r < 360; r += 10) rumbos.push(r); else for (let r = v.rumbo - 50; r <= v.rumbo + 50; r += 5) rumbos.push(r);
+    // borde: el punto es el borde de arriba de la pared (tools/escalada_paredes.py), no la cima: se empieza 25 m por detrás y solo se tantea la cara ±15°
+    const c = v.borde ? { x: v.x - Math.sin(v.rumbo * D2R) * 25, z: v.z + Math.cos(v.rumbo * D2R) * 25 } : geo.summitNear(v.x, v.z, 45); let mejor = null;
+    const ab = v.borde ? 15 : 50, rumbos = []; if (v.rumbo == null) for (let r = 0; r < 360; r += 10) rumbos.push(r); else for (let r = v.rumbo - ab; r <= v.rumbo + ab; r += 5) rumbos.push(r);
+    const EMP = v.borde ? 1.25 : 1.43, SIG = v.borde ? 0.75 : 0.84;   // pendiente para empezar y para seguir (alturas exageradas ×1,3): en las del relieve general, más tendidas (la rejilla de 30 m suaviza)
     const N = 220, h = new Float32Array(N + 1);
     for (const r of rumbos) {
       const dx = Math.sin(r * D2R), dz = -Math.cos(r * D2R);
       for (let k = 0; k <= N; k++) h[k] = geo.heightAt(c.x + dx * k * PASO, c.z + dz * k * PASO);
       // el escalón más alto de la cara: empieza con más de 55° y sigue mientras pase de 40°
       for (let i = 0; i < N; i++) {
-        if ((h[i] - h[i + 1]) / PASO < 1.43) continue;
-        let j = i; while (j < N && (h[j] - h[j + 1]) / PASO > 0.84) j++;
+        if ((h[i] - h[i + 1]) / PASO < EMP) continue;
+        let j = i; while (j < N && (h[j] - h[j + 1]) / PASO > SIG) j++;
         const caida = h[i] - h[j], nota = caida - (v.rumbo == null ? 0 : Math.abs(r - v.rumbo) * 0.4);
         if (caida > 60 && (!mejor || nota > mejor.nota)) mejor = { nota, r, i, j, dx, dz, caida, hs: Array.from(h) };
         i = j;

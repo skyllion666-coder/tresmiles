@@ -5,7 +5,7 @@ import { Terrain, NCALOR } from './terrain.js?v=35';
 import { crearVegetacion } from './vegetacion.js?v=10';
 import { crearCumbres } from './cumbres.js?v=51';
 import { crearAgujas } from './agujas.js?v=2';
-import { crearEscalada } from './escalada.js?v=1';
+import { crearEscalada } from './escalada.js?v=2';
 import { crearBanderines, leerHechos, guardarHechos } from './banderines.js?v=5';
 import { crearTiempo, tipoTiempo } from './tiempo.js?v=8';
 import { HeightStore } from './heights.js?v=3';
@@ -116,7 +116,7 @@ async function boot() {
   let reajustaRutas = null;   // se define cuando ya existen las rutas (más abajo): una zona puede cargarse antes
   const cumbres = crearCumbres({ scene, geo, terrain, movil: terrain.movil, archivosM: terrain.movil, alCargar: (r) => veg.refrescar(r), alRelieve: (z) => reajustaRutas?.(z), fijo: () => S.active });
   const agujas = crearAgujas({ scene, veg });   // agujas de roca a escala real con modelo 3D (El Puro de Riglos): el relieve no puede dibujarlas
-  const escalada = crearEscalada({ scene, geo, agujas });   // cordadas escalando y bajando en rápel en las paredes (Riglos y Vadiello)
+  const escalada = crearEscalada({ scene, geo, agujas });   // cordadas escalando y bajando en rápel en las paredes (Riglos, Vadiello, Ordesa, Rodellar, Alquézar, Olvena…)
   // paquete de zona a máxima calidad (js/paquete.js; de momento con ?paquete=<cumbre>, p. ej. ?paquete=balaitus)
   // — paquetes de zona a máxima calidad (js/paquete.js): en la app, los descargados en «Mis zonas» (window.TresmilesApp) o los que lleve dentro
   //   (data/paquetes/instalados.json, apps de prueba); en la web, solo con ?paquete=<id>. Se activa el de la zona que se mira (a menos de 3 km de su recuadro)
