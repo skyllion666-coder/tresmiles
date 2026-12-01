@@ -4,7 +4,8 @@ import { makeGeo, EXAG } from './geo.js?v=4';
 import { Terrain, NCALOR } from './terrain.js?v=35';
 import { crearVegetacion } from './vegetacion.js?v=10';
 import { crearCumbres } from './cumbres.js?v=51';
-import { crearAgujas } from './agujas.js?v=1';
+import { crearAgujas } from './agujas.js?v=2';
+import { crearEscalada } from './escalada.js?v=1';
 import { crearBanderines, leerHechos, guardarHechos } from './banderines.js?v=5';
 import { crearTiempo, tipoTiempo } from './tiempo.js?v=8';
 import { HeightStore } from './heights.js?v=3';
@@ -115,6 +116,7 @@ async function boot() {
   let reajustaRutas = null;   // se define cuando ya existen las rutas (más abajo): una zona puede cargarse antes
   const cumbres = crearCumbres({ scene, geo, terrain, movil: terrain.movil, archivosM: terrain.movil, alCargar: (r) => veg.refrescar(r), alRelieve: (z) => reajustaRutas?.(z), fijo: () => S.active });
   const agujas = crearAgujas({ scene, veg });   // agujas de roca a escala real con modelo 3D (El Puro de Riglos): el relieve no puede dibujarlas
+  const escalada = crearEscalada({ scene, geo, agujas });   // cordadas escalando y bajando en rápel en las paredes (Riglos y Vadiello)
   // paquete de zona a máxima calidad (js/paquete.js; de momento con ?paquete=<cumbre>, p. ej. ?paquete=balaitus)
   // — paquetes de zona a máxima calidad (js/paquete.js): en la app, los descargados en «Mis zonas» (window.TresmilesApp) o los que lleve dentro
   //   (data/paquetes/instalados.json, apps de prueba); en la web, solo con ?paquete=<id>. Se activa el de la zona que se mira (a menos de 3 km de su recuadro)
@@ -2372,7 +2374,7 @@ async function boot() {
     tiempo.update(dt, camera, renderer.domElement.height);
     updatePins();
     const tt = now / 1000;
-    lagos?.update(tt); aves?.update(tt); fauna?.update(tt, dt);
+    lagos?.update(tt); aves?.update(tt); fauna?.update(tt, dt); escalada.update(camera, dt);
     for (const l of Object.values(rutas)) for (const r of l) { r.update(dt); r.escalar(camera.position); }
     sendas.update(controls.target, camera); vivacs3d?.update(controls.target, camera); leyendaLineas();
     etiquetas.length = 0;
@@ -2390,7 +2392,7 @@ async function boot() {
   requestAnimationFrame(frame);
   await window.Carga?.fin();   // el 100 % se ve un instante antes de abrir el mapa
   document.body.classList.remove('is-loading');
-  window.tresmiles = { plano, tiempo, scene, geo, veg, cumbres, agujas, nombrePico, puntoDelRelieve, openPeak, startExplore, goHome, camera, controls, terrain, S, peaks, flyTo, closeFicha, aves, fauna, lagos, sonido, rutas, panorama };
+  window.tresmiles = { plano, tiempo, scene, geo, veg, cumbres, agujas, escalada, nombrePico, puntoDelRelieve, openPeak, startExplore, goHome, camera, controls, terrain, S, peaks, flyTo, closeFicha, aves, fauna, lagos, sonido, rutas, panorama };
 }
 
 boot().catch((err) => {

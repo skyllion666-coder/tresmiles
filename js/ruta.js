@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { crearMontaneroAnim as crearMontanero } from './montanero_anim.js?v=8';
+import { crearMontaneroAnim as crearMontanero } from './montanero_anim.js?v=9';
 import { t as tr } from './i18n.js?v=57';
 import { datoJson } from './datos.js?v=2';
 

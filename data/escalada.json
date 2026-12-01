@@ -1,0 +1,7 @@
+[
+{"id": "pison-seron-millan", "mallo": "mallo-pison", "nombre": "Mallo Pisón", "lat": 42.3508, "lon": -0.7286, "rumbo": 180, "descenso": "rapel", "cordadas": 2, "via": "Serón-Millán"},
+{"id": "puro-normal", "mallo": "el-puro-riglos", "nombre": "El Puro", "lat": 42.351, "lon": -0.7291, "rumbo": 160, "descenso": "rapel", "cordadas": 1, "via": "Normal", "aguja": "el-puro-riglos"},
+{"id": "visera-biceps", "mallo": "la-visera", "nombre": "La Visera", "lat": 42.35, "lon": -0.724, "rumbo": 180, "descenso": "andando", "cordadas": 1, "via": "Fiesta de los Bíceps"},
+{"id": "fire-galletas", "mallo": "el-fire", "nombre": "El Firé", "lat": 42.3533, "lon": -0.7304, "rumbo": 180, "descenso": "rapel", "cordadas": 1, "via": "Galletas"},
+{"id": "vadiello-san-jorge", "mallo": "mallo-san-jorge", "nombre": "Mallo San Jorge", "lat": 42.2443, "lon": -0.2859, "rumbo": null, "descenso": "rapel", "cordadas": 1}
+]

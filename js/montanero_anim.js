@@ -7,15 +7,15 @@ import { crearMontanero } from './montanero.js?v=8';
 // Mismo contrato que `crearMontanero`: { group, pose(fase, k, inc, c, vel, hielo), altura } (hielo > 0,5: crampones puestos, piolet en la mano y bastones guardados; si no, crampones en la mochila). Hasta que el GLB está cargado (y si falla) se ve el montañero de siempre.
 // La velocidad `vel` (m/s del montañero) elige el clip: idle → andar (≈1,2 m/s) → trotar (≈5 m/s) → correr (≈7,5 m/s), mezclados y con el ritmo del paso ajustado a la velocidad
 // para que los pies no resbalen. c = { agach, manos, cuatro, brazos, giro }: agachado (clip «agachado») y brazos abiertos del funambulista (los brazos vuelven hacia la pose de reposo en T).
-const URL_GLB = { chico: new URL('../models/montanero-anim.glb?v=3', import.meta.url).href, chica: new URL('../models/montanera-anim.glb?v=3', import.meta.url).href };   // la montañera: mismo esqueleto y clips, otro cuerpo, pelo y coleta (tools/modelos/montanero_anim.py --chica)
+const URL_GLB = { chico: new URL('../models/montanero-anim.glb?v=4', import.meta.url).href, chica: new URL('../models/montanera-anim.glb?v=4', import.meta.url).href };   // la montañera: mismo esqueleto y clips, otro cuerpo, pelo y coleta (tools/modelos/montanero_anim.py --chica)
 const carga = {};
 const cargaGLB = (tipo = 'chico') => (carga[tipo] ??= new Promise((res) => new GLTFLoader().load(`${URL_GLB[tipo]}?v=${window.WEB_V || 0}`, res, undefined, () => res(null))));
 const UP = new THREE.Vector3(0, 1, 0);
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
 const CLIPS = ['idle', 'walk', 'jog', 'sprint', 'agachado', 'agachado_quieto', 'tropiezo', 'voltereta', 'trepar', 'gatear'];
-const NOMBRE_CLIP = { Idle_Loop: 'idle', Walk_Loop: 'walk', Jog_Fwd_Loop: 'jog', Sprint_Loop: 'sprint', Crouch_Fwd_Loop: 'agachado', Crouch_Idle_Loop: 'agachado_quieto', Hit_Chest: 'tropiezo', Roll: 'voltereta', trepar: 'trepar', gatear: 'gatear' };   // nombres de los clips en el GLB
+const NOMBRE_CLIP = { Idle_Loop: 'idle', Walk_Loop: 'walk', Jog_Fwd_Loop: 'jog', Sprint_Loop: 'sprint', Crouch_Fwd_Loop: 'agachado', Crouch_Idle_Loop: 'agachado_quieto', Hit_Chest: 'tropiezo', Roll: 'voltereta', trepar: 'trepar', gatear: 'gatear', rapel: 'rapel', reunion: 'reunion', asegurar: 'asegurar' };   // nombres de los clips en el GLB
 
-function construye(gltf, { chaqueta = '#b8392e', pantalon = '#2c333b', mochila = '#d9822b', casco = '#e9e6dc', palos = 1, mochilaTipo = 'grande', chica = false } = {}) {
+function construye(gltf, { chaqueta = '#b8392e', pantalon = '#2c333b', mochila = '#d9822b', casco = '#e9e6dc', palos = 1, mochilaTipo = 'grande', chica = false, arnes = false, mochilaNo = false } = {}) {
   const root = clone(gltf.scene);
   const col = { chaqueta, pantalon, mochila, casco, mochila2: new THREE.Color(mochila).multiplyScalar(0.62), pelo: '#4b2f1c', cinta: '#f0c63e', piel: '#c99273', guante: '#22262a', bota: '#4a3626', lente: '#1d2a36', palo: '#aeb4bb', negro: '#1a1b1d' };   // colores en sRGB, como en el montañero de siempre
   root.traverse((o) => {
@@ -27,14 +27,16 @@ function construye(gltf, { chaqueta = '#b8392e', pantalon = '#2c333b', mochila =
   const nodo = (n) => root.getObjectByName(n);
   for (const n of ['Mochila_grande', 'Mochila_media', 'Mochila_pequena']) { const o = nodo(n); if (o) o.visible = n === tapa; }
   const t = nodo('Mochila_tapa'); if (t) t.visible = tapa === 'Mochila_grande';
+  for (const n of ['Arnes', 'Arnes_L', 'Arnes_R']) { const o = nodo(n); if (o) o.visible = arnes; }   // arnés de escalada (js/escalada.js)
   // crampones: recogidos en la espalda de la mochila (Crampones_<tipo>) o puestos en las botas (Crampon_L/R_*), según `hielo` (0-1; se cambian al pasar de 0,5)
   const enMochila = ['', '_correas'].map((x) => nodo(`Crampones_${mochilaTipo}${x}`)).filter(Boolean);
   for (const n of ['grande', 'media', 'pequena']) if (n !== mochilaTipo) for (const x of ['', '_correas']) { const o = nodo(`Crampones_${n}${x}`); if (o) o.visible = false; }
   const enBotas = ['L', 'R'].flatMap((l) => ['punta', 'talon', 'correas'].map((x) => nodo(`Crampon_${l}_${x}`))).filter(Boolean);
   const piolet = ['Piolet', 'Piolet_cabeza', 'Piolet_punta'].map(nodo).filter(Boolean);   // en el hielo: crampones puestos, bastones guardados y piolet en la mano
   let conHielo = null;
-  const ponCrampones = (si) => { if (si === conHielo) return; conHielo = si; for (const o of piolet) o.visible = si; for (const o of enMochila) o.visible = !si; for (const o of enBotas) o.visible = si; };
+  const ponCrampones = (si) => { if (si === conHielo) return; conHielo = si; for (const o of piolet) o.visible = si; for (const o of enMochila) o.visible = !si && !o.userData.fuera; for (const o of enBotas) o.visible = si; };
   ponCrampones(false);
+  if (mochilaNo) for (const o of [...['Mochila_grande', 'Mochila_media', 'Mochila_pequena', 'Mochila_tapa'].map(nodo), ...enMochila]) if (o) { o.visible = false; o.userData.fuera = true; }   // escaladores: sin mochila ni crampones
   for (const l of ['R', 'L']) for (const s of ['', '_mango', '_punta']) { const o = nodo(`Baston_${l}${s}`); if (o) o.visible = false; }   // los bastones del GLB van rígidos a la mano: se dibujan aparte para clavarlos en el suelo
   const matPalo = new THREE.MeshStandardMaterial({ color: col.palo, roughness: 0.35, metalness: 0.4 }), matNegro = new THREE.MeshStandardMaterial({ color: col.negro, roughness: 0.8 });
   const LB = 1.12;   // largo del bastón (m)
@@ -147,7 +149,32 @@ function construye(gltf, { chaqueta = '#b8392e', pantalon = '#2c333b', mochila =
     }
     return gt ? (0.9 - 0.3 * a) * (1 - gt) + 0.56 * gt : 0.9 - 0.3 * a - 0.1 * mn;   // altura de la cintura (para la cuerda)
   }
-  return { root, pose, evento };
+  // escalada con cuerda (js/escalada.js): un solo clip a la vez, con un fundido corto; en «trepar» y «rapel» la fase (0-1) la pone quien llama, para que
+  // las manos y los pies vayan con el avance real por la pared; los demás («asegurar», «reunion», «idle») corren solos. lean: giro hacia la pared (rad).
+  const wE = {}, ESC_CLIPS = ['trepar', 'rapel', 'reunion', 'asegurar', 'idle'];
+  function escala(modo, fase = null, lean = 0) {
+    const ahora = performance.now(), dt = clamp((ahora - ultimo) / 1000, 0.001, 0.1); ultimo = ahora;
+    for (const n of CLIPS) if (!ESC_CLIPS.includes(n) && acc[n]) acc[n].setEffectiveWeight(0);
+    for (const n of ESC_CLIPS) {
+      const ac = acc[n]; if (!ac) continue;
+      wE[n] = (wE[n] ?? 0) + ((n === modo ? 1 : 0) - (wE[n] ?? 0)) * Math.min(1, dt * 7);
+      ac.setEffectiveWeight(wE[n]);
+      if (n === modo && fase != null) { ac.setEffectiveTimeScale(0); ac.time = (((fase % 1) + 1) % 1) * ac.getClip().duration; } else ac.setEffectiveTimeScale(1);
+    }
+    mixer.update(dt);
+    for (const l of ['R', 'L']) bastones[l].visible = false;
+    root.rotation.set(lean, 0, 0); root.updateMatrixWorld(true);
+  }
+  const huesoArnes = caderas;
+  const puntos = (arnes, manoI, manoD) => { huesoArnes?.getWorldPosition(arnes); mano.L?.getWorldPosition(manoI); mano.R?.getWorldPosition(manoD); };   // para la cuerda
+  return { root, pose, evento, escala, puntos };
+}
+
+// escalador para js/escalada.js: sin el montañero de repuesto (hasta que carga el GLB no se ve nada) y con arnés
+export function crearEscalador(opts = {}) {
+  const group = new THREE.Group(); let e = null;
+  cargaGLB(opts.chica ? 'chica' : 'chico').then((g) => { if (!g) return; e = construye(g, { ...opts, arnes: true }); group.add(e.root); });
+  return { group, get listo() { return !!e; }, escala: (m, f, l) => e?.escala(m, f, l), puntos: (a, b, c) => e?.puntos(a, b, c) };
 }
 
 export function crearMontaneroAnim(opts = {}) {

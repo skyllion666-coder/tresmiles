@@ -37,6 +37,12 @@ for nombre in trepar.CLIPS:   # «trepar» (pared) y «gatear» (crestas y pasos
     for fc in list(tr.fcurves):
         dp = fc.data_path; hueso = dp.split('"')[1] if '"' in dp else ''
         if 'f_' in hueso or 'thumb' in hueso or dp.endswith('scale') or (dp.endswith('location') and hueso not in ('root', 'DEF-hips')): tr.fcurves.remove(fc)
+import cuerda   # escalada con cuerda: «rapel», «asegurar» (de pie) y «reunion» (colgado en la pared) (tools/modelos/cuerda.py, js/escalada.js)
+for nombre in cuerda.CLIPS:
+    tr = cuerda.hacer(arm, nombre)
+    for fc in list(tr.fcurves):
+        dp = fc.data_path; hueso = dp.split('"')[1] if '"' in dp else ''
+        if 'f_' in hueso or 'thumb' in hueso or dp.endswith('scale') or (dp.endswith('location') and hueso not in ('root', 'DEF-hips')): tr.fcurves.remove(fc)
 walk = bpy.data.actions['walk']; arm.animation_data_create(); arm.animation_data.action = walk
 def mat(nombre, col, rough=0.8, metal=0.0):
     m = bpy.data.materials.new(nombre); m.use_nodes = True; m.diffuse_color = (*col, 1)
@@ -211,6 +217,17 @@ bm = bmesh.new(); suma(bm, caja(0.026, 0.2, 0.024, 0), T(0, 0.0, 0)); suma(bm, c
 pico = bmesh.new(); bmesh.ops.create_cone(pico, cap_ends=True, segments=6, radius1=0.002, radius2=0.012, depth=0.16); suma(bm, pico, T(0, -0.16, -0.035) @ Matrix.Rotation(-math.pi / 2 - 0.5, 4, 'X'))   # pica curvada hacia abajo
 pieza('Piolet_cabeza', bm, M_METAL, 'DEF-hand.R', mundo @ T(0, 0, LP / 2 + 0.012), True)
 bm = bmesh.new(); bmesh.ops.create_cone(bm, cap_ends=True, segments=6, radius1=0.002, radius2=0.012, depth=0.07); pieza('Piolet_punta', bm, M_METAL, 'DEF-hand.R', mundo @ T(0, 0, -LP / 2 - 0.03), True)
+# arnés de escalada (cinturón y perneras, atado a la cadera): solo lo enciende js/escalada.js
+M_ARNES = mat('arnes', (0.1, 0.12, 0.14), 0.7)
+bm = bmesh.new(); bmesh.ops.create_circle(bm, cap_ends=False, segments=20, radius=1.0)
+ring = bmesh.new(); bmesh.ops.create_cone(ring, cap_ends=False, segments=20, radius1=1.0, radius2=1.0, depth=0.05)
+hz = arm.data.bones['DEF-hips'].head_local.z
+bmesh.ops.scale(ring, vec=(0.165, 0.125, 1.0), verts=ring.verts); bmesh.ops.translate(ring, vec=(0, 0.0, hz + 0.03), verts=ring.verts)
+pieza('Arnes', ring, M_ARNES, 'DEF-hips'); bm.free()
+for sx in (1, -1):
+    pe = bmesh.new(); bmesh.ops.create_cone(pe, cap_ends=False, segments=14, radius1=1.0, radius2=1.0, depth=0.04)
+    bmesh.ops.scale(pe, vec=(0.085, 0.085, 1.0), verts=pe.verts); bmesh.ops.translate(pe, vec=(sx * 0.095, 0.0, hz - 0.13), verts=pe.verts)
+    pieza(f'Arnes_{"L" if sx > 0 else "R"}', pe, M_ARNES, f'DEF-thigh.{"L" if sx > 0 else "R"}')
 # exportación
 arm.animation_data.action = None
 for a in bpy.data.actions: a.use_fake_user = True

@@ -18,6 +18,8 @@ export function crearAgujas({ scene, veg }) {
   const CARGA = 4000, QUITA = 6000;
   return {
     get puestas() { return [...puestas.keys()]; },
+    datos: (id) => lista?.find((a) => a.id === id),   // para js/escalada.js: los escaladores trepan por el modelo
+    objeto: (id) => puestas.get(id),
     update(cam) {
       if (!lista?.length || ++cuenta % 20) return;
       for (const a of lista) {
