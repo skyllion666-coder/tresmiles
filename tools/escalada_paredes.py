@@ -26,9 +26,8 @@ ZONAS = [
     ('olvena', 'Congosto de Olvena', 42.1050, 0.2640, 1300),
     ('ventamillo', 'Congosto de Ventamillo', 42.4900, 0.4700, 1500),
     ('montrebei', 'Mont-rebei (lado aragonés)', 42.0850, 0.6800, 1500),
-    ('gallinero', 'Ordesa: Gallinero y Cotatuero', 42.6560, -0.0450, 1500),
-    ('tozal', 'Ordesa: Tozal del Mallo y Carriata', 42.6600, -0.0800, 1200),
-    ('fraucata', 'Ordesa: Fraucata', 42.6400, -0.1150, 1200),
+    ('gallinero', 'Ordesa: Gallinero y Cotatuero', 42.6560, -0.0450, 1500, 1),   # Ordesa: dos parejas en total (pedido del usuario: que no se sobrecargue)
+    ('tozal', 'Ordesa: Tozal del Mallo y Carriata', 42.6600, -0.0800, 1200, 1),
     ('boca-infierno', 'Boca del Infierno (Hecho)', 42.7800, -0.7480, 1500),
     ('santa-elena', 'Santa Elena (Biescas)', 42.6650, -0.3300, 1200),
     ('escalar', 'El Escalar (Panticosa)', 42.7250, -0.2750, 1200),
@@ -84,8 +83,8 @@ def zona(lat, lon, radio, minc=70, mini=48):
 
 if __name__ == '__main__':
     ruta = os.path.join(RAIZ, 'data/escalada.json'); vias = [v for v in json.load(open(ruta)) if not v.get('auto')]
-    for zid, nombre, lat, lon, radio in ZONAS:
-        ps = zona(lat, lon, radio) or zona(lat, lon, radio * 1.6, 45, 40)   # sin nada: paredes más bajas o algo menos verticales (la rejilla de 30 m las suaviza)
+    for zid, nombre, lat, lon, radio, *n in ZONAS:
+        ps = (zona(lat, lon, radio) or zona(lat, lon, radio * 1.6, 45, 40))[:n[0] if n else 2]   # sin nada: paredes más bajas o algo menos verticales (la rejilla de 30 m las suaviza)
         if not ps: print(f'{nombre}: sin pared'); continue
         for k, p in enumerate(ps):
             la, lo = m['lat0'] - p['r'] * ST, m['lon0'] + p['c'] * ST
