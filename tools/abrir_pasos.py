@@ -15,7 +15,7 @@ import json, glob, os, sys, shutil, numpy as np
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 T = f'{RAIZ}/data/terrain'; SRC = os.path.expanduser('~/tresmiles-fuentes/relieve_todo')
 M = json.load(open(f'{T}/meta.json')); CH = M['chunk']; hs = M['hscale']; R, C = M['nrows'], M['ncols']; IW = M.get('iw', 0)
-UMBRAL, TOPE, MARGEN, R_M, PEND = 25.0, 100.0, 4.0, 90.0, 1.2
+UMBRAL, TOPE, MARGEN, R_M, PEND = 20.0, 100.0, 4.0, 90.0, 1.2
 PASO_X = M['step'] * 111320 * np.cos(np.radians(42.5)); PASO_Z = M['step'] * 111132
 ANTES = f'{SRC}/near_h_antes_pasos.bin'
 
@@ -26,37 +26,52 @@ def nivel(h, i, j, s):
     return h[np.ix_(rr, cc)].astype('<u2')
 
 
-def talla(h):
-    """devuelve (nueva rejilla, resumen por ruta)"""
-    obj = h.astype('float32').copy(); res = []
-    rr, cc = int(R_M / PASO_Z) + 1, int(R_M / PASO_X) + 1
+def bil(h, x, y):
+    """altura (m) bilineal en celdas fraccionarias, como la que usa el mapa"""
+    x0 = np.floor(x).astype(int); y0 = np.floor(y).astype(int); tx = x - x0; ty = y - y0
+    g = lambda a, b: h[np.clip(b, 0, R - 1), np.clip(a, 0, C - 1)].astype('float32')
+    return ((g(x0, y0) * (1 - tx) + g(x0 + 1, y0) * tx) * (1 - ty) + (g(x0, y0 + 1) * (1 - tx) + g(x0 + 1, y0 + 1) * tx) * ty) * hs
+
+
+def rutas():
+    """(nombre, x, y en celdas, altitud GPS, ¿fiable?) de cada ruta"""
     for f in sorted(glob.glob(f'{RAIZ}/data/rutas/*.json')):
         try: P = np.array(json.load(open(f))['puntos'], float)
         except Exception: continue
         if len(P) < 20 or P.shape[1] < 3: continue
         e = np.where(P[:, 2] > 0, P[:, 2], np.nan); n = len(P)
-        col = np.rint((P[:, 0] - M['lon0']) / M['step']).astype(int); fil = np.rint((M['lat0'] - P[:, 1]) / M['step']).astype(int)
-        if (col < 3).any() or (col >= C - 3).any() or (fil < 3).any() or (fil >= R - 3).any(): continue
-        b = h[fil, col].astype('float32') * hs
-        ok = np.array([bool(not np.isnan(e[i]) and abs(e[i] - np.nanmedian(e[max(0, i - 4):i + 5])) < 25) for i in range(n)])
-        dev = np.where(ok, b - e, np.nan); tocados = 0; mx = 0.0
-        for i in range(n):
-            if np.isnan(dev[i]): continue
-            w = dev[max(0, i - 60):i + 61]; w = w[~np.isnan(w)]
-            if len(w) < 10: continue
-            m = np.median(w); ex = dev[i] - m - UMBRAL
-            if ex <= 0 or dev[i] - m > TOPE: continue
-            objetivo = e[i] + m + MARGEN; tocados += 1; mx = max(mx, dev[i] - m)
-            x0 = (P[i, 0] - M['lon0']) / M['step']; y0 = (M['lat0'] - P[i, 1]) / M['step']   # posición fraccionaria en celdas
-            for r in range(fil[i] - rr, fil[i] + rr + 1):
-                for c in range(col[i] - cc, col[i] + cc + 1):
-                    if not (0 <= r < R and 0 <= c < C): continue
-                    d = np.hypot((c - x0) * PASO_X, (r - y0) * PASO_Z)
-                    if d > R_M: continue
-                    v = (objetivo + PEND * d) / hs
-                    if v < obj[r, c]: obj[r, c] = v
-        if tocados: res.append((os.path.basename(f)[:-5], tocados, round(mx)))
-    return np.rint(obj).astype('<u2'), res
+        x = (P[:, 0] - M['lon0']) / M['step']; y = (M['lat0'] - P[:, 1]) / M['step']
+        if (x < 3).any() or (x >= C - 3).any() or (y < 3).any() or (y >= R - 3).any(): continue
+        ok = np.array([bool(not np.isnan(e[i]) and abs(e[i] - np.nanmedian(e[max(0, i - 4):i + 5])) < 25) for i in range(n)])   # sin picos del GPS
+        yield os.path.basename(f)[:-5], x, y, e, ok
+
+
+def talla(h):
+    """devuelve (nueva rejilla, resumen por ruta). Varias pasadas: tras cada una se mide otra vez (con la misma interpolación del mapa) y se sigue
+    abriendo, cada vez con paredes más verticales y más estrechas, hasta que el relieve bajo la línea queda a menos de UMBRAL m de lo normal."""
+    obj = h.astype('float32').copy(); res = {}; lista = list(rutas())
+    for pasada, (pend, rad) in enumerate(((PEND, R_M), (0.6, 70.0), (0.25, 60.0), (0.0, 50.0))):
+        cuenta = 0
+        for nom, x, y, e, ok in lista:
+            n = len(x); b = bil(obj, x, y); dev = np.where(ok, b - e, np.nan)
+            for i in range(n):
+                if np.isnan(dev[i]): continue
+                w = dev[max(0, i - 60):i + 61]; w = w[~np.isnan(w)]
+                if len(w) < 10: continue
+                m = np.median(w)
+                if dev[i] - m <= UMBRAL or dev[i] - m > TOPE: continue
+                objetivo = e[i] + m + MARGEN; cuenta += 1; r_ = res.setdefault(nom, [0, 0.0]); r_[0] += pasada == 0; r_[1] = max(r_[1], dev[i] - m)
+                rr, cc = int(rad / PASO_Z) + 2, int(rad / PASO_X) + 2; f0, c0 = int(y[i]), int(x[i])
+                for r in range(f0 - rr, f0 + rr + 1):
+                    for c in range(c0 - cc, c0 + cc + 1):
+                        if not (0 <= r < R and 0 <= c < C): continue
+                        d = np.hypot((c - x[i]) * PASO_X, (r - y[i]) * PASO_Z)
+                        if d > rad: continue
+                        v = (objetivo + pend * d) / hs
+                        if v < obj[r, c]: obj[r, c] = v
+        print(f'  pasada {pasada + 1}: puntos aún altos antes de abrir: {cuenta}')
+        if not cuenta: break
+    return np.rint(obj).astype('<u2'), [(k, v[0], round(v[1])) for k, v in res.items()]
 
 
 def main():
