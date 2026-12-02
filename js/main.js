@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/OrbitControls.js';
 import { makeGeo, EXAG } from './geo.js?v=4';
-import { Terrain, NCALOR } from './terrain.js?v=36';
+import { Terrain, NCALOR } from './terrain.js?v=37';
 import { crearVegetacion } from './vegetacion.js?v=10';
 import { crearCumbres } from './cumbres.js?v=51';
 import { crearAgujas } from './agujas.js?v=2';

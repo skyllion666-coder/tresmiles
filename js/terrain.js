@@ -163,6 +163,7 @@ if (uCalorK > .001) {
     float dc = distance(vWPos, cameraPosition), lo = mix(.03, .3, smoothstep(2500., 22000., dc));
     float centro = mix(smoothstep(.15, .6, ct.z) * .8, 1., smoothstep(2500., 6000., dc));   // de cerca, solo el lomo del camino (canal B, tools/build_calor.py lomo): fino, para que no tape el relieve ni la ruta
     float ac = smoothstep(lo, lo + .3, ct.x) * centro * mix(.72, 1., smoothstep(.2, .7, ct.x)) * mix(1., .65, smoothstep(6000., 28000., dc)) * uCalorK;
+    ac *= smoothstep(.3, .65, abs(normalize(vWNrm).y));   // la capa se proyecta desde arriba: en una pared se estiraba en rayas verticales (Brecha de Rolando); donde el suelo es muy empinado se apaga
     vec3 cc = mix(vec3(1., .40, .08), vec3(1., .92, .5), smoothstep(.45, .95, ct.x));
     cc = mix(cc, vec3(.93, .80, .56), step(.3, ct.y) * (1. - step(.75, ct.y)));   // pista
     cc = mix(cc, vec3(.60, .70, .90), step(.75, ct.y));   // carretera o calle
