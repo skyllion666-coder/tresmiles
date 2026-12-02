@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { crearMontaneroAnim as crearMontanero } from './montanero_anim.js?v=9';
 import { t as tr } from './i18n.js?v=61';
 import { datoJson } from './datos.js?v=2';
+import { EXAG } from './geo.js';
 
 // Recorrido (track GPX simplificado) dibujado sobre el relieve, con perfil de altura interactivo y vuelo.
 // color de la línea de ruta, compartido por todas: naranja; pasa a verde vivo con la capa «Por dónde pasa la gente» (naranja) para no confundirse con ella
@@ -23,6 +24,18 @@ export function crearRuta({ scene, geo, ruta }) {
     const q = geo.toXZ(lon, lat);
     return new THREE.Vector3(q.x, geo.heightAt(q.x, q.z) + 24, q.z);
   });
+  // Donde el relieve general (30 m) no distingue una brecha o un paso estrecho (Brecha de Rolando…), cierra el hueco con una cresta falsa y la línea pasaba por encima.
+  // Se compara el relieve con la altitud que midió el track: si en un punto el relieve queda más de 20 m por encima de lo que es normal en ese tramo
+  // (el sesgo de fondo se quita con la mediana de ±300 m), la línea baja ese exceso. Con el relieve fino (zona HD) el hueco existe y no se toca nada.
+  const ele = ruta.puntos.map((p) => (Number.isFinite(p[2]) && p[2] > 0 ? p[2] : NaN));
+  const eleOk = ele.map((e, i) => { if (Number.isNaN(e)) return false; const v = ele.slice(Math.max(0, i - 4), i + 5).filter((x) => !Number.isNaN(x)).sort((a, b) => a - b); return Math.abs(e - v[v.length >> 1]) < 25; });   // sin picos del GPS
+  const med = (a) => { const v = a.filter((x) => !Number.isNaN(x)).sort((x, y) => x - y); return v.length >= 10 ? v[v.length >> 1] : null; };
+  function alturasLinea() {
+    const n = pts.length, h = pts.map((q) => geo.heightAt(q.x, q.z)), dev = h.map((v, i) => (eleOk[i] ? v / EXAG - ele[i] : NaN));
+    return h.map((v, i) => { const m = med(dev.slice(Math.max(0, i - 60), i + 61)), ex = m === null || Number.isNaN(dev[i]) ? 0 : dev[i] - m - 20; return v - (ex > 0 && ex < 90 ? ex * EXAG : 0) + 24; });   // más de 90 m de diferencia: error del track, no una brecha
+  }
+  pts.forEach((q, i, a) => { q.y = geo.heightAt(q.x, q.z) + 24; });
+  { const y = alturasLinea(); pts.forEach((q, i) => { q.y = y[i]; }); }
   const dist = ruta.puntos.map((p) => p[3]);
   const bb = pts.reduce((o, p) => ({ x0: Math.min(o.x0, p.x), x1: Math.max(o.x1, p.x), z0: Math.min(o.z0, p.z), z1: Math.max(o.z1, p.z) }), { x0: 1e9, x1: -1e9, z0: 1e9, z1: -1e9 });
   const centro = { x: (bb.x0 + bb.x1) / 2, z: (bb.z0 + bb.z1) / 2 }, extension = Math.hypot(bb.x1 - bb.x0, bb.z1 - bb.z0);
@@ -287,7 +300,7 @@ export function crearRuta({ scene, geo, ruta }) {
   function reajusta({ x0, z0, x1, z1 }) {
     if (bb.x1 < x0 || bb.x0 > x1 || bb.z1 < z0 || bb.z0 > z1) return;
     let cambio = 0;
-    for (const p of pts) if (p.x >= x0 && p.x <= x1 && p.z >= z0 && p.z <= z1) { const y = geo.heightAt(p.x, p.z) + 24; cambio = Math.max(cambio, Math.abs(y - p.y)); p.y = y; }
+    const ys = alturasLinea(); pts.forEach((p, i) => { if (p.x >= x0 && p.x <= x1 && p.z >= z0 && p.z <= z1) { cambio = Math.max(cambio, Math.abs(ys[i] - p.y)); p.y = ys[i]; } });
     if (cambio < 1) return;
     curve.updateArcLengths();
     const g = tono(new THREE.TubeGeometry(curve, tub, 11, rad, false)); g.setDrawRange(geom.drawRange.start, geom.drawRange.count); uLen.value = curve.getLength();
