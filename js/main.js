@@ -2038,6 +2038,8 @@ async function boot() {
         : tiene ? `<b>${t('Esta zona ya está en alta calidad')}</b><small>${t('Relieve LiDAR de 1 m y ortofoto de 25 cm: acércate a la cumbre.')}</small>`
         : `<b>${t('Ver esta cima en 3D de alta calidad')}</b><small>${t('Relieve de 1 m y foto aérea de 25 cm · {m} MB, se guarda en tu dispositivo y es opcional.', { m: z.mb })}</small>${error ? ` <small class="zona-error">${esc(error)}</small>` : ''}`)
       + `</div>${baja ? `<button type="button" class="btn-ruta btn-suave" data-act="${act}" data-z="cancelar" data-id="${z.id}">${t('Cancelar')}</button>` : tiene ? '' : `<button type="button" class="btn-ruta btn-hd" data-act="${act}" data-z="bajar" data-id="${z.id}">${t('Ver en HD')}</button>`}</div>`;
+    // zona ya bajada: «Borrar» para liberar el espacio (en la web, directo; en la app, «Mis zonas», donde se borran los paquetes)
+    if (tiene && !baja) hd.querySelector('.hd-card').insertAdjacentHTML('beforeend', app ? `<button type="button" class="btn-ruta btn-suave" data-act="zonas">${t('Mis zonas')}</button>` : `<button type="button" class="btn-ruta btn-suave" data-act="zona-web" data-z="borrar" data-id="${z.id}">${t('Borrar')}</button>`);
   }
   function cuentaEvento(nombre) {
     let n = 0; const enviar = () => { if (window.goatcounter?.count) window.goatcounter.count({ path: nombre, title: 'Tresmiles: ' + nombre.replace('tresmiles-', ''), event: true }); else if (n++ < 30) setTimeout(enviar, 1000); };
