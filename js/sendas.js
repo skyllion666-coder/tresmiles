@@ -30,7 +30,7 @@ export function crearSendas({ scene, geo }) {
         for (let s = 1; s <= n; s++) q.push([x + l[k] * s / n, z + l[k + 1] * s / n]);
         x += l[k]; z += l[k + 1];
       }
-      const h = q.map(([a, b]) => geo.heightAt(a, b));
+      const h = q.map((p) => { const r = geo.alPie(p[0], p[1]); p[0] = r.x; p[1] = r.z; return r.y; });   // en la cara de una pared: al pie (js/geo.js)
       // el trazado de OSM pasa a pocos metros del pie de las paredes: con el relieve fino (1 m) un punto que cae en la roca sube decenas de metros y la línea hacía picos
       // por la pared (Brecha de Rolando). Un punto mucho más alto que sus dos vecinos (más de 12 m) se baja a la altura del pie: el mínimo a 12 m a la redonda, sin bajar de los vecinos
       const pie = (i) => { let m = h[i]; for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4; m = Math.min(m, geo.heightAt(q[i][0] + 12 * Math.cos(a), q[i][1] + 12 * Math.sin(a))); } return m; };

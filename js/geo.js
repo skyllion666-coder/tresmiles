@@ -40,5 +40,18 @@ export function makeGeo(meta, store) {
     return { x: bx, y: best, z: bz };
   };
 
-  return { latC, mLat, mLon, dx, dz, W, D, oz, zmin, zmax, ox, xmin, xmax, iw, dentro, hs, toXZ, heightAt, heightBase, setExtra: (f) => { extra = f; }, setPaquete: (f) => { paq = f; }, summitNear };
+  // pie de pared: los senderos (OSM) y los tracks pasan a pocos metros del pie de las paredes y, con el relieve fino (1 m), muchos puntos caen en la cara de la roca
+  // (Brecha de Rolando, lado del Taillón). Si a menos de r m hay suelo mucho más bajo Y mucho más alto (más de 12 m), el punto está en una pared: se lleva al punto más bajo
+  // de alrededor (el pie). En una cresta (todo más bajo) o en el suelo normal no se toca. Devuelve { x, z, y }.
+  const alPie = (x, z, r = 15) => {
+    const c = heightAt(x, z); let mn = c, mx = c, bx = x, bz = z;
+    { let a0 = c, a1 = c; for (let k = 0; k < 4; k++) { const h = heightAt(x + r * Math.cos(k * 1.5708), z + r * Math.sin(k * 1.5708)); a0 = Math.min(a0, h); a1 = Math.max(a1, h); } if (c - a0 < 6 * EXAG && a1 - c < 6 * EXAG) return { x, z, y: c }; }   // suelo normal: rápido
+    for (const rr of [r / 2, r]) for (let k = 0; k < 16; k++) {
+      const a = k * Math.PI / 8, px = x + rr * Math.cos(a), pz = z + rr * Math.sin(a), h = heightAt(px, pz);
+      if (h < mn) { mn = h; bx = px; bz = pz; } if (h > mx) mx = h;
+    }
+    const u = 12 * EXAG;
+    return c - mn > u && mx - c > u ? { x: bx, z: bz, y: mn } : { x, z, y: c };
+  };
+  return { alPie, latC, mLat, mLon, dx, dz, W, D, oz, zmin, zmax, ox, xmin, xmax, iw, dentro, hs, toXZ, heightAt, heightBase, setExtra: (f) => { extra = f; }, setPaquete: (f) => { paq = f; }, summitNear };
 }

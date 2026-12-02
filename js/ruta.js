@@ -42,6 +42,9 @@ export function crearRuta({ scene, geo, ruta }) {
       return Math.max(v - ex * EXAG, pieSuelo(pts[i])) + 24;
     });
   }
+  const xz0 = pts.map((q) => [q.x, q.z]);   // sitio original del track (alPie lo puede llevar al pie de una pared; al cambiar el relieve se parte de aquí)
+  const alPies = () => pts.forEach((q, i) => { const r = geo.alPie(xz0[i][0], xz0[i][1]); q.x = r.x; q.z = r.z; });
+  alPies();
   pts.forEach((q, i, a) => { q.y = geo.heightAt(q.x, q.z) + 24; });
   { const y = alturasLinea(); pts.forEach((q, i) => { q.y = y[i]; }); }
   const dist = ruta.puntos.map((p) => p[3]);
@@ -308,7 +311,7 @@ export function crearRuta({ scene, geo, ruta }) {
   function reajusta({ x0, z0, x1, z1 }) {
     if (bb.x1 < x0 || bb.x0 > x1 || bb.z1 < z0 || bb.z0 > z1) return;
     let cambio = 0;
-    const ys = alturasLinea(); pts.forEach((p, i) => { if (p.x >= x0 && p.x <= x1 && p.z >= z0 && p.z <= z1) { cambio = Math.max(cambio, Math.abs(ys[i] - p.y)); p.y = ys[i]; } });
+    alPies(); const ys = alturasLinea(); pts.forEach((p, i) => { if (p.x >= x0 && p.x <= x1 && p.z >= z0 && p.z <= z1) { cambio = Math.max(cambio, Math.abs(ys[i] - p.y)); p.y = ys[i]; } });
     if (cambio < 1) return;
     curve.updateArcLengths();
     const g = tono(new THREE.TubeGeometry(curve, tub, 11, rad, false)); g.setDrawRange(geom.drawRange.start, geom.drawRange.count); uLen.value = curve.getLength();
