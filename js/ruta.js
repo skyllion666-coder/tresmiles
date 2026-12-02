@@ -31,15 +31,15 @@ export function crearRuta({ scene, geo, ruta }) {
   const eleOk = ele.map((e, i) => { if (Number.isNaN(e)) return false; const v = ele.slice(Math.max(0, i - 4), i + 5).filter((x) => !Number.isNaN(x)).sort((a, b) => a - b); return Math.abs(e - v[v.length >> 1]) < 25; });   // sin picos del GPS
   const med = (a) => { const v = a.filter((x) => !Number.isNaN(x)).sort((x, y) => x - y); return v.length >= 10 ? v[v.length >> 1] : null; };
   // El track y el relieve no coinciden al metro: junto a una pared el punto cae unos metros hacia la roca y el relieve fino sube decenas de metros (la línea se encaramaba
-  // a la cara de la Brecha de Rolando). Donde la altitud del GPS dice que el suelo real está más bajo (más de 12 m, sin picos del GPS), la línea baja hacia esa altitud,
+  // a la cara de la Brecha de Rolando). Donde la altitud del GPS dice que el suelo real está más bajo (más de 5 m, sin picos del GPS), la línea baja hacia esa altitud,
   // pero nunca por debajo del suelo más bajo a 12 m a la redonda (el pie de la pared): así no se esconde dentro de la roca. Con una cresta no pasa nada: ahí el GPS y el relieve coinciden.
   const pieSuelo = (q) => { let m = geo.heightAt(q.x, q.z); for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4; m = Math.min(m, geo.heightAt(q.x + 12 * Math.cos(a), q.z + 12 * Math.sin(a))); } return m; };
   function alturasLinea() {
     const n = pts.length, h = pts.map((q) => geo.heightAt(q.x, q.z)), dev = h.map((v, i) => (eleOk[i] ? v / EXAG - ele[i] : NaN));
     return h.map((v, i) => {
       const m = med(dev.slice(Math.max(0, i - 60), i + 61)), ex = m === null || Number.isNaN(dev[i]) ? 0 : dev[i] - m;
-      if (!(ex > 12 && ex < 140)) return v + 24;   // más de 140 m de diferencia: error del track, no una pared
-      return Math.max(v - (ex - 4) * EXAG, pieSuelo(pts[i])) + 24;
+      if (!(ex > 5 && ex < 140)) return v + 24;   // más de 140 m de diferencia: error del track, no una pared
+      return Math.max(v - ex * EXAG, pieSuelo(pts[i])) + 24;
     });
   }
   pts.forEach((q, i, a) => { q.y = geo.heightAt(q.x, q.z) + 24; });

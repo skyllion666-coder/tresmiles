@@ -2,6 +2,7 @@
 // además de la ruta. Teselas de 5 km: se cargan las de alrededor del punto que se mira y se sueltan las lejanas; de muy lejos no se dibujan (serían una maraña).
 // Sendas en crema, pistas en ocre, vías ferratas en rojo. Como la línea de la ruta, se levantan más sobre el suelo cuanto más lejos está la cámara.
 import * as THREE from 'three';
+import { EXAG } from './geo.js';
 
 const CARGA = 6000, SUELTA = 11000, MAXCAM = 16000, DENS = 20;   // m: radio de carga, de descarga, distancia máxima de la cámara, un vértice cada 20 m
 const COLORES = ['#fff4d6', '#d9a866', '#ff5a3c'];
@@ -23,14 +24,21 @@ export function crearSendas({ scene, geo }) {
     const pos = [[], [], []];
     for (const l of datos.l) {
       const tipo = l[0], P = pos[tipo] ?? pos[0]; let x = l[1], z = l[2];
+      const q = [[x, z]];   // puntos cada ≤20 m para que la línea siga el relieve
       for (let k = 3; k < l.length; k += 2) {
-        const nx = x + l[k], nz = z + l[k + 1], n = Math.max(1, Math.ceil(Math.hypot(l[k], l[k + 1]) / DENS));
-        for (let s = 0; s < n; s++) {   // el tramo se parte para que siga el relieve
-          const ax = x + l[k] * s / n, az = z + l[k + 1] * s / n, bx = x + l[k] * (s + 1) / n, bz = z + l[k + 1] * (s + 1) / n;
-          P.push(ax, geo.heightAt(ax, az), az, bx, geo.heightAt(bx, bz), bz);
-        }
-        x = nx; z = nz;
+        const n = Math.max(1, Math.ceil(Math.hypot(l[k], l[k + 1]) / DENS));
+        for (let s = 1; s <= n; s++) q.push([x + l[k] * s / n, z + l[k + 1] * s / n]);
+        x += l[k]; z += l[k + 1];
       }
+      const h = q.map(([a, b]) => geo.heightAt(a, b));
+      // el trazado de OSM pasa a pocos metros del pie de las paredes: con el relieve fino (1 m) un punto que cae en la roca sube decenas de metros y la línea hacía picos
+      // por la pared (Brecha de Rolando). Un punto mucho más alto que sus dos vecinos (más de 12 m) se baja a la altura del pie: el mínimo a 12 m a la redonda, sin bajar de los vecinos
+      const pie = (i) => { let m = h[i]; for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4; m = Math.min(m, geo.heightAt(q[i][0] + 12 * Math.cos(a), q[i][1] + 12 * Math.sin(a))); } return m; };
+      for (const w of [1, 2]) for (let i = w; i < q.length - w; i++) {   // picos de uno y de dos puntos
+        const v = Math.max(h[i - w], h[i + w]);
+        if (h[i] - v > (w === 1 ? 12 : 15) * EXAG) h[i] = Math.max(pie(i), v);
+      }
+      for (let i = 0; i < q.length - 1; i++) P.push(q[i][0], h[i], q[i][1], q[i + 1][0], h[i + 1], q[i + 1][1]);
     }
     const g = new THREE.Group();
     pos.forEach((P, i) => {
