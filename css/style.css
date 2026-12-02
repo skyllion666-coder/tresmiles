@@ -1045,3 +1045,8 @@ ul.ay-ley li { margin: 5px 0; }
 #novedades-app .nov-ligera { color: var(--spruce); font: 500 .78rem var(--cond); }
 #novedades-app small { opacity: .75; margin-left: 4px; }
 #novedades-app .nov-nota { margin: 0; font: 400 .74rem var(--sans); color: var(--ink-2); }
+
+/* leyenda de las líneas pegada al botón de sendas + «i» para volver a verla */
+.leyenda-lineas { max-width: min(62vw, 260px); }
+.tool-i { position: absolute; top: -5px; left: -5px; width: 17px; height: 17px; border-radius: 50%; background: #b9772f; color: #fffbe7; font: 700 .68rem/17px var(--sans); text-align: center; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.4); }
+.tool-i[hidden] { display: none; }

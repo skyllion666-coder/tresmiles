@@ -209,7 +209,18 @@ async function boot() {
   const leyenda = document.createElement('div'); leyenda.className = 'leyenda-lineas is-hidden'; leyenda.setAttribute('aria-hidden', 'true'); document.body.appendChild(leyenda);
   leyenda.title = EN_INGLES ? 'What the lines and colours mean' : 'Qué significa cada línea y color'; leyenda.addEventListener('click', () => ayuda.abrir('uso', 'lineas'));
   const etqSub = document.createElement('span'); etqSub.className = 'linea-etq is-hidden'; document.body.appendChild(etqSub);
-  let leyendaTxt = '', leyendaT = 0; const vEtq = new THREE.Vector3();
+  let leyendaTxt = '', leyendaT = 0, leyendaHasta = 0; const vEtq = new THREE.Vector3();
+  // la leyenda ya no tapa el mapa: sale pegada al botón de sendas (a su izquierda), unos segundos, la primera vez que aparece cada tipo de línea, al encender las sendas
+  // o al tocar la «i» del botón; luego se esconde sola
+  function muestraLeyenda(ms = 6000) {
+    const r = $('#btn-sendas')?.getBoundingClientRect();
+    const libre = r && r.width && (document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)?.closest('#btn-sendas'));   // con la ficha abierta el botón queda tapado
+    leyenda.style.left = 'auto'; leyenda.classList.remove('al-lado');
+    if (libre) { leyenda.style.right = `${Math.round(innerWidth - r.left + 10)}px`; leyenda.style.top = `${Math.round(r.top)}px`; }
+    else { leyenda.style.right = '12px'; leyenda.style.top = `${Math.round(Math.min(innerHeight * 0.3, 190))}px`; }
+    leyendaHasta = performance.now() + ms; leyendaT = 0;
+  }
+  const leyendaVista = (() => { try { return new Set(JSON.parse(store.get('tresmiles-ley-vista') || '[]')); } catch { return new Set(); } })();
   function leyendaLineas() {
     const conRuta = S.mode === 'explore' && Object.values(rutas).some((l) => l.some((r) => r.visible)), et = subidaMesh?.userData.etq;
     if (et) {
@@ -224,13 +235,20 @@ async function boot() {
       + (exp && sendas.activa ? `<span><b><i class="l-senda"></i>${L('senda', 'path')}</b><b><i class="l-pista"></i>${L('pista', 'track')}</b><b><i class="l-ferrata"></i>${L('ferrata', 'via ferrata')}</b></span>` : '')
       + (exp && calor.on ? `<span><i class="l-calor"></i>${L('pocas → muchas personas', 'few → many people')}</span>` : '')
       + (exp && nieveSat.on ? `<span><i class="l-nieve"></i>${L('nieve (satélite)', 'snow (satellite)')}</span>` : '');
-    if (txt !== leyendaTxt) { leyendaTxt = txt; leyenda.innerHTML = txt; leyenda.classList.toggle('is-hidden', !txt); }
+    if (txt !== leyendaTxt) {
+      leyendaTxt = txt; leyenda.innerHTML = txt;
+      const nuevos = ['l-sub', 'l-senda', 'l-calor', 'l-nieve', 'l-otra'].filter((k) => txt.includes(k) && !leyendaVista.has(k));
+      if (nuevos.length) { nuevos.forEach((k) => leyendaVista.add(k)); store.set('tresmiles-ley-vista', JSON.stringify([...leyendaVista])); muestraLeyenda(7000); }
+    }
+    leyenda.classList.toggle('is-hidden', !txt || now > leyendaHasta);
   }
   {
     const b = $('#btn-sendas');
     const pon = (v) => { sendas.poner(v); b.setAttribute('aria-pressed', v); store.set('tresmiles-sendas', v ? '1' : '0'); };
-    b.addEventListener('click', () => { sonido.fx('toque'); pon(!sendas.activa); if (sendas.activa) ayuda.primeraVez('sendas'); b.classList.add('show-tip'); clearTimeout(b._t); b._t = setTimeout(() => b.classList.remove('show-tip'), 1600); });
-    if (store.get('tresmiles-sendas') === '1') pon(true);
+    b.insertAdjacentHTML('beforeend', `<span class="tool-i" role="button" tabindex="0" aria-label="${EN_INGLES ? 'What the lines mean' : 'Qué significa cada línea'}" hidden>i</span>`);
+    const bi = b.querySelector('.tool-i'); bi.addEventListener('click', (e) => { e.stopPropagation(); muestraLeyenda(8000); });
+    b.addEventListener('click', () => { sonido.fx('toque'); pon(!sendas.activa); bi.hidden = !sendas.activa; if (sendas.activa) { muestraLeyenda(6000); ayuda.primeraVez('sendas'); } b.classList.add('show-tip'); clearTimeout(b._t); b._t = setTimeout(() => b.classList.remove('show-tip'), 1600); });
+    if (store.get('tresmiles-sendas') === '1') { pon(true); bi.hidden = false; }
   }
   const leeRutas = async (p) => { for (const rid of p.rutas ?? []) {
     try {
@@ -2157,7 +2175,7 @@ async function boot() {
   const ajustaGiro = () => {
     const t = $('#tools').getBoundingClientRect(); if (!t.height) return;
     document.documentElement.style.setProperty('--giro-max', `${Math.max(60, Math.round(t.top - 32))}px`);
-    requestAnimationFrame(() => leyenda.classList.toggle('al-lado', $('#giro-izq').getBoundingClientRect().top < 210));   // pantallas bajas: la leyenda, a la derecha de la flecha de girar
+    requestAnimationFrame(() => { if (!leyenda.style.right) leyenda.classList.toggle('al-lado', $('#giro-izq').getBoundingClientRect().top < 210); });   // pantallas bajas: la leyenda, a la derecha de la flecha de girar
   };
   new ResizeObserver(ajustaGiro).observe($('#tools')); addEventListener('resize', ajustaGiro);
   $('#tools').addEventListener('transitionend', ajustaGiro); new MutationObserver(ajustaGiro).observe(document.body, { attributes: true, attributeFilter: ['class'] });
