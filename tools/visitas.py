@@ -98,6 +98,10 @@ def main():
             nuevas, vuelven = por.get('1', 0), tot - por.get('1', 0)
             L += ['', f'🔁 Primera vez: {nuevas} · vuelven: {vuelven}']
             L.append('  ' + ' · '.join(f'{t}.ª vez: {por[t]}' if t in ('1', '2') else f'{t} veces: {por[t]}' for t in TRAMOS if por.get(t)))
+    hd = next((p['id'] for p in ps if p['event'] and p['path'] == 'tresmiles-hd-clic'), None)   # botón «Ver en HD» de la ficha (desde web v477)
+    if hd:
+        n_hd = sum(h['count'] for h in api('stats/hits', start=iso(ini), end=iso(hoy), include_paths=[hd])['hits'])
+        if n_hd: L += ['', f'🏔️ Pulsaron «Ver en HD»: {n_hd}']
     cumbres = [p['id'] for p in ps if p['event'] and p['path'].startswith('tresmiles-cumbre-')]
     vistas = collections.Counter()
     for i in range(0, len(cumbres), 80):   # en tandas, para no hacer la dirección demasiado larga

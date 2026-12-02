@@ -28,7 +28,7 @@ import { zonasWebPosible, listaWeb, bajaWeb, abreArchivoWeb, borraWeb, fuenteWeb
 import { crearRealidad } from './realidad.js?v=33';
 import { crearSelector } from './selector.js?v=33';
 import { crearGlaciares, COLOR_EPOCA } from './glaciar.js?v=2';
-import { t, EN_INGLES } from './i18n.js?v=60';
+import { t, EN_INGLES } from './i18n.js?v=61';
 import { reglaTexto, reglaCampo } from './i18n_reglas.js?v=4';
 import { crearGlosario } from './glosario.js?v=6';
 import { crearEnciclopedia } from './enciclopedia.js?v=6';
@@ -1061,6 +1061,7 @@ async function boot() {
         ${p.epoca ? `<div class="wide"><dt>Mejor época</dt><dd>${esc(p.epoca)}</dd></div>` : ''}
       </dl>
       <p class="panorama-acc"><button type="button" class="btn-ruta btn-suave" data-act="panorama">Ver el panorama desde la cima</button> <button type="button" class="btn-ruta btn-suave" data-act="compartir">Compartir</button>${(cumbres.ficha()?.[p.id]?.modelo || cumbres.ficha()?.[p.id]?.ancla) ? ' <button type="button" class="btn-ruta btn-suave" data-act="cerca">Ver la cima de cerca</button>' : ''}</p>
+      <div class="hd-hueco"></div>
       <nav class="ficha-tabs" role="tablist">${FICHA_TABS.map(([k, n]) => `<button type="button" role="tab" data-ftab="${k}" aria-selected="${k === fichaTab}"${k === 'historia' && !p.curiosidad && !p.info ? ' hidden' : ''}>${t(n)}</button>`).join('')}</nav>
       <section class="ft" data-tab="resumen">
       <h3>El tiempo en la cumbre</h3><div class="meteo" aria-live="polite"><p class="ruta-credito">Cargando la previsión…</p></div>
@@ -1224,6 +1225,7 @@ async function boot() {
     const act = e.target.closest('[data-act]');
     if (act?.dataset.act === 'plegar') { plegar(true); return; }
     if (act?.dataset.act === 'zonas') { abreZonas(); return; }
+    if ((act?.dataset.act === 'zona-web' || act?.dataset.act === 'zona-app') && act.dataset.z === 'bajar') cuentaEvento('tresmiles-hd-clic');
     if (act?.dataset.act === 'zona-web') { zonaWeb(act.dataset.z, act.dataset.id); return; }
     if (act?.dataset.act === 'zona-app') { zonaApp(act.dataset.z, act.dataset.id); return; }
     if (act?.dataset.act === 'glaciar') { eligeGlaciar(act.dataset.id, act.dataset.anio); return; }
@@ -2027,7 +2029,22 @@ async function boot() {
   // el paquete de la cumbre o, si no tiene, el de otra cumbre cuyo recuadro la cubre (Peña Roya de Tendeñera → Peña Sabocos)
   const zonaDe = (p, cat) => cat.find((c) => c.cumbre === p.id) ?? ((q) => (q ? cat.find((c) => c.caja && q.x >= c.caja[0] && q.x < c.caja[2] && q.z >= c.caja[1] && q.z < c.caja[3]) : null))(p.w ?? p.q);
   const otraZona = (p, z) => (z.cumbre !== p.id ? `<p class="ruta-credito">${t('Esta cumbre está dentro de la zona de {n}.', { n: esc(z.nombre) })}</p>` : '');
+  // aviso destacado en la primera pestaña de la ficha: «Ver esta cima en 3D de alta calidad» (el mismo botón y la misma descarga que en la pestaña de rutas)
+  function hdTarjeta(z, tiene, baja, pct, error, app) {
+    const hd = fichaBody.querySelector('.hd-hueco'); if (!hd) return;
+    const act = app ? 'zona-app' : 'zona-web';
+    hd.innerHTML = `<div class="hd-card${tiene ? ' hd-ok' : ''}"><span class="hd-ic" aria-hidden="true">▲</span><div class="hd-txt">`
+      + (baja ? `<b>${t(pct >= 99 ? 'Preparando…' : 'Descargando… {p} %', { p: pct })}</b><div class="zona-barra"><i style="width:${pct}%"></i></div>`
+        : tiene ? `<b>${t('Esta zona ya está en alta calidad')}</b><small>${t('Relieve LiDAR de 1 m y ortofoto de 25 cm: acércate a la cumbre.')}</small>`
+        : `<b>${t('Ver esta cima en 3D de alta calidad')}</b><small>${t('Relieve de 1 m y foto aérea de 25 cm · {m} MB, se guarda en tu dispositivo y es opcional.', { m: z.mb })}</small>${error ? ` <small class="zona-error">${esc(error)}</small>` : ''}`)
+      + `</div>${baja ? `<button type="button" class="btn-ruta btn-suave" data-act="${act}" data-z="cancelar" data-id="${z.id}">${t('Cancelar')}</button>` : tiene ? '' : `<button type="button" class="btn-ruta btn-hd" data-act="${act}" data-z="bajar" data-id="${z.id}">${t('Ver en HD')}</button>`}</div>`;
+  }
+  function cuentaEvento(nombre) {
+    let n = 0; const enviar = () => { if (window.goatcounter?.count) window.goatcounter.count({ path: nombre, title: 'Tresmiles: ' + nombre.replace('tresmiles-', ''), event: true }); else if (n++ < 30) setTimeout(enviar, 1000); };
+    enviar();
+  }
   async function pintaZona(p) {
+    { const h = fichaBody.querySelector('.hd-hueco'); if (h) h.innerHTML = ''; }   // sin paquete en esta zona: sin aviso
     const hueco = fichaBody.querySelector('.zona-hueco'); if (!hueco || !p) return;
     if (!APP_PAQ) {
       if (EN_APP || !zonasWebPosible()) return;
@@ -2042,6 +2059,7 @@ async function boot() {
           <button type="button" class="btn-ruta btn-suave" data-act="zona-web" data-z="bajar" data-id="${z.id}">${en ? 'Try the direct download again' : 'Probar otra vez la descarga directa'}</button></div>`;
         return;
       }
+      hdTarjeta(z, tiene, !!a?.ctl, a?.pct ?? 0, a?.error, false);
       hueco.innerHTML = `<h3>${t('Zona en alta calidad')}</h3>${otraZona(p, z)}
         <p class="ruta-credito">${tiene ? t('Tienes esta zona guardada en el navegador: el relieve LiDAR de 1 m y la ortofoto de 25 cm se cargan solos al acercarte.') : t('Relieve LiDAR de 1 m y ortofoto de 25 cm a lo largo de las rutas, para ver la zona como es antes de subir ({m} MB; se guarda en el navegador).', { m: z.mb })}</p>
         <div class="ruta-acciones">${a?.ctl ? `<div class="zona-barra"><i style="width:${a.pct}%"></i></div><small>${t(a.pct >= 99 ? 'Preparando…' : 'Descargando… {p} %', { p: a.pct })}</small> <button type="button" class="btn-ruta btn-suave" data-act="zona-web" data-z="cancelar" data-id="${z.id}">${t('Cancelar')}</button>`
@@ -2052,6 +2070,7 @@ async function boot() {
     }
     const z = zonaDe(p, await catalogoZonas); if (!z || S.active !== p.id) { hueco.innerHTML = ''; return; }
     const tiene = paqInstalados.includes(z.id), a = avance[z.id], baja = a && /^(descargando|descomprimiendo)/.test(a.estado);
+    hdTarjeta(z, tiene, !!baja, a?.pct ?? 0, a?.estado?.startsWith('error') ? a.estado : '', true);
     hueco.innerHTML = `<h3>${t('Zona en alta calidad')}</h3>${otraZona(p, z)}<p class="ruta-credito">${tiene ? t('Tienes descargado el paquete de esta zona: se carga solo al acercarte.') : t('Hay un paquete de esta zona con ortofoto de 25 cm y relieve fino para llevar sin cobertura ({m} MB).', { m: z.mb })}</p>
       <div class="ruta-acciones">${baja ? `<div class="zona-barra"><i style="width:${a.pct}%"></i></div><small>${t(a.estado === 'descomprimiendo' ? 'Preparando…' : 'Descargando… {p} %', { p: a.pct })}</small> <button type="button" class="btn-ruta btn-suave" data-act="zona-app" data-z="cancelar" data-id="${z.id}">${t('Cancelar')}</button>`
         : tiene ? `<button type="button" class="btn-ruta btn-suave" data-act="zonas">${t('Mis zonas')}</button>`

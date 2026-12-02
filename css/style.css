@@ -546,6 +546,12 @@ body.selector-abierto #intro { z-index: 31; }
 
 /* panorama de 360° desde la cima */
 .panorama-acc { margin: 14px 0 4px; }
+.hd-card { display: flex; align-items: center; gap: 10px; margin: 10px 0 4px; padding: 10px 12px; border: 1px solid #b9772f; background: rgba(185,119,47,.09); }
+.hd-card .hd-ic { font-size: 1.3rem; color: #b9772f; line-height: 1; }
+.hd-card .hd-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; } .hd-card .hd-txt b { font: 600 .9rem/1.25 var(--sans); } .hd-card .hd-txt small { font-size: .74rem; line-height: 1.3; opacity: .85; }
+.hd-card .btn-hd { background: #b9772f; color: #fffbe7; white-space: nowrap; } .hd-card .btn-hd:hover { background: #8a5516; }
+.hd-card.hd-ok { border-color: #6f8f6a; background: rgba(111,143,106,.1); } .hd-card.hd-ok .hd-ic { color: #6f8f6a; }
+.hd-card .zona-barra { margin: 4px 0 0; }
 #panorama { position: fixed; inset: 0; z-index: 70; display: flex; flex-direction: column; background: var(--cream, #f8f1e2); color: var(--ink, #24302c); }
 #panorama[hidden] { display: none; }
 #panorama header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 12px 16px 8px; padding-top: max(12px, var(--sa-top, env(safe-area-inset-top))); background: var(--spruce-d, #2d4a43); color: var(--cream, #f8f1e2); }
