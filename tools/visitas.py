@@ -66,7 +66,7 @@ def main():
         d = api(f'stats/{pagina}', start=iso(ini), end=iso(hoy), include_paths=[principal], limit=n)
         return [(s.get('name') or s.get('id') or '', s['count']) for s in d.get('stats', []) if s['count']]
 
-    total = int(str(urllib.request.urlopen('https://skyllion.goatcounter.com/counter/%2Ftresmiles.json?start=2026-10-01', timeout=30).read().decode()).split('"count":"')[1].split('"')[0].replace('.', '').replace(',', '') or 0) + VISITAS_ANTES
+    total = int(str(urllib.request.urlopen('https://skyllion.goatcounter.com/counter/%2Ftresmiles.json?start=2026-10-01', timeout=30).read().decode()).split('"count":"')[1].split('"')[0].translate({ord(c): None for c in '.,\u202f\u00a0 '}) or 0) + VISITAS_ANTES
     dias = visitas(ini, hoy, [principal]); n = sum(dias.values())
     n_ant = sum(visitas(ini_ant, ini, [principal]).values())
     pct = lambda x: f'{round(100 * x / n)} %' if n else '-'

@@ -33,16 +33,16 @@
   "id": "aguja-so-de-cerbillona",
   "cumbre": "aguja-so-de-cerbillona",
   "nombre": "Aguja SO de Cerbillona",
-  "detalle": "Desde Ruta en Cauterets Puntas. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 151,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 181,
+  "version": 2,
   "caja": [
    -23000.0,
    -1000.0,
    -17000.0,
    10000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-aguja-so-de-cerbillona-1/aguja-so-de-cerbillona.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-aguja-so-de-cerbillona-2/aguja-so-de-cerbillona.zip"
  },
  {
   "id": "algas-norte",
@@ -78,16 +78,16 @@
   "id": "aneto",
   "cumbre": "aneto",
   "nombre": "Aneto",
-  "detalle": "Desde Benasque · La Besurta / Llanos del Hospital. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 124,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 397,
+  "version": 2,
   "caja": [
-   43000.0,
+   41000.0,
    10000.0,
-   46000.0,
-   17000.0
+   54000.0,
+   23000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-aneto-1/aneto.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-aneto-2/aneto.zip"
  },
  {
   "id": "aygues-tortes-royo",
@@ -123,16 +123,16 @@
   "id": "balaitus",
   "cumbre": "balaitus",
   "nombre": "Balaitús",
-  "detalle": "Desde La Sarra por Respomuso y la Gran Diagonal, y por los ibones de Arriel. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 186,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 376,
+  "version": 3,
   "caja": [
    -38000.0,
    -8000.0,
-   -32000.0,
-   -1000.0
+   -27000.0,
+   3000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-balaitus-2/balaitus.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-balaitus-3/balaitus.zip"
  },
  {
   "id": "balcon-de-pilatos",
@@ -348,16 +348,16 @@
   "id": "cilindro",
   "cumbre": "cilindro",
   "nombre": "Cilindro de Marboré",
-  "detalle": "Desde la carretera. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 198,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 486,
+  "version": 3,
   "caja": [
    -15000.0,
-   8000.0,
-   -6000.0,
+   4000.0,
+   -5000.0,
    17000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cilindro-2/cilindro.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cilindro-3/cilindro.zip"
  },
  {
   "id": "comadelo",
@@ -453,16 +453,16 @@
   "id": "diente-alba",
   "cumbre": "diente-alba",
   "nombre": "Diente de Alba",
-  "detalle": "Desde Benasque · refugio de La Renclusa. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 91,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 92,
+  "version": 2,
   "caja": [
    41000.0,
    11000.0,
    45000.0,
    15000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-diente-alba-1/diente-alba.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-diente-alba-2/diente-alba.zip"
  },
  {
   "id": "diente-llardana",
@@ -573,16 +573,16 @@
   "id": "espalda-aneto",
   "cumbre": "espalda-aneto",
   "nombre": "Espalda de Aneto",
-  "detalle": "Desde Benasque · La Besurta / Llanos del Hospital. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 155,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 451,
+  "version": 2,
   "caja": [
-   43000.0,
+   41000.0,
    10000.0,
-   47000.0,
-   17000.0
+   54000.0,
+   23000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-espalda-aneto-1/espalda-aneto.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-espalda-aneto-2/espalda-aneto.zip"
  },
  {
   "id": "espalda-del-marbore",
@@ -633,16 +633,16 @@
   "id": "forca-estasen",
   "cumbre": "forca-estasen",
   "nombre": "Forca Estasen",
-  "detalle": "Desde Benasque · valle de Llauset/Remuñe · puente de Coronas. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 116,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm",
+  "mb": 114,
+  "version": 2,
   "caja": [
    44000.0,
    15000.0,
    48000.0,
    19000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-forca-estasen-1/forca-estasen.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-forca-estasen-2/forca-estasen.zip"
  },
  {
   "id": "forcas",
@@ -693,46 +693,46 @@
   "id": "frondiellas",
   "cumbre": "frondiellas",
   "nombre": "Frondella (Frondiellas)",
-  "detalle": "Desde Valle de Tena · embalse de La Sarra (Sallent de Gállego). Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 180,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 357,
+  "version": 2,
   "caja": [
    -38000.0,
    -7000.0,
-   -31000.0,
-   -1000.0
+   -27000.0,
+   3000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-frondiellas-1/frondiellas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-frondiellas-2/frondiellas.zip"
  },
  {
   "id": "gabieto-occidental",
   "cumbre": "gabieto-occidental",
   "nombre": "Gabieto Occidental",
-  "detalle": "Desde Aparcamiento de Bujaruelo. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 155,
-  "version": 3,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 360,
+  "version": 4,
   "caja": [
-   -19000.0,
-   7000.0,
+   -20000.0,
+   1000.0,
    -13000.0,
-   15000.0
+   16000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gabieto-occidental-3/gabieto-occidental.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gabieto-occidental-4/gabieto-occidental.zip"
  },
  {
   "id": "garmo",
   "cumbre": "garmo",
   "nombre": "Garmo Negro",
-  "detalle": "Desde Valle de Tena · Baños de Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 88,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 544,
+  "version": 2,
   "caja": [
-   -32000.0,
-   0.0,
+   -40000.0,
+   -6000.0,
    -27000.0,
-   3000.0
+   7000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-garmo-1/garmo.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-garmo-2/garmo.zip"
  },
  {
   "id": "gralleras-sur",
@@ -753,61 +753,61 @@
   "id": "bachimala",
   "cumbre": "bachimala",
   "nombre": "Gran Bachimala",
-  "detalle": "Desde Refugio de Marradetas. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 298,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 364,
+  "version": 3,
   "caja": [
-   18000.0,
+   13000.0,
    8000.0,
    24000.0,
    25000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-bachimala-2/bachimala.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-bachimala-3/bachimala.zip"
  },
  {
   "id": "gran-facha",
   "cumbre": "gran-facha",
   "nombre": "Gran Facha",
-  "detalle": "Desde Valle de Tena · Baños de Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 116,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 365,
+  "version": 2,
   "caja": [
-   -29000.0,
-   -4000.0,
-   -26000.0,
+   -38000.0,
+   -6000.0,
+   -25000.0,
    3000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gran-facha-1/gran-facha.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gran-facha-2/gran-facha.zip"
  },
  {
   "id": "gran-eriste",
   "cumbre": "gran-eriste",
   "nombre": "Gran Pico de Eriste",
-  "detalle": "Desde Plleta de l'Estallo. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 272,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm",
+  "mb": 427,
+  "version": 3,
   "caja": [
    23000.0,
-   14000.0,
-   31000.0,
+   13000.0,
+   35000.0,
    24000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gran-eriste-2/gran-eriste.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gran-eriste-3/gran-eriste.zip"
  },
  {
   "id": "vignemale",
   "cumbre": "vignemale",
   "nombre": "Gran Vignemale",
-  "detalle": "Desde Valle de Bujaruelo (Torla) o valle de Ossoue (Francia). Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 86,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 232,
+  "version": 3,
   "caja": [
    -22000.0,
    -1000.0,
    -16000.0,
-   3000.0
+   10000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-vignemale-2/vignemale.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-vignemale-3/vignemale.zip"
  },
  {
   "id": "grand-pic-d-arratille",
@@ -843,16 +843,16 @@
   "id": "hito-occidental-del-perdiguero",
   "cumbre": "hito-occidental-del-perdiguero",
   "nombre": "Hito Occidental del Perdiguero",
-  "detalle": "Desde Parking de Literola (Benasque). Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 209,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 249,
+  "version": 3,
   "caja": [
    32000.0,
    7000.0,
    41000.0,
    13000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-hito-occidental-del-perdiguero-2/hito-occidental-del-perdiguero.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-hito-occidental-del-perdiguero-3/hito-occidental-del-perdiguero.zip"
  },
  {
   "id": "infierno-occidental",
@@ -903,16 +903,16 @@
   "id": "munia",
   "cumbre": "munia",
   "nombre": "La Munia",
-  "detalle": "Desde La Sarra. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 227,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 422,
+  "version": 3,
   "caja": [
    -3000.0,
-   6000.0,
-   3000.0,
+   4000.0,
+   9000.0,
    15000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-munia-2/munia.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-munia-3/munia.zip"
  },
  {
   "id": "la-pala-el-millar",
@@ -948,16 +948,16 @@
   "id": "espadas",
   "cumbre": "espadas",
   "nombre": "Las Espadas",
-  "detalle": "Desde Benasque · valle de Eriste (parking de la Espigantosa). Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 144,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 344,
+  "version": 2,
   "caja": [
    25000.0,
-   13000.0,
-   31000.0,
-   19000.0
+   10000.0,
+   35000.0,
+   20000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-espadas-1/espadas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-espadas-2/espadas.zip"
  },
  {
   "id": "les-pics-jumeaux",
@@ -1129,16 +1129,16 @@
   "id": "perdido",
   "cumbre": "perdido",
   "nombre": "Monte Perdido",
-  "detalle": "Desde la Pradera de Ordesa por el refugio de Góriz. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 182,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 477,
+  "version": 3,
   "caja": [
    -15000.0,
-   10000.0,
+   4000.0,
    -5000.0,
    17000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-perdido-2/perdido.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-perdido-3/perdido.zip"
  },
  {
   "id": "monte-sarase",
@@ -1309,31 +1309,31 @@
   "id": "pequeno-bachimala",
   "cumbre": "pequeno-bachimala",
   "nombre": "Pequeño Bachimala",
-  "detalle": "Desde el refugio de Tabernés (valle de Chistau): Ledormeur, Punta del Ibón, Pequeño Bachimala, Marcos Feliu y Abeille. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 115,
-  "version": 3,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 133,
+  "version": 4,
   "caja": [
    19000.0,
    6000.0,
    24000.0,
    13000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pequeno-bachimala-3/pequeno-bachimala.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pequeno-bachimala-4/pequeno-bachimala.zip"
  },
  {
   "id": "perdiguero",
   "cumbre": "perdiguero",
   "nombre": "Perdiguero",
-  "detalle": "Desde Cabaña de Santa Ana. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 278,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 533,
+  "version": 3,
   "caja": [
-   32000.0,
+   26000.0,
    8000.0,
    42000.0,
-   15000.0
+   19000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-perdiguero-2/perdiguero.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-perdiguero-3/perdiguero.zip"
  },
  {
   "id": "petit-pic-des-moines",
@@ -1969,16 +1969,16 @@
   "id": "abadias",
   "cumbre": "abadias",
   "nombre": "Pico Abadías",
-  "detalle": "Desde Benasque · La Besurta. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 160,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 166,
+  "version": 2,
   "caja": [
    42000.0,
    10000.0,
    47000.0,
    16000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-abadias-1/abadias.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-abadias-2/abadias.zip"
  },
  {
   "id": "pico-airal",
@@ -2104,16 +2104,16 @@
   "id": "cerbillona",
   "cumbre": "cerbillona",
   "nombre": "Pico Cerbillona",
-  "detalle": "Desde Barrage d'Ossoue. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 210,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 354,
+  "version": 3,
   "caja": [
    -23000.0,
    -1000.0,
    -16000.0,
    10000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerbillona-2/cerbillona.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerbillona-3/cerbillona.zip"
  },
  {
   "id": "margalida",
@@ -2239,31 +2239,31 @@
   "id": "robinera",
   "cumbre": "robinera",
   "nombre": "Pico Robiñera",
-  "detalle": "Desde Refugio de la Larri. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 128,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 277,
+  "version": 3,
   "caja": [
    -3000.0,
-   7000.0,
+   4000.0,
    3000.0,
-   12000.0
+   15000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-robinera-2/robinera.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-robinera-3/robinera.zip"
  },
  {
   "id": "russell",
   "cumbre": "russell",
   "nombre": "Pico Russell",
-  "detalle": "Desde Ribagorza · embalse de Llauset (Aneto). Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 126,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 391,
+  "version": 2,
   "caja": [
-   45000.0,
-   17000.0,
-   49000.0,
+   41000.0,
+   10000.0,
+   54000.0,
    23000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-russell-1/russell.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-russell-2/russell.zip"
  },
  {
   "id": "pico-salvaguardia",
@@ -2329,31 +2329,31 @@
   "id": "vallibierna",
   "cumbre": "vallibierna",
   "nombre": "Pico Vallibierna",
-  "detalle": "Desde Ribagorza · presa de Llauset (Aneto). Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 139,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm",
+  "mb": 136,
+  "version": 2,
   "caja": [
    43000.0,
    19000.0,
    49000.0,
    23000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-vallibierna-1/vallibierna.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-vallibierna-2/vallibierna.zip"
  },
  {
   "id": "alba",
   "cumbre": "alba",
   "nombre": "Pico de Alba",
-  "detalle": "Desde La Besurta (3 h 30 min); Balneario de Benasque (3 h 45 min). Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 89,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 604,
+  "version": 2,
   "caja": [
-   38000.0,
-   11000.0,
-   43000.0,
-   14000.0
+   36000.0,
+   9000.0,
+   54000.0,
+   21000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-alba-1/alba.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-alba-2/alba.zip"
  },
  {
   "id": "pico-de-anayet",
@@ -2374,16 +2374,16 @@
   "id": "araguells",
   "cumbre": "araguells",
   "nombre": "Pico de Aragüells",
-  "detalle": "Desde Embalse de Llauset. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 227,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 533,
+  "version": 3,
   "caja": [
-   41000.0,
-   15000.0,
-   49000.0,
+   37000.0,
+   10000.0,
+   54000.0,
    23000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-araguells-2/araguells.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-araguells-3/araguells.zip"
  },
  {
   "id": "pico-de-barrosa",
@@ -2404,16 +2404,16 @@
   "id": "pico-de-boum",
   "cumbre": "pico-de-boum",
   "nombre": "Pico de Boum",
-  "detalle": "Desde Abrigo de la Besurta. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 220,
-  "version": 4,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 460,
+  "version": 5,
   "caja": [
    35000.0,
    6000.0,
-   45000.0,
-   12000.0
+   50000.0,
+   16000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-boum-4/pico-de-boum.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-boum-5/pico-de-boum.zip"
  },
  {
   "id": "pico-de-cambales",
@@ -2464,31 +2464,31 @@
   "id": "culfreda",
   "cumbre": "culfreda",
   "nombre": "Pico de Culfreda",
-  "detalle": "Desde la carretera. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 204,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 219,
+  "version": 3,
   "caja": [
    17000.0,
    6000.0,
    22000.0,
    19000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-culfreda-2/culfreda.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-culfreda-3/culfreda.zip"
  },
  {
   "id": "pico-de-eriste-sur",
   "cumbre": "pico-de-eriste-sur",
   "nombre": "Pico de Eriste Sur",
-  "detalle": "Desde Plleta de l'Estallo. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 225,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm",
+  "mb": 381,
+  "version": 3,
   "caja": [
    21000.0,
    12000.0,
-   31000.0,
-   19000.0
+   35000.0,
+   20000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-eriste-sur-2/pico-de-eriste-sur.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-eriste-sur-3/pico-de-eriste-sur.zip"
  },
  {
   "id": "pico-de-guerreys-ou-de-bacou",
@@ -2554,16 +2554,16 @@
   "id": "pavots",
   "cumbre": "pavots",
   "nombre": "Pico de Pavots",
-  "detalle": "Desde Benasque · valle de Eriste (refugio Ángel Orús). Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 115,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 344,
+  "version": 2,
   "caja": [
    25000.0,
-   14000.0,
-   31000.0,
-   19000.0
+   10000.0,
+   35000.0,
+   20000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pavots-1/pavots.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pavots-2/pavots.zip"
  },
  {
   "id": "pico-de-peyrelue-o-peiralun",
@@ -2599,16 +2599,16 @@
   "id": "tempestades",
   "cumbre": "tempestades",
   "nombre": "Pico de Tempestades",
-  "detalle": "Desde Abrigo de la Besurta. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 191,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 393,
+  "version": 3,
   "caja": [
    41000.0,
    10000.0,
-   46000.0,
-   20000.0
+   54000.0,
+   23000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tempestades-2/tempestades.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tempestades-3/tempestades.zip"
  },
  {
   "id": "pico-de-yesero",
@@ -2644,31 +2644,31 @@
   "id": "maladeta",
   "cumbre": "maladeta",
   "nombre": "Pico de la Maladeta",
-  "detalle": "Desde Abrigo de la Besurta. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 85,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 488,
+  "version": 3,
   "caja": [
    42000.0,
    10000.0,
-   45000.0,
-   15000.0
+   54000.0,
+   23000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-maladeta-2/maladeta.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-maladeta-3/maladeta.zip"
  },
  {
   "id": "paul",
   "cumbre": "paul",
   "nombre": "Pico de la Paúl",
-  "detalle": "Desde Benasque · valle de Eriste (parking de la Espigantosa). Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 166,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 373,
+  "version": 2,
   "caja": [
    26000.0,
-   12000.0,
-   31000.0,
-   19000.0
+   10000.0,
+   35000.0,
+   20000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-paul-1/paul.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-paul-2/paul.zip"
  },
  {
   "id": "pico-de-la-sarronera",
@@ -2719,46 +2719,46 @@
   "id": "arnales",
   "cumbre": "arnales",
   "nombre": "Pico de los Arnales",
-  "detalle": "Desde Valle de Tena · Baños de Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 87,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 504,
+  "version": 2,
   "caja": [
-   -31000.0,
-   -1000.0,
+   -40000.0,
+   -6000.0,
    -27000.0,
-   3000.0
+   7000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-arnales-1/arnales.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-arnales-2/arnales.zip"
  },
  {
   "id": "veteranos",
   "cumbre": "veteranos",
   "nombre": "Pico de los Veteranos",
-  "detalle": "Desde Plleta de l'Estallo. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 217,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 285,
+  "version": 3,
   "caja": [
    26000.0,
    10000.0,
-   32000.0,
+   35000.0,
    19000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-veteranos-2/veteranos.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-veteranos-3/veteranos.zip"
  },
  {
   "id": "pico-del-clot-de-la-hount",
   "cumbre": "pico-del-clot-de-la-hount",
   "nombre": "Pico del Clot de la Hount",
-  "detalle": "Desde Refugio de Baysellance (Gavarnie, Francia). Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 100,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 253,
+  "version": 3,
   "caja": [
    -22000.0,
    -1000.0,
    -15000.0,
-   3000.0
+   10000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-del-clot-de-la-hount-2/pico-del-clot-de-la-hount.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-del-clot-de-la-hount-3/pico-del-clot-de-la-hount.zip"
  },
  {
   "id": "pico-del-fraile",
@@ -2884,31 +2884,31 @@
   "id": "infiernos",
   "cumbre": "infiernos",
   "nombre": "Picos del Infierno",
-  "detalle": "Desde Valle de Tena · Baños de Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 172,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 575,
+  "version": 2,
   "caja": [
-   -32000.0,
-   -3000.0,
+   -40000.0,
+   -6000.0,
    -26000.0,
-   3000.0
+   7000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-infiernos-1/infiernos.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-infiernos-2/infiernos.zip"
  },
  {
   "id": "posets",
   "cumbre": "posets",
   "nombre": "Posets",
-  "detalle": "Desde Benasque · valle de Eriste (parking de la Espigantosa). Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 124,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 333,
+  "version": 2,
   "caja": [
    26000.0,
-   13000.0,
-   31000.0,
-   19000.0
+   10000.0,
+   35000.0,
+   20000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-posets-1/posets.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-posets-2/posets.zip"
  },
  {
   "id": "presin",
@@ -3439,16 +3439,16 @@
   "id": "astorg",
   "cumbre": "astorg",
   "nombre": "Punta de Astorg",
-  "detalle": "Desde Abrigo de la Besurta. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 175,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 408,
+  "version": 3,
   "caja": [
    41000.0,
    10000.0,
-   45000.0,
-   19000.0
+   54000.0,
+   23000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-astorg-2/astorg.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-astorg-3/astorg.zip"
  },
  {
   "id": "punta-de-burrambalo",
@@ -3544,16 +3544,16 @@
   "id": "olas",
   "cumbre": "olas",
   "nombre": "Punta de las Olas",
-  "detalle": "Desde Refugio de la Larri. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 153,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm",
+  "mb": 186,
+  "version": 3,
   "caja": [
    -9000.0,
    10000.0,
-   0.0,
-   14000.0
+   3000.0,
+   15000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-olas-2/olas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-olas-3/olas.zip"
  },
  {
   "id": "punta-del-puerto-viejo",
@@ -3589,16 +3589,16 @@
   "id": "sabre",
   "cumbre": "sabre",
   "nombre": "Punta del Sabre",
-  "detalle": "Desde Cabaña de Lisier. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 181,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 189,
+  "version": 3,
   "caja": [
    18000.0,
    8000.0,
    25000.0,
    16000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-sabre-2/sabre.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-sabre-3/sabre.zip"
  },
  {
   "id": "punta-del-paco",
@@ -3814,16 +3814,16 @@
   "id": "soum",
   "cumbre": "soum",
   "nombre": "Soum de Ramond",
-  "detalle": "Desde la carretera. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 234,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 521,
+  "version": 3,
   "caja": [
    -15000.0,
-   9000.0,
+   4000.0,
    -3000.0,
    17000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-soum-2/soum.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-soum-3/soum.zip"
  },
  {
   "id": "susana-mondarruego",
@@ -3844,31 +3844,31 @@
   "id": "tallon",
   "cumbre": "tallon",
   "nombre": "Tallón",
-  "detalle": "Desde Parking Panoramique. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 161,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 318,
+  "version": 3,
   "caja": [
-   -14000.0,
+   -15000.0,
    4000.0,
    -7000.0,
-   14000.0
+   15000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tallon-2/tallon.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tallon-3/tallon.zip"
  },
  {
   "id": "torre-del-marbore",
   "cumbre": "torre-del-marbore",
   "nombre": "Torre del Marboré",
-  "detalle": "Desde Parking Panoramique. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 210,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 383,
+  "version": 3,
   "caja": [
-   -13000.0,
+   -15000.0,
    4000.0,
    -6000.0,
-   14000.0
+   15000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-torre-del-marbore-2/torre-del-marbore.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-torre-del-marbore-3/torre-del-marbore.zip"
  },
  {
   "id": "tossal-de-buisis",
@@ -4249,16 +4249,16 @@
   "id": "mulleres",
   "cumbre": "mulleres",
   "nombre": "Tuc de Mulleres",
-  "detalle": "Desde Valle de Benás · La Besurta. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 169,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 341,
+  "version": 2,
   "caja": [
    43000.0,
    10000.0,
-   49000.0,
-   17000.0
+   54000.0,
+   23000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mulleres-1/mulleres.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mulleres-2/mulleres.zip"
  },
  {
   "id": "tuc-de-la-tallada",
@@ -4399,16 +4399,16 @@
   "id": "gorgs",
   "cumbre": "gorgs",
   "nombre": "Tuca de Gorgs Blancs",
-  "detalle": "Desde Benasque · valle de Estós (parking de Estós). Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 190,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 377,
+  "version": 3,
   "caja": [
-   28000.0,
+   26000.0,
    7000.0,
    36000.0,
-   17000.0
+   19000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gorgs-2/gorgs.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gorgs-3/gorgs.zip"
  },
  {
   "id": "tuca-de-grist",
@@ -4534,16 +4534,16 @@
   "id": "tuqueta-de-marbore",
   "cumbre": "tuqueta-de-marbore",
   "nombre": "Tuqueta de Marboré",
-  "detalle": "Desde Ruta en Torla. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 141,
-  "version": 1,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm",
+  "mb": 170,
+  "version": 2,
   "caja": [
    -12000.0,
    8000.0,
    -6000.0,
    14000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuqueta-de-marbore-1/tuqueta-de-marbore.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuqueta-de-marbore-2/tuqueta-de-marbore.zip"
  },
  {
   "id": "turonet-de-gorgutes",

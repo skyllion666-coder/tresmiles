@@ -25,7 +25,8 @@ export async function crearPaquete({ scene, geo, terrain, cumbres, veg, base, mo
   };
   const idx = await abre('index.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   if (!idx?.piezas?.length) return null;
-  const L = idx.lado, MAX = movil ? 8 : 14, CARGA = movil ? 2200 : 3200, DESCARGA = CARGA + 1200, FUNDE = 90;
+  const L = idx.lado, MAX = Math.round((movil ? 8 : 14) * (1000 / L) ** 2),   // piezas de 500 m (paquetes nuevos): 4 veces más piezas para la misma zona
+    CARGA = movil ? 2200 : 3200, DESCARGA = CARGA + 1200, FUNDE = 90;
   const porCelda = new Map(idx.piezas.map((d) => [`${Math.round(d.x0 / L)}_${Math.round(d.z0 / L)}`, d]));
   const i0 = Math.min(...idx.piezas.map((d) => Math.round(d.x0 / L))), j0 = Math.min(...idx.piezas.map((d) => Math.round(d.z0 / L)));
   const ni = Math.max(...idx.piezas.map((d) => Math.round(d.x0 / L))) - i0 + 1, nj = Math.max(...idx.piezas.map((d) => Math.round(d.z0 / L))) - j0 + 1;
@@ -93,9 +94,9 @@ export async function crearPaquete({ scene, geo, terrain, cumbres, veg, base, mo
   };
   // tamaño de la ortofoto según la distancia (solo en el móvil): la de delante entera, las vecinas a 2048 px, las lejanas a 1024 px
   const tamPara = (d) => {
-    const c = objetivoUlt; if (!telefono) return 0; if (!c) return 1024;
+    const c = objetivoUlt, k = L / 1000; if (!telefono) return 0; if (!c) return 1024 * k;   // k: piezas de 500 m → la mitad de píxeles a la misma resolución
     const dist = Math.hypot(Math.max(d.x0 - c.x, 0, c.x - d.x0 - L), Math.max(d.z0 - c.z, 0, c.z - d.z0 - L));
-    return dist < 300 ? 0 : dist < 1200 ? 2048 : 1024;
+    return dist < 300 ? 0 : dist < 1200 ? 2048 * k : 1024 * k;
   };
   function ponOrto(p, tex) {
     const { mat, ch, x0, z0, lados } = p, cw = terrain.meta.chunk * geo.dx, cd = terrain.meta.chunk * geo.dz;
