@@ -34,15 +34,15 @@
   "cumbre": "aguja-so-de-cerbillona",
   "nombre": "Aguja SO de Cerbillona",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 228,
-  "version": 4,
+  "mb": 227,
+  "version": 5,
   "caja": [
    -24000.0,
    -1000.0,
    -17000.0,
    10000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-aguja-so-de-cerbillona-4/aguja-so-de-cerbillona.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-aguja-so-de-cerbillona-5/aguja-so-de-cerbillona.zip"
  },
  {
   "id": "algas-norte",
@@ -125,14 +125,14 @@
   "nombre": "Balaitús",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
   "mb": 444,
-  "version": 5,
+  "version": 6,
   "caja": [
    -38000.0,
    -8000.0,
    -26000.0,
    4000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-balaitus-5/balaitus.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-balaitus-6/balaitus.zip"
  },
  {
   "id": "balcon-de-pilatos",
@@ -214,15 +214,15 @@
   "cumbre": "casco",
   "nombre": "Casco de Marboré",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 412,
-  "version": 4,
+  "mb": 410,
+  "version": 5,
   "caja": [
    -15000.0,
    4000.0,
    -5500.0,
    15000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-casco-4/casco.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-casco-5/casco.zip"
  },
  {
   "id": "castiello-mayor",
@@ -349,15 +349,15 @@
   "cumbre": "cilindro",
   "nombre": "Cilindro de Marboré",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 557,
-  "version": 5,
+  "mb": 549,
+  "version": 6,
   "caja": [
    -15000.0,
    2500.0,
    -4500.0,
    17000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cilindro-5/cilindro.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cilindro-6/cilindro.zip"
  },
  {
   "id": "comadelo",
@@ -694,45 +694,45 @@
   "cumbre": "frondiellas",
   "nombre": "Frondella (Frondiellas)",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 382,
-  "version": 3,
+  "mb": 431,
+  "version": 4,
   "caja": [
    -38000.0,
-   -7000.0,
-   -27000.0,
-   3000.0
+   -7500.0,
+   -26000.0,
+   4000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-frondiellas-3/frondiellas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-frondiellas-4/frondiellas.zip"
  },
  {
   "id": "gabieto-occidental",
   "cumbre": "gabieto-occidental",
   "nombre": "Gabieto Occidental",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 383,
-  "version": 5,
+  "mb": 387,
+  "version": 6,
   "caja": [
    -20000.0,
    1000.0,
    -13000.0,
    16000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gabieto-occidental-5/gabieto-occidental.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gabieto-occidental-6/gabieto-occidental.zip"
  },
  {
   "id": "garmo",
   "cumbre": "garmo",
   "nombre": "Garmo Negro",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 580,
-  "version": 3,
+  "mb": 660,
+  "version": 4,
   "caja": [
    -40000.0,
-   -6000.0,
-   -27000.0,
+   -7500.0,
+   -26000.0,
    7000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-garmo-3/garmo.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-garmo-4/garmo.zip"
  },
  {
   "id": "gralleras-sur",
@@ -769,30 +769,30 @@
   "cumbre": "gran-facha",
   "nombre": "Gran Facha",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 392,
-  "version": 3,
+  "mb": 508,
+  "version": 4,
   "caja": [
    -38000.0,
-   -6000.0,
-   -25000.0,
+   -7500.0,
+   -24500.0,
    3000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gran-facha-3/gran-facha.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gran-facha-4/gran-facha.zip"
  },
  {
   "id": "gran-eriste",
   "cumbre": "gran-eriste",
   "nombre": "Gran Pico de Eriste",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 456,
-  "version": 4,
+  "mb": 510,
+  "version": 5,
   "caja": [
    23000.0,
-   13000.0,
+   12500.0,
    35000.0,
    24000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gran-eriste-4/gran-eriste.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gran-eriste-5/gran-eriste.zip"
  },
  {
   "id": "vignemale",
@@ -844,15 +844,15 @@
   "cumbre": "hito-occidental-del-perdiguero",
   "nombre": "Hito Occidental del Perdiguero",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 262,
-  "version": 4,
+  "mb": 264,
+  "version": 5,
   "caja": [
    32000.0,
    7000.0,
    41000.0,
    13000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-hito-occidental-del-perdiguero-4/hito-occidental-del-perdiguero.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-hito-occidental-del-perdiguero-5/hito-occidental-del-perdiguero.zip"
  },
  {
   "id": "infierno-occidental",
@@ -904,15 +904,15 @@
   "cumbre": "munia",
   "nombre": "La Munia",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 450,
-  "version": 4,
+  "mb": 448,
+  "version": 5,
   "caja": [
    -3000.0,
    4000.0,
    9000.0,
    15000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-munia-4/munia.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-munia-5/munia.zip"
  },
  {
   "id": "la-pala-el-millar",
@@ -950,14 +950,14 @@
   "nombre": "Las Espadas",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
   "mb": 472,
-  "version": 4,
+  "version": 5,
   "caja": [
    25000.0,
    9000.0,
    35000.0,
    20000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-espadas-4/espadas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-espadas-5/espadas.zip"
  },
  {
   "id": "les-pics-jumeaux",
@@ -1130,15 +1130,15 @@
   "cumbre": "perdido",
   "nombre": "Monte Perdido",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 505,
-  "version": 4,
+  "mb": 498,
+  "version": 5,
   "caja": [
    -15000.0,
    4000.0,
    -5000.0,
    17000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-perdido-4/perdido.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-perdido-5/perdido.zip"
  },
  {
   "id": "monte-sarase",
@@ -1310,15 +1310,15 @@
   "cumbre": "pequeno-bachimala",
   "nombre": "Pequeño Bachimala",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 144,
-  "version": 5,
+  "mb": 145,
+  "version": 6,
   "caja": [
    19000.0,
    6000.0,
    24000.0,
    13000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pequeno-bachimala-5/pequeno-bachimala.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pequeno-bachimala-6/pequeno-bachimala.zip"
  },
  {
   "id": "perdiguero",
@@ -2105,15 +2105,15 @@
   "cumbre": "cerbillona",
   "nombre": "Pico Cerbillona",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 453,
-  "version": 5,
+  "mb": 446,
+  "version": 6,
   "caja": [
    -24000.0,
    -2000.0,
    -15000.0,
    10000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerbillona-5/cerbillona.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerbillona-6/cerbillona.zip"
  },
  {
   "id": "margalida",
@@ -2165,15 +2165,15 @@
   "cumbre": "montferrat",
   "nombre": "Pico Montferrat",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 272,
-  "version": 3,
+  "mb": 323,
+  "version": 4,
   "caja": [
    -22000.0,
-   -1000.0,
-   -15000.0,
+   -1500.0,
+   -13500.0,
    10000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-montferrat-3/montferrat.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-montferrat-4/montferrat.zip"
  },
  {
   "id": "pico-occidental-de-la-cascada",
@@ -2465,15 +2465,15 @@
   "cumbre": "culfreda",
   "nombre": "Pico de Culfreda",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 284,
-  "version": 5,
+  "mb": 287,
+  "version": 6,
   "caja": [
    17000.0,
    6000.0,
    23000.0,
    19000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-culfreda-5/culfreda.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-culfreda-6/culfreda.zip"
  },
  {
   "id": "pico-de-eriste-sur",
@@ -2555,15 +2555,15 @@
   "cumbre": "pavots",
   "nombre": "Pico de Pavots",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 368,
-  "version": 3,
+  "mb": 476,
+  "version": 4,
   "caja": [
    25000.0,
-   10000.0,
+   9000.0,
    35000.0,
    20000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pavots-3/pavots.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pavots-4/pavots.zip"
  },
  {
   "id": "pico-de-peyrelue-o-peiralun",
@@ -2645,15 +2645,15 @@
   "cumbre": "maladeta",
   "nombre": "Pico de la Maladeta",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 521,
-  "version": 4,
+  "mb": 566,
+  "version": 5,
   "caja": [
    42000.0,
-   10000.0,
+   8500.0,
    54000.0,
    23000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-maladeta-4/maladeta.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-maladeta-5/maladeta.zip"
  },
  {
   "id": "paul",
@@ -2661,14 +2661,14 @@
   "nombre": "Pico de la Paúl",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
   "mb": 396,
-  "version": 3,
+  "version": 4,
   "caja": [
    26000.0,
    10000.0,
    35000.0,
    20000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-paul-3/paul.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-paul-4/paul.zip"
  },
  {
   "id": "pico-de-la-sarronera",
@@ -3546,14 +3546,14 @@
   "nombre": "Punta de las Olas",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
   "mb": 204,
-  "version": 4,
+  "version": 5,
   "caja": [
    -9000.0,
    10000.0,
    3000.0,
    15000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-olas-4/olas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-olas-5/olas.zip"
  },
  {
   "id": "punta-del-puerto-viejo",
@@ -4250,15 +4250,15 @@
   "cumbre": "mulleres",
   "nombre": "Tuc de Mulleres",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 371,
-  "version": 3,
+  "mb": 413,
+  "version": 4,
   "caja": [
    43000.0,
-   10000.0,
+   8500.0,
    54000.0,
    23000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mulleres-3/mulleres.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mulleres-4/mulleres.zip"
  },
  {
   "id": "tuc-de-la-tallada",
@@ -4400,15 +4400,15 @@
   "cumbre": "gorgs",
   "nombre": "Tuca de Gorgs Blancs",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 404,
-  "version": 4,
+  "mb": 551,
+  "version": 5,
   "caja": [
    26000.0,
-   7000.0,
+   5500.0,
    36000.0,
    19000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gorgs-4/gorgs.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gorgs-5/gorgs.zip"
  },
  {
   "id": "tuca-de-grist",
