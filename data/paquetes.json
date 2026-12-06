@@ -3,16 +3,16 @@
   "id": "a-moleta",
   "cumbre": "a-moleta",
   "nombre": "A Moleta",
-  "detalle": "Desde Ruta en Los Arañones. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 66,
-  "version": 1,
+  "detalle": "Desde Ruta en Los Arañones. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 73,
+  "version": 2,
   "caja": [
    -52000.0,
    2000.0,
    -48000.0,
    5000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-a-moleta-1/a-moleta.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-a-moleta-2/a-moleta.zip"
  },
  {
   "id": "a-raca",
@@ -48,31 +48,31 @@
   "id": "algas-norte",
   "cumbre": "algas-norte",
   "nombre": "Algas Norte",
-  "detalle": "Desde Balneario de Panticosa; aparcamiento junto al refugio de Casa de Piedra. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 88,
-  "version": 1,
+  "detalle": "Desde Balneario de Panticosa; aparcamiento junto al refugio de Casa de Piedra. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 95,
+  "version": 2,
   "caja": [
    -32000.0,
    0.0,
    -27000.0,
    3000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-algas-norte-1/algas-norte.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-algas-norte-2/algas-norte.zip"
  },
  {
   "id": "algas-se",
   "cumbre": "algas-se",
   "nombre": "Algas SE",
-  "detalle": "Desde Balneario de Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 88,
-  "version": 1,
+  "detalle": "Desde Balneario de Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 95,
+  "version": 2,
   "caja": [
    -32000.0,
    0.0,
    -27000.0,
    3000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-algas-se-1/algas-se.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-algas-se-2/algas-se.zip"
  },
  {
   "id": "aneto",
@@ -108,16 +108,16 @@
   "id": "bacun-norte",
   "cumbre": "bacun-norte",
   "nombre": "Bacún Norte",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 84,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 92,
+  "version": 2,
   "caja": [
    -49000.0,
    10000.0,
    -46000.0,
    16000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-bacun-norte-1/bacun-norte.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-bacun-norte-2/bacun-norte.zip"
  },
  {
   "id": "balaitus",
@@ -138,61 +138,61 @@
   "id": "balcon-de-pilatos",
   "cumbre": "balcon-de-pilatos",
   "nombre": "Balcón de Pilatos",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 13,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 17,
+  "version": 2,
   "caja": [
    -43000.0,
    10000.0,
    -41000.0,
    11000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-balcon-de-pilatos-1/balcon-de-pilatos.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-balcon-de-pilatos-2/balcon-de-pilatos.zip"
  },
  {
   "id": "baziero-oriental",
   "cumbre": "baziero-oriental",
   "nombre": "Baziero Oriental",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 110,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 118,
+  "version": 2,
   "caja": [
    28000.0,
    33000.0,
    34000.0,
    36000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-baziero-oriental-1/baziero-oriental.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-baziero-oriental-2/baziero-oriental.zip"
  },
  {
   "id": "bones",
   "cumbre": "bones",
   "nombre": "Bonés",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 58,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 64,
+  "version": 2,
   "caja": [
    -48000.0,
    49000.0,
    -44000.0,
    52000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-bones-1/bones.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-bones-2/bones.zip"
  },
  {
   "id": "cabezo-de-guara",
   "cumbre": "cabezo-de-guara",
   "nombre": "Cabezo de Guara",
-  "detalle": "Desde Pedruel. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 88,
-  "version": 1,
+  "detalle": "Desde Pedruel. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 94,
+  "version": 2,
   "caja": [
    -23000.0,
    50000.0,
    -20000.0,
    55000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cabezo-de-guara-1/cabezo-de-guara.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cabezo-de-guara-2/cabezo-de-guara.zip"
  },
  {
   "id": "cap-dera-picada",
@@ -228,121 +228,121 @@
   "id": "castiello-mayor",
   "cumbre": "castiello-mayor",
   "nombre": "Castiello Mayor",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 59,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 65,
+  "version": 2,
   "caja": [
    0.0,
    21000.0,
    3000.0,
    25000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-castiello-mayor-1/castiello-mayor.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-castiello-mayor-2/castiello-mayor.zip"
  },
  {
   "id": "castiello-d-os-santos-a-creu",
   "cumbre": "castiello-d-os-santos-a-creu",
   "nombre": "Castiello d'os Santos / A Creu",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 38,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 42,
+  "version": 2,
   "caja": [
    -12000.0,
    59000.0,
    -10000.0,
    62000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-castiello-d-os-santos-a-creu-1/castiello-d-os-santos-a-creu.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-castiello-d-os-santos-a-creu-2/castiello-d-os-santos-a-creu.zip"
  },
  {
   "id": "cerro-chinestruso",
   "cumbre": "cerro-chinestruso",
   "nombre": "Cerro Chinestruso",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 27,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 31,
+  "version": 2,
   "caja": [
    -14000.0,
    55000.0,
    -12000.0,
    57000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-chinestruso-1/cerro-chinestruso.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-chinestruso-2/cerro-chinestruso.zip"
  },
  {
   "id": "cerro-coton",
   "cumbre": "cerro-coton",
   "nombre": "Cerro Cotón",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 12,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 15,
+  "version": 2,
   "caja": [
    -13000.0,
    48000.0,
    -11000.0,
    49000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-coton-1/cerro-coton.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-coton-2/cerro-coton.zip"
  },
  {
   "id": "cerro-estillero",
   "cumbre": "cerro-estillero",
   "nombre": "Cerro Estillero",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 25,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 29,
+  "version": 2,
   "caja": [
    -39000.0,
    54000.0,
    -37000.0,
    56000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-estillero-1/cerro-estillero.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-estillero-2/cerro-estillero.zip"
  },
  {
   "id": "cerro-gordo",
   "cumbre": "cerro-gordo",
   "nombre": "Cerro Gordo",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 22,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 26,
+  "version": 2,
   "caja": [
    -18000.0,
    45000.0,
    -16000.0,
    47000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-gordo-1/cerro-gordo.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-gordo-2/cerro-gordo.zip"
  },
  {
   "id": "cerro-de-las-canales",
   "cumbre": "cerro-de-las-canales",
   "nombre": "Cerro de las Canales",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 70,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 78,
+  "version": 2,
   "caja": [
    -43000.0,
    12000.0,
    -40000.0,
    18000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-de-las-canales-1/cerro-de-las-canales.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-de-las-canales-2/cerro-de-las-canales.zip"
  },
  {
   "id": "cerro-del-morral",
   "cumbre": "cerro-del-morral",
   "nombre": "Cerro del Morral",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 6,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 9,
+  "version": 2,
   "caja": [
    -29000.0,
    9000.0,
    -28000.0,
    10000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-del-morral-1/cerro-del-morral.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-del-morral-2/cerro-del-morral.zip"
  },
  {
   "id": "cilindro",
@@ -363,31 +363,31 @@
   "id": "comadelo",
   "cumbre": "comadelo",
   "nombre": "Comadelo",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 72,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 80,
+  "version": 2,
   "caja": [
    44000.0,
    28000.0,
    48000.0,
    32000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-comadelo-1/comadelo.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-comadelo-2/comadelo.zip"
  },
  {
   "id": "cornadelo",
   "cumbre": "cornadelo",
   "nombre": "Cornadelo",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 104,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 114,
+  "version": 2,
   "caja": [
    44000.0,
    26000.0,
    48000.0,
    32000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cornadelo-1/cornadelo.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cornadelo-2/cornadelo.zip"
  },
  {
   "id": "corona-de-los-farallones",
@@ -408,46 +408,46 @@
   "id": "cotiella",
   "cumbre": "cotiella",
   "nombre": "Cotiella",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 132,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 143,
+  "version": 2,
   "caja": [
    16000.0,
    27000.0,
    24000.0,
    31000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cotiella-1/cotiella.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cotiella-2/cotiella.zip"
  },
  {
   "id": "crapamote",
   "cumbre": "crapamote",
   "nombre": "Crapamote",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 53,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 59,
+  "version": 2,
   "caja": [
    -9000.0,
    43000.0,
    -6000.0,
    46000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-crapamote-1/crapamote.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-crapamote-2/crapamote.zip"
  },
  {
   "id": "cruz-de-san-jorge",
   "cumbre": "cruz-de-san-jorge",
   "nombre": "Cruz de San Jorge",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 24,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 28,
+  "version": 2,
   "caja": [
    -11000.0,
    45000.0,
    -9000.0,
    47000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cruz-de-san-jorge-1/cruz-de-san-jorge.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cruz-de-san-jorge-2/cruz-de-san-jorge.zip"
  },
  {
   "id": "diente-alba",
@@ -468,106 +468,106 @@
   "id": "diente-llardana",
   "cumbre": "diente-llardana",
   "nombre": "Diente de Llardana",
-  "detalle": "Desde Benasque · valle de Eriste (parking de la Espigantosa). Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 124,
-  "version": 1,
+  "detalle": "Desde Benasque · valle de Eriste (parking de la Espigantosa). Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 135,
+  "version": 2,
   "caja": [
    26000.0,
    13000.0,
    31000.0,
    19000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-diente-llardana-1/diente-llardana.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-diente-llardana-2/diente-llardana.zip"
  },
  {
   "id": "el-coronaz",
   "cumbre": "el-coronaz",
   "nombre": "El Coronaz",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 80,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 87,
+  "version": 2,
   "caja": [
    -24000.0,
    47000.0,
    -18000.0,
    50000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-el-coronaz-1/el-coronaz.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-el-coronaz-2/el-coronaz.zip"
  },
  {
   "id": "el-proyectil",
   "cumbre": "el-proyectil",
   "nombre": "El Proyectil",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 256,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 270,
+  "version": 2,
   "caja": [
    -33000.0,
    52000.0,
    -27000.0,
    61000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-el-proyectil-1/el-proyectil.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-el-proyectil-2/el-proyectil.zip"
  },
  {
   "id": "el-punton",
   "cumbre": "el-punton",
   "nombre": "El Puntón",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 12,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 15,
+  "version": 2,
   "caja": [
    -14000.0,
    43000.0,
    -12000.0,
    44000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-el-punton-1/el-punton.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-el-punton-2/el-punton.zip"
  },
  {
   "id": "el-puro",
   "cumbre": "el-puro",
   "nombre": "El Puro · 1.095 m, cerca de Santa Eulalia la Mayor",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 34,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 38,
+  "version": 2,
   "caja": [
    -33000.0,
    58000.0,
    -31000.0,
    61000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-el-puro-1/el-puro.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-el-puro-2/el-puro.zip"
  },
  {
   "id": "el-turbon",
   "cumbre": "el-turbon",
   "nombre": "El Turbón",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 81,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 87,
+  "version": 2,
   "caja": [
    31000.0,
    39000.0,
    36000.0,
    42000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-el-turbon-1/el-turbon.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-el-turbon-2/el-turbon.zip"
  },
  {
   "id": "ereta-de-la-viana",
   "cumbre": "ereta-de-la-viana",
   "nombre": "Ereta de la Viaña",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 25,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 29,
+  "version": 2,
   "caja": [
    -22000.0,
    45000.0,
    -20000.0,
    47000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-ereta-de-la-viana-1/ereta-de-la-viana.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-ereta-de-la-viana-2/ereta-de-la-viana.zip"
  },
  {
   "id": "espalda-aneto",
@@ -603,31 +603,31 @@
   "id": "espigolar",
   "cumbre": "espigolar",
   "nombre": "Espigolar",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 67,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 72,
+  "version": 2,
   "caja": [
    -22000.0,
    60000.0,
    -18000.0,
    63000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-espigolar-1/espigolar.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-espigolar-2/espigolar.zip"
  },
  {
   "id": "fajalato",
   "cumbre": "fajalato",
   "nombre": "Fajalato",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 76,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 83,
+  "version": 2,
   "caja": [
    -34000.0,
    13000.0,
    -31000.0,
    18000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-fajalato-1/fajalato.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-fajalato-2/fajalato.zip"
  },
  {
   "id": "forca-estasen",
@@ -648,31 +648,31 @@
   "id": "forcas",
   "cumbre": "forcas",
   "nombre": "Forcas",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 93,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 102,
+  "version": 2,
   "caja": [
    -16000.0,
    51000.0,
    -11000.0,
    56000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-forcas-1/forcas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-forcas-2/forcas.zip"
  },
  {
   "id": "forqueta-dos-guertos",
   "cumbre": "forqueta-dos-guertos",
   "nombre": "Forqueta D´os Güertos",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 27,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 32,
+  "version": 2,
   "caja": [
    -38000.0,
    11000.0,
    -36000.0,
    13000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-forqueta-dos-guertos-1/forqueta-dos-guertos.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-forqueta-dos-guertos-2/forqueta-dos-guertos.zip"
  },
  {
   "id": "frondella",
@@ -828,16 +828,16 @@
   "id": "guarra",
   "cumbre": "guarra",
   "nombre": "Guarra",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 47,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 52,
+  "version": 2,
   "caja": [
    -4000.0,
    48000.0,
    -1000.0,
    51000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-guarra-1/guarra.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-guarra-2/guarra.zip"
  },
  {
   "id": "hito-occidental-del-perdiguero",
@@ -888,16 +888,16 @@
   "id": "la-gabardiella",
   "cumbre": "la-gabardiella",
   "nombre": "La Gabardiella",
-  "detalle": "Desde Puente de Lúsera (Belsué). Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 54,
-  "version": 1,
+  "detalle": "Desde Puente de Lúsera (Belsué). Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 60,
+  "version": 2,
   "caja": [
    -35000.0,
    50000.0,
    -31000.0,
    53000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-la-gabardiella-1/la-gabardiella.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-la-gabardiella-2/la-gabardiella.zip"
  },
  {
   "id": "munia",
@@ -933,16 +933,16 @@
   "id": "lacuna-alta",
   "cumbre": "lacuna-alta",
   "nombre": "Lacuna Alta",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 70,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 76,
+  "version": 2,
   "caja": [
    -19000.0,
    55000.0,
    -15000.0,
    59000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-lacuna-alta-1/lacuna-alta.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-lacuna-alta-2/lacuna-alta.zip"
  },
  {
   "id": "espadas",
@@ -978,122 +978,122 @@
   "id": "loma-de-espinabiecho",
   "cumbre": "loma-de-espinabiecho",
   "nombre": "Loma de Espinabiecho",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 128,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 139,
+  "version": 2,
   "caja": [
    -22000.0,
    54000.0,
    -15000.0,
    59000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-loma-de-espinabiecho-1/loma-de-espinabiecho.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-loma-de-espinabiecho-2/loma-de-espinabiecho.zip"
  },
  {
   "id": "lopina",
   "cumbre": "lopina",
   "nombre": "Lopina",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 74,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 80,
+  "version": 2,
   "caja": [
    -42000.0,
    46000.0,
    -37000.0,
    49000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-lopina-1/lopina.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-lopina-2/lopina.zip"
  },
  {
   "id": "mallo-de-las-blancas",
   "cumbre": "mallo-de-las-blancas",
   "nombre": "Mallo de las Blancas",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 28,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 33,
+  "version": 2,
   "caja": [
    -28000.0,
    10000.0,
    -26000.0,
    12000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mallo-de-las-blancas-1/mallo-de-las-blancas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mallo-de-las-blancas-2/mallo-de-las-blancas.zip"
  },
  {
   "id": "mallo-de-las-penas",
   "cumbre": "mallo-de-las-penas",
   "nombre": "Mallo de las Peñas",
-  "detalle": "Desde Ruta en Yésero. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 29,
-  "version": 1,
+  "detalle": "Desde Ruta en Yésero. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 33,
+  "version": 2,
   "caja": [
    -29000.0,
    10000.0,
    -27000.0,
    12000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mallo-de-las-penas-1/mallo-de-las-penas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mallo-de-las-penas-2/mallo-de-las-penas.zip"
  },
  {
   "id": "mallo-pison",
   "cumbre": "mallo-pison",
   "nombre": "Mallos de Riglos",
-  "detalle": "Todos los mallos de Riglos (Pisón, Puro, Firé, Visera, Colorado, Pared de los Buitres, Tornillo…), el pueblo y el Gállego. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 199,
-  "version": 2,
+  "detalle": "Todos los mallos de Riglos (Pisón, Puro, Firé, Visera, Colorado, Pared de los Buitres, Tornillo…), el pueblo y el Gállego. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 209,
+  "version": 3,
   "caja": [
    -71000.0,
    45000.0,
    -65000.0,
    51000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mallo-pison-2/mallo-pison.zip",
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mallo-pison-3/mallo-pison.zip",
   "nombreFijo": true
  },
  {
   "id": "mediodia",
   "cumbre": "mediodia",
   "nombre": "Mediodía",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 88,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 96,
+  "version": 2,
   "caja": [
    16000.0,
    21000.0,
    20000.0,
    26000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mediodia-1/mediodia.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mediodia-2/mediodia.zip"
  },
  {
   "id": "mollon-d-el-yerri",
   "cumbre": "mollon-d-el-yerri",
   "nombre": "Mollón d'el Yerri",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 76,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 84,
+  "version": 2,
   "caja": [
    22000.0,
    19000.0,
    25000.0,
    24000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mollon-d-el-yerri-1/mollon-d-el-yerri.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mollon-d-el-yerri-2/mollon-d-el-yerri.zip"
  },
  {
   "id": "mondiciero",
   "cumbre": "mondiciero",
   "nombre": "Mondiciero",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 59,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 67,
+  "version": 2,
   "caja": [
    -23000.0,
    14000.0,
    -20000.0,
    19000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mondiciero-1/mondiciero.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mondiciero-2/mondiciero.zip"
  },
  {
   "id": "montagne-de-pouchergues",
@@ -1114,16 +1114,16 @@
   "id": "monte-bachesango",
   "cumbre": "monte-bachesango",
   "nombre": "Monte Bachesango",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 151,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 163,
+  "version": 2,
   "caja": [
    -30000.0,
    11000.0,
    -25000.0,
    18000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-monte-bachesango-1/monte-bachesango.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-monte-bachesango-2/monte-bachesango.zip"
  },
  {
   "id": "perdido",
@@ -1144,166 +1144,166 @@
   "id": "monte-sarase",
   "cumbre": "monte-sarase",
   "nombre": "Monte Sarasé",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 88,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 94,
+  "version": 2,
   "caja": [
    -32000.0,
    12000.0,
    -29000.0,
    17000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-monte-sarase-1/monte-sarase.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-monte-sarase-2/monte-sarase.zip"
  },
  {
   "id": "morro-del-ubago",
   "cumbre": "morro-del-ubago",
   "nombre": "Morró del Ubago",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 23,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 27,
+  "version": 2,
   "caja": [
    37000.0,
    16000.0,
    39000.0,
    18000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-morro-del-ubago-1/morro-del-ubago.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-morro-del-ubago-2/morro-del-ubago.zip"
  },
  {
   "id": "o-fronton",
   "cumbre": "o-fronton",
   "nombre": "O Frontón",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 23,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 26,
+  "version": 2,
   "caja": [
    -52000.0,
    47000.0,
    -50000.0,
    49000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-o-fronton-1/o-fronton.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-o-fronton-2/o-fronton.zip"
  },
  {
   "id": "o-porte",
   "cumbre": "o-porte",
   "nombre": "O Porté",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 65,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 71,
+  "version": 2,
   "caja": [
    -52000.0,
    0.0,
    -47000.0,
    2000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-o-porte-1/o-porte.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-o-porte-2/o-porte.zip"
  },
  {
   "id": "o-pui-acuto",
   "cumbre": "o-pui-acuto",
   "nombre": "O Pui Acuto",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 49,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 55,
+  "version": 2,
   "caja": [
    -44000.0,
    55000.0,
    -41000.0,
    58000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-o-pui-acuto-1/o-pui-acuto.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-o-pui-acuto-2/o-pui-acuto.zip"
  },
  {
   "id": "o-zerrolar",
   "cumbre": "o-zerrolar",
   "nombre": "O Zerrolar",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 53,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 58,
+  "version": 2,
   "caja": [
    -50000.0,
    47000.0,
    -47000.0,
    51000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-o-zerrolar-1/o-zerrolar.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-o-zerrolar-2/o-zerrolar.zip"
  },
  {
   "id": "os-ixarruegos",
   "cumbre": "os-ixarruegos",
   "nombre": "Os Ixarruegos",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 14,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 17,
+  "version": 2,
   "caja": [
    14000.0,
    33000.0,
    15000.0,
    35000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-os-ixarruegos-1/os-ixarruegos.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-os-ixarruegos-2/os-ixarruegos.zip"
  },
  {
   "id": "pabellon",
   "cumbre": "pabellon",
   "nombre": "Pabellón",
-  "detalle": "Desde Ruta en Yosa de Sobremonte. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 26,
-  "version": 1,
+  "detalle": "Desde Ruta en Yosa de Sobremonte. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 30,
+  "version": 2,
   "caja": [
    -43000.0,
    8000.0,
    -41000.0,
    10000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pabellon-1/pabellon.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pabellon-2/pabellon.zip"
  },
  {
   "id": "pala-de-ip",
   "cumbre": "pala-de-ip",
   "nombre": "Pala de Ip",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 110,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 119,
+  "version": 2,
   "caja": [
    -52000.0,
    2000.0,
    -45000.0,
    5000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pala-de-ip-1/pala-de-ip.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pala-de-ip-2/pala-de-ip.zip"
  },
  {
   "id": "peiro",
   "cumbre": "peiro",
   "nombre": "Peiró",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 50,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 56,
+  "version": 2,
   "caja": [
    -52000.0,
    48000.0,
    -48000.0,
    51000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-peiro-1/peiro.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-peiro-2/peiro.zip"
  },
  {
   "id": "pelopin",
   "cumbre": "pelopin",
   "nombre": "Pelopin",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 65,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 72,
+  "version": 2,
   "caja": [
    -25000.0,
    17000.0,
    -21000.0,
    21000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pelopin-1/pelopin.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pelopin-2/pelopin.zip"
  },
  {
   "id": "pequeno-bachimala",
@@ -1354,466 +1354,466 @@
   "id": "pena-altura",
   "cumbre": "pena-altura",
   "nombre": "Peña Altura",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 91,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 100,
+  "version": 2,
   "caja": [
    5000.0,
    15000.0,
    10000.0,
    20000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-altura-1/pena-altura.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-altura-2/pena-altura.zip"
  },
  {
   "id": "pena-blanca-6",
   "cumbre": "pena-blanca-6",
   "nombre": "Peña Blanca · 1.335 m, cerca de Ibirque",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 24,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 27,
+  "version": 2,
   "caja": [
    -32000.0,
    49000.0,
    -30000.0,
    51000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-blanca-6-1/pena-blanca-6.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-blanca-6-2/pena-blanca-6.zip"
  },
  {
   "id": "pena-cagico",
   "cumbre": "pena-cagico",
   "nombre": "Peña Cagico",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 14,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 17,
+  "version": 2,
   "caja": [
    -41000.0,
    44000.0,
    -39000.0,
    45000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-cagico-1/pena-cagico.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-cagico-2/pena-cagico.zip"
  },
  {
   "id": "pena-castech",
   "cumbre": "pena-castech",
   "nombre": "Peña Castech",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 115,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 124,
+  "version": 2,
   "caja": [
    -41000.0,
    7000.0,
    -35000.0,
    11000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-castech-1/pena-castech.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-castech-2/pena-castech.zip"
  },
  {
   "id": "pena-collarada",
   "cumbre": "pena-collarada",
   "nombre": "Peña Collarada",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 86,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 94,
+  "version": 2,
   "caja": [
    -53000.0,
    5000.0,
    -47000.0,
    8000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-collarada-1/pena-collarada.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-collarada-2/pena-collarada.zip"
  },
  {
   "id": "pena-colungo",
   "cumbre": "pena-colungo",
   "nombre": "Peña Colungo",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 63,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 68,
+  "version": 2,
   "caja": [
    -10000.0,
    56000.0,
    -6000.0,
    59000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-colungo-1/pena-colungo.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-colungo-2/pena-colungo.zip"
  },
  {
   "id": "pena-cruz",
   "cumbre": "pena-cruz",
   "nombre": "Peña Cruz",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 26,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 30,
+  "version": 2,
   "caja": [
    -41000.0,
    45000.0,
    -39000.0,
    47000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-cruz-1/pena-cruz.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-cruz-2/pena-cruz.zip"
  },
  {
   "id": "pena-cuchiblanga",
   "cumbre": "pena-cuchiblanga",
   "nombre": "Peña Cuchiblanga",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 25,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 29,
+  "version": 2,
   "caja": [
    -31000.0,
    3000.0,
    -29000.0,
    5000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-cuchiblanga-1/pena-cuchiblanga.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-cuchiblanga-2/pena-cuchiblanga.zip"
  },
  {
   "id": "pena-espluga",
   "cumbre": "pena-espluga",
   "nombre": "Peña Espluga",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 28,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 31,
+  "version": 2,
   "caja": [
    -10000.0,
    47000.0,
    -8000.0,
    49000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-espluga-1/pena-espluga.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-espluga-2/pena-espluga.zip"
  },
  {
   "id": "pena-foratata-3",
   "cumbre": "pena-foratata-3",
   "nombre": "Peña Foratata · 1.136 m, cerca de San Julián de Banzo",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 77,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 84,
+  "version": 2,
   "caja": [
    -36000.0,
    57000.0,
    -31000.0,
    61000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-foratata-3-1/pena-foratata-3.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-foratata-3-2/pena-foratata-3.zip"
  },
  {
   "id": "pena-foratata",
   "cumbre": "pena-foratata",
   "nombre": "Peña Foratata · 2.321 m, cerca de Sallent de Gállego",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 49,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 55,
+  "version": 2,
   "caja": [
    -38000.0,
    -3000.0,
    -35000.0,
    0.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-foratata-1/pena-foratata.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-foratata-2/pena-foratata.zip"
  },
  {
   "id": "pena-forato",
   "cumbre": "pena-forato",
   "nombre": "Peña Forato",
-  "detalle": "Desde Ruta en Yésero. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 15,
-  "version": 1,
+  "detalle": "Desde Ruta en Yésero. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 18,
+  "version": 2,
   "caja": [
    -28000.0,
    10000.0,
    -27000.0,
    12000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-forato-1/pena-forato.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-forato-2/pena-forato.zip"
  },
  {
   "id": "pena-mediodia-3",
   "cumbre": "pena-mediodia-3",
   "nombre": "Peña Mediodía · 1.418 m, cerca de San Julián de Banzo",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 76,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 83,
+  "version": 2,
   "caja": [
    -39000.0,
    56000.0,
    -36000.0,
    61000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-mediodia-3-1/pena-mediodia-3.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-mediodia-3-2/pena-mediodia-3.zip"
  },
  {
   "id": "pena-montanesa-o-picon-de-libro",
   "cumbre": "pena-montanesa-o-picon-de-libro",
   "nombre": "Peña Montañesa o Picón de Libro",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 92,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 100,
+  "version": 2,
   "caja": [
    6000.0,
    31000.0,
    10000.0,
    36000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-montanesa-o-picon-de-libro-1/pena-montanesa-o-picon-de-libro.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-montanesa-o-picon-de-libro-2/pena-montanesa-o-picon-de-libro.zip"
  },
  {
   "id": "pena-nevera",
   "cumbre": "pena-nevera",
   "nombre": "Peña Nevera",
-  "detalle": "Desde Ruta en Villanúa. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 120,
-  "version": 1,
+  "detalle": "Desde Ruta en Villanúa. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 132,
+  "version": 2,
   "caja": [
    -53000.0,
    5000.0,
    -45000.0,
    9000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-nevera-1/pena-nevera.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-nevera-2/pena-nevera.zip"
  },
  {
   "id": "pena-petruso",
   "cumbre": "pena-petruso",
   "nombre": "Peña Petruso",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 107,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 117,
+  "version": 2,
   "caja": [
    -42000.0,
    11000.0,
    -37000.0,
    17000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-petruso-1/pena-petruso.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-petruso-2/pena-petruso.zip"
  },
  {
   "id": "pena-picarda",
   "cumbre": "pena-picarda",
   "nombre": "Peña Picarda",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 50,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 57,
+  "version": 2,
   "caja": [
    -16000.0,
    52000.0,
    -13000.0,
    56000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-picarda-1/pena-picarda.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-picarda-2/pena-picarda.zip"
  },
  {
   "id": "pena-retona",
   "cumbre": "pena-retona",
   "nombre": "Peña Retona · 2.767 m, cerca de Búbal",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 150,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 162,
+  "version": 2,
   "caja": [
    -44000.0,
    6000.0,
    -35000.0,
    10000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-retona-1/pena-retona.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-retona-2/pena-retona.zip"
  },
  {
   "id": "pena-roya-2",
   "cumbre": "pena-roya-2",
   "nombre": "Peña Roya · 2.053 m, cerca de Plan",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 92,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 100,
+  "version": 2,
   "caja": [
    11000.0,
    23000.0,
    17000.0,
    26000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-roya-2-1/pena-roya-2.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-roya-2-2/pena-roya-2.zip"
  },
  {
   "id": "pena-sabocos",
   "cumbre": "pena-sabocos",
   "nombre": "Peña Sabocos",
-  "detalle": "Desde Ruta en Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 78,
-  "version": 1,
+  "detalle": "Desde Ruta en Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 85,
+  "version": 2,
   "caja": [
    -33000.0,
    8000.0,
    -29000.0,
    12000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-sabocos-1/pena-sabocos.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-sabocos-2/pena-sabocos.zip"
  },
  {
   "id": "pena-surta",
   "cumbre": "pena-surta",
   "nombre": "Peña Surta",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 51,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 56,
+  "version": 2,
   "caja": [
    -10000.0,
    49000.0,
    -7000.0,
    52000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-surta-1/pena-surta.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-surta-2/pena-surta.zip"
  },
  {
   "id": "pena-telera",
   "cumbre": "pena-telera",
   "nombre": "Peña Telera",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 86,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 94,
+  "version": 2,
   "caja": [
    -40000.0,
    7000.0,
    -35000.0,
    11000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-telera-1/pena-telera.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-telera-2/pena-telera.zip"
  },
  {
   "id": "pena-de-san-martin-o-alconata",
   "cumbre": "pena-de-san-martin-o-alconata",
   "nombre": "Peña de San Martín o Alconata",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 67,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 73,
+  "version": 2,
   "caja": [
    -16000.0,
    53000.0,
    -12000.0,
    56000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-de-san-martin-o-alconata-1/pena-de-san-martin-o-alconata.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-de-san-martin-o-alconata-2/pena-de-san-martin-o-alconata.zip"
  },
  {
   "id": "pena-de-l-aman",
   "cumbre": "pena-de-l-aman",
   "nombre": "Peña de l'Amán",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 54,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 60,
+  "version": 2,
   "caja": [
    -41000.0,
    56000.0,
    -38000.0,
    59000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-de-l-aman-1/pena-de-l-aman.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-de-l-aman-2/pena-de-l-aman.zip"
  },
  {
   "id": "pena-del-rayo",
   "cumbre": "pena-del-rayo",
   "nombre": "Peña del Rayo",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 99,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 107,
+  "version": 2,
   "caja": [
    -17000.0,
    41000.0,
    -13000.0,
    47000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-del-rayo-1/pena-del-rayo.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-del-rayo-2/pena-del-rayo.zip"
  },
  {
   "id": "pena-deras-forcas",
   "cumbre": "pena-deras-forcas",
   "nombre": "Peña deras Forcas",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 22,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 26,
+  "version": 2,
   "caja": [
    -43000.0,
    4000.0,
    -41000.0,
    6000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-deras-forcas-1/pena-deras-forcas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-deras-forcas-2/pena-deras-forcas.zip"
  },
  {
   "id": "pena-dero-calzin-e",
   "cumbre": "pena-dero-calzin-e",
   "nombre": "Peña dero Calzín (E)",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 23,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 27,
+  "version": 2,
   "caja": [
    -44000.0,
    5000.0,
    -42000.0,
    7000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-dero-calzin-e-1/pena-dero-calzin-e.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-dero-calzin-e-2/pena-dero-calzin-e.zip"
  },
  {
   "id": "pena-las-onze",
   "cumbre": "pena-las-onze",
   "nombre": "Peña las Onze",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 97,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 106,
+  "version": 2,
   "caja": [
    18000.0,
    23000.0,
    23000.0,
    28000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-las-onze-1/pena-las-onze.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-las-onze-2/pena-las-onze.zip"
  },
  {
   "id": "penarruaba",
   "cumbre": "penarruaba",
   "nombre": "Peñarruaba",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 81,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 87,
+  "version": 2,
   "caja": [
    -20000.0,
    49000.0,
    -17000.0,
    54000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-penarruaba-1/penarruaba.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-penarruaba-2/penarruaba.zip"
  },
  {
   "id": "penon-de-los-cuervos",
   "cumbre": "penon-de-los-cuervos",
   "nombre": "Peñon de los Cuervos",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 13,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 15,
+  "version": 2,
   "caja": [
    -43000.0,
    43000.0,
    -42000.0,
    45000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-penon-de-los-cuervos-1/penon-de-los-cuervos.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-penon-de-los-cuervos-2/penon-de-los-cuervos.zip"
  },
  {
   "id": "penuzco",
   "cumbre": "penuzco",
   "nombre": "Peñuzco",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 24,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 28,
+  "version": 2,
   "caja": [
    -43000.0,
    47000.0,
    -41000.0,
    49000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-penuzco-1/penuzco.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-penuzco-2/penuzco.zip"
  },
  {
   "id": "pic-alphonse-meillon",
@@ -1939,31 +1939,31 @@
   "id": "picalbo",
   "cumbre": "picalbo",
   "nombre": "Picalbo",
-  "detalle": "Desde Ruta en Cerler. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 46,
-  "version": 1,
+  "detalle": "Desde Ruta en Cerler. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 51,
+  "version": 2,
   "caja": [
    34000.0,
    19000.0,
    38000.0,
    21000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-picalbo-1/picalbo.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-picalbo-2/picalbo.zip"
  },
  {
   "id": "picardiello",
   "cumbre": "picardiello",
   "nombre": "Picardiello",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 56,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 61,
+  "version": 2,
   "caja": [
    -31000.0,
    46000.0,
    -27000.0,
    49000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-picardiello-1/picardiello.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-picardiello-2/picardiello.zip"
  },
  {
   "id": "abadias",
@@ -1984,76 +1984,76 @@
   "id": "pico-airal",
   "cumbre": "pico-airal",
   "nombre": "Pico Airal",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 26,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 30,
+  "version": 2,
   "caja": [
    -28000.0,
    47000.0,
    -26000.0,
    49000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-airal-1/pico-airal.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-airal-2/pico-airal.zip"
  },
  {
   "id": "algas",
   "cumbre": "algas",
   "nombre": "Pico Algas",
-  "detalle": "Desde Valle de Tena · Baños de Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 88,
-  "version": 1,
+  "detalle": "Desde Valle de Tena · Baños de Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 95,
+  "version": 2,
   "caja": [
    -32000.0,
    0.0,
    -27000.0,
    3000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-algas-1/algas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-algas-2/algas.zip"
  },
  {
   "id": "argualas",
   "cumbre": "argualas",
   "nombre": "Pico Argualas",
-  "detalle": "Desde Valle de Tena · Baños de Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 88,
-  "version": 1,
+  "detalle": "Desde Valle de Tena · Baños de Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 95,
+  "version": 2,
   "caja": [
    -32000.0,
    0.0,
    -27000.0,
    3000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-argualas-1/argualas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-argualas-2/argualas.zip"
  },
  {
   "id": "pico-arroyetas",
   "cumbre": "pico-arroyetas",
   "nombre": "Pico Arroyetas",
-  "detalle": "Desde Ruta en El Portalet. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 96,
-  "version": 1,
+  "detalle": "Desde Ruta en El Portalet. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 104,
+  "version": 2,
   "caja": [
    -48000.0,
    -1000.0,
    -42000.0,
    2000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-arroyetas-1/pico-arroyetas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-arroyetas-2/pico-arroyetas.zip"
  },
  {
   "id": "pico-bazias",
   "cumbre": "pico-bazias",
   "nombre": "Pico Baziás",
-  "detalle": "Desde Ruta en Baños de Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 95,
-  "version": 1,
+  "detalle": "Desde Ruta en Baños de Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 103,
+  "version": 2,
   "caja": [
    -29000.0,
    1000.0,
    -24000.0,
    4000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-bazias-1/pico-bazias.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-bazias-2/pico-bazias.zip"
  },
  {
   "id": "pico-benou",
@@ -2119,46 +2119,46 @@
   "id": "margalida",
   "cumbre": "margalida",
   "nombre": "Pico Margalida",
-  "detalle": "Desde Abrigo de la Besurta. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 207,
-  "version": 2,
+  "detalle": "Desde Abrigo de la Besurta. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 222,
+  "version": 3,
   "caja": [
    41000.0,
    10000.0,
    46000.0,
    20000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-margalida-2/margalida.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-margalida-3/margalida.zip"
  },
  {
   "id": "pico-mener",
   "cumbre": "pico-mener",
   "nombre": "Pico Mener",
-  "detalle": "Desde Ruta en Parzán. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 12,
-  "version": 1,
+  "detalle": "Desde Ruta en Parzán. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 16,
+  "version": 2,
   "caja": [
    10000.0,
    9000.0,
    11000.0,
    11000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-mener-1/pico-mener.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-mener-2/pico-mener.zip"
  },
  {
   "id": "pico-mobison-gran",
   "cumbre": "pico-mobison-gran",
   "nombre": "Pico Mobisón Gran",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 26,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 30,
+  "version": 2,
   "caja": [
    13000.0,
    26000.0,
    15000.0,
    28000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-mobison-gran-1/pico-mobison-gran.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-mobison-gran-2/pico-mobison-gran.zip"
  },
  {
   "id": "montferrat",
@@ -2209,31 +2209,31 @@
   "id": "pico-porron",
   "cumbre": "pico-porron",
   "nombre": "Pico Porrón",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 80,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 87,
+  "version": 2,
   "caja": [
    -45000.0,
    -1000.0,
    -42000.0,
    5000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-porron-1/pico-porron.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-porron-2/pico-porron.zip"
  },
  {
   "id": "pico-posento",
   "cumbre": "pico-posento",
   "nombre": "Pico Posento",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 23,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 27,
+  "version": 2,
   "caja": [
    -29000.0,
    51000.0,
    -27000.0,
    53000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-posento-1/pico-posento.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-posento-2/pico-posento.zip"
  },
  {
   "id": "robinera",
@@ -2284,46 +2284,46 @@
   "id": "pico-san-julian",
   "cumbre": "pico-san-julian",
   "nombre": "Pico San Julián",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 69,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 76,
+  "version": 2,
   "caja": [
    -47000.0,
    50000.0,
    -44000.0,
    55000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-san-julian-1/pico-san-julian.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-san-julian-2/pico-san-julian.zip"
  },
  {
   "id": "pico-sarlle",
   "cumbre": "pico-sarlle",
   "nombre": "Pico Sarllé",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 52,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 57,
+  "version": 2,
   "caja": [
    35000.0,
    22000.0,
    38000.0,
    25000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-sarlle-1/pico-sarlle.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-sarlle-2/pico-sarlle.zip"
  },
  {
   "id": "pico-tendenera",
   "cumbre": "pico-tendenera",
   "nombre": "Pico Tendeñera",
-  "detalle": "Desde Ruta en Torla. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 108,
-  "version": 1,
+  "detalle": "Desde Ruta en Torla. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 119,
+  "version": 2,
   "caja": [
    -26000.0,
    10000.0,
    -22000.0,
    18000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-tendenera-1/pico-tendenera.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-tendenera-2/pico-tendenera.zip"
  },
  {
   "id": "vallibierna",
@@ -2359,16 +2359,16 @@
   "id": "pico-de-anayet",
   "cumbre": "pico-de-anayet",
   "nombre": "Pico de Anayet",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 64,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 70,
+  "version": 2,
   "caja": [
    -47000.0,
    -1000.0,
    -42000.0,
    1000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-anayet-1/pico-de-anayet.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-anayet-2/pico-de-anayet.zip"
  },
  {
   "id": "araguells",
@@ -2434,31 +2434,31 @@
   "id": "pico-de-campo-ro-plano",
   "cumbre": "pico-de-campo-ro-plano",
   "nombre": "Pico de Campo ro Plano",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 15,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 19,
+  "version": 2,
   "caja": [
    -31000.0,
    -4000.0,
    -30000.0,
    -2000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-campo-ro-plano-1/pico-de-campo-ro-plano.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-campo-ro-plano-2/pico-de-campo-ro-plano.zip"
  },
  {
   "id": "pico-de-castanesa",
   "cumbre": "pico-de-castanesa",
   "nombre": "Pico de Castanesa",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 75,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 81,
+  "version": 2,
   "caja": [
    37000.0,
    22000.0,
    41000.0,
    26000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-castanesa-1/pico-de-castanesa.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-castanesa-2/pico-de-castanesa.zip"
  },
  {
   "id": "culfreda",
@@ -2509,31 +2509,31 @@
   "id": "pico-de-hercules",
   "cumbre": "pico-de-hercules",
   "nombre": "Pico de Hércules",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 27,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 31,
+  "version": 2,
   "caja": [
    6000.0,
    10000.0,
    8000.0,
    12000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-hercules-1/pico-de-hercules.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-hercules-2/pico-de-hercules.zip"
  },
  {
   "id": "pico-de-luna",
   "cumbre": "pico-de-luna",
   "nombre": "Pico de Luna",
-  "detalle": "Desde Puente de Lúsera (Belsué). Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 63,
-  "version": 1,
+  "detalle": "Desde Puente de Lúsera (Belsué). Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 68,
+  "version": 2,
   "caja": [
    -37000.0,
    50000.0,
    -35000.0,
    55000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-luna-1/pico-de-luna.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-luna-2/pico-de-luna.zip"
  },
  {
   "id": "marbore",
@@ -2584,16 +2584,16 @@
   "id": "pico-de-salarons-o-gallinero",
   "cumbre": "pico-de-salarons-o-gallinero",
   "nombre": "Pico de Salarons o Gallinero",
-  "detalle": "Desde Ruta en Torla. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 22,
-  "version": 1,
+  "detalle": "Desde Ruta en Torla. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 26,
+  "version": 2,
   "caja": [
    -15000.0,
    11000.0,
    -13000.0,
    13000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-salarons-o-gallinero-1/pico-de-salarons-o-gallinero.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-salarons-o-gallinero-2/pico-de-salarons-o-gallinero.zip"
  },
  {
   "id": "tempestades",
@@ -2614,16 +2614,16 @@
   "id": "pico-de-yesero",
   "cumbre": "pico-de-yesero",
   "nombre": "Pico de Yésero",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 61,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 68,
+  "version": 2,
   "caja": [
    -31000.0,
    17000.0,
    -27000.0,
    21000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-yesero-1/pico-de-yesero.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-yesero-2/pico-de-yesero.zip"
  },
  {
   "id": "pico-de-la-espada",
@@ -2674,46 +2674,46 @@
   "id": "pico-de-la-sarronera",
   "cumbre": "pico-de-la-sarronera",
   "nombre": "Pico de la Sarronera",
-  "detalle": "Desde Ruta en Sant-Nicolau dels Pontells. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 29,
-  "version": 1,
+  "detalle": "Desde Ruta en Sant-Nicolau dels Pontells. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 33,
+  "version": 2,
   "caja": [
    49000.0,
    21000.0,
    51000.0,
    23000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-la-sarronera-1/pico-de-la-sarronera.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-la-sarronera-2/pico-de-la-sarronera.zip"
  },
  {
   "id": "pico-de-las-forcas",
   "cumbre": "pico-de-las-forcas",
   "nombre": "Pico de las Forcas",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 26,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 30,
+  "version": 2,
   "caja": [
    20000.0,
    31000.0,
    22000.0,
    33000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-las-forcas-1/pico-de-las-forcas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-las-forcas-2/pico-de-las-forcas.zip"
  },
  {
   "id": "pico-de-las-tres-guegas",
   "cumbre": "pico-de-las-tres-guegas",
   "nombre": "Pico de las Tres Guegas",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 61,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 67,
+  "version": 2,
   "caja": [
    -44000.0,
    -1000.0,
    -42000.0,
    4000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-las-tres-guegas-1/pico-de-las-tres-guegas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-las-tres-guegas-2/pico-de-las-tres-guegas.zip"
  },
  {
   "id": "arnales",
@@ -2764,16 +2764,16 @@
   "id": "pico-del-fraile",
   "cumbre": "pico-del-fraile",
   "nombre": "Pico del Fraile",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 99,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 108,
+  "version": 2,
   "caja": [
    -53000.0,
    5000.0,
    -46000.0,
    8000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-del-fraile-1/pico-del-fraile.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-del-fraile-2/pico-del-fraile.zip"
  },
  {
   "id": "pico-del-ministirio",
@@ -2794,91 +2794,91 @@
   "id": "pico-del-aguila",
   "cumbre": "pico-del-aguila",
   "nombre": "Pico del Águila",
-  "detalle": "Desde Arguis. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 37,
-  "version": 1,
+  "detalle": "Desde Arguis. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 42,
+  "version": 2,
   "caja": [
    -43000.0,
    51000.0,
    -41000.0,
    54000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-del-aguila-1/pico-del-aguila.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-del-aguila-2/pico-del-aguila.zip"
  },
  {
   "id": "pico-dero-sarrato",
   "cumbre": "pico-dero-sarrato",
   "nombre": "Pico dero Sarrato",
-  "detalle": "Desde Ruta en Baños de Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 32,
-  "version": 1,
+  "detalle": "Desde Ruta en Baños de Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 36,
+  "version": 2,
   "caja": [
    -27000.0,
    -1000.0,
    -25000.0,
    1000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-dero-sarrato-1/pico-dero-sarrato.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-dero-sarrato-2/pico-dero-sarrato.zip"
  },
  {
   "id": "pico-el-forato",
   "cumbre": "pico-el-forato",
   "nombre": "Pico el Forato",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 47,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 53,
+  "version": 2,
   "caja": [
    -39000.0,
    -3000.0,
    -37000.0,
    1000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-el-forato-1/pico-el-forato.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-el-forato-2/pico-el-forato.zip"
  },
  {
   "id": "pico-la-llastra",
   "cumbre": "pico-la-llastra",
   "nombre": "Pico la Llastra",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 31,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 36,
+  "version": 2,
   "caja": [
    27000.0,
    19000.0,
    29000.0,
    21000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-la-llastra-1/pico-la-llastra.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-la-llastra-2/pico-la-llastra.zip"
  },
  {
   "id": "pico-la-tira",
   "cumbre": "pico-la-tira",
   "nombre": "Pico la Tira",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 68,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 75,
+  "version": 2,
   "caja": [
    30000.0,
    23000.0,
    35000.0,
    26000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-la-tira-1/pico-la-tira.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-la-tira-2/pico-la-tira.zip"
  },
  {
   "id": "picos-de-espelunz",
   "cumbre": "picos-de-espelunz",
   "nombre": "Picos de Espelunz",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 10,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 13,
+  "version": 2,
   "caja": [
    -24000.0,
    5000.0,
    -22000.0,
    6000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-picos-de-espelunz-1/picos-de-espelunz.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-picos-de-espelunz-2/picos-de-espelunz.zip"
  },
  {
   "id": "infiernos",
@@ -2914,61 +2914,61 @@
   "id": "presin",
   "cumbre": "presin",
   "nombre": "Presín",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 47,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 52,
+  "version": 2,
   "caja": [
    -52000.0,
    47000.0,
    -48000.0,
    49000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-presin-1/presin.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-presin-2/presin.zip"
  },
  {
   "id": "pueyo-de-ballarin",
   "cumbre": "pueyo-de-ballarin",
   "nombre": "Pueyo de Ballarín",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 81,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 90,
+  "version": 2,
   "caja": [
    -18000.0,
    18000.0,
    -13000.0,
    22000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pueyo-de-ballarin-1/pueyo-de-ballarin.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pueyo-de-ballarin-2/pueyo-de-ballarin.zip"
  },
  {
   "id": "punda-baldairan",
   "cumbre": "punda-baldairan",
   "nombre": "Punda Baldairán",
-  "detalle": "Desde Ruta en Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 118,
-  "version": 1,
+  "detalle": "Desde Ruta en Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 127,
+  "version": 2,
   "caja": [
    -30000.0,
    4000.0,
    -24000.0,
    8000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punda-baldairan-1/punda-baldairan.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punda-baldairan-2/punda-baldairan.zip"
  },
  {
   "id": "punda-fazeras",
   "cumbre": "punda-fazeras",
   "nombre": "Punda Fazeras",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 25,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 30,
+  "version": 2,
   "caja": [
    -30000.0,
    7000.0,
    -28000.0,
    9000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punda-fazeras-1/punda-fazeras.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punda-fazeras-2/punda-fazeras.zip"
  },
  {
   "id": "punta-baguer",
@@ -2989,91 +2989,91 @@
   "id": "punta-calma",
   "cumbre": "punta-calma",
   "nombre": "Punta Calma",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 26,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 30,
+  "version": 2,
   "caja": [
    -14000.0,
    57000.0,
    -12000.0,
    59000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-calma-1/punta-calma.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-calma-2/punta-calma.zip"
  },
  {
   "id": "punta-cardon",
   "cumbre": "punta-cardon",
   "nombre": "Punta Cardón",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 84,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 93,
+  "version": 2,
   "caja": [
    -46000.0,
    46000.0,
    -40000.0,
    50000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-cardon-1/punta-cardon.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-cardon-2/punta-cardon.zip"
  },
  {
   "id": "punta-cogulla",
   "cumbre": "punta-cogulla",
   "nombre": "Punta Cogulla",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 52,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 58,
+  "version": 2,
   "caja": [
    34000.0,
    23000.0,
    38000.0,
    26000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-cogulla-1/punta-cogulla.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-cogulla-2/punta-cogulla.zip"
  },
  {
   "id": "punta-ereta-de-las-bruixas",
   "cumbre": "punta-ereta-de-las-bruixas",
   "nombre": "Punta Ereta de las Bruixas",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 25,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 30,
+  "version": 2,
   "caja": [
    14000.0,
    29000.0,
    16000.0,
    31000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-ereta-de-las-bruixas-1/punta-ereta-de-las-bruixas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-ereta-de-las-bruixas-2/punta-ereta-de-las-bruixas.zip"
  },
  {
   "id": "punta-escarra",
   "cumbre": "punta-escarra",
   "nombre": "Punta Escarra",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 135,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 145,
+  "version": 2,
   "caja": [
    -53000.0,
    4000.0,
    -44000.0,
    7000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-escarra-1/punta-escarra.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-escarra-2/punta-escarra.zip"
  },
  {
   "id": "punta-estiba",
   "cumbre": "punta-estiba",
   "nombre": "Punta Estiba",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 64,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 71,
+  "version": 2,
   "caja": [
    -9000.0,
    19000.0,
    -5000.0,
    23000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-estiba-1/punta-estiba.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-estiba-2/punta-estiba.zip"
  },
  {
   "id": "punta-eydoux",
@@ -3094,46 +3094,46 @@
   "id": "punta-fulsa",
   "cumbre": "punta-fulsa",
   "nombre": "Punta Fulsa",
-  "detalle": "Desde Ruta en Parzán. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 27,
-  "version": 1,
+  "detalle": "Desde Ruta en Parzán. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 31,
+  "version": 2,
   "caja": [
    12000.0,
    12000.0,
    14000.0,
    14000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-fulsa-1/punta-fulsa.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-fulsa-2/punta-fulsa.zip"
  },
  {
   "id": "punta-gallinero-2",
   "cumbre": "punta-gallinero-2",
   "nombre": "Punta Gallinero · 2.728 m, cerca de Castejón de Sos",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 59,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 65,
+  "version": 2,
   "caja": [
    35000.0,
    23000.0,
    38000.0,
    27000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-gallinero-2-1/punta-gallinero-2.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-gallinero-2-2/punta-gallinero-2.zip"
  },
  {
   "id": "punta-llerga",
   "cumbre": "punta-llerga",
   "nombre": "Punta Llerga",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 81,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 89,
+  "version": 2,
   "caja": [
    9000.0,
    24000.0,
    13000.0,
    28000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-llerga-1/punta-llerga.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-llerga-2/punta-llerga.zip"
  },
  {
   "id": "punta-malacara",
@@ -3154,241 +3154,241 @@
   "id": "punta-manchoya",
   "cumbre": "punta-manchoya",
   "nombre": "Punta Manchoya",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 136,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 147,
+  "version": 2,
   "caja": [
    -26000.0,
    17000.0,
    -21000.0,
    24000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-manchoya-1/punta-manchoya.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-manchoya-2/punta-manchoya.zip"
  },
  {
   "id": "punta-maristas",
   "cumbre": "punta-maristas",
   "nombre": "Punta Maristás",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 92,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 101,
+  "version": 2,
   "caja": [
    12000.0,
    17000.0,
    16000.0,
    22000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-maristas-1/punta-maristas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-maristas-2/punta-maristas.zip"
  },
  {
   "id": "punta-matosa",
   "cumbre": "punta-matosa",
   "nombre": "Punta Matosa",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 12,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 15,
+  "version": 2,
   "caja": [
    -35000.0,
    56000.0,
    -33000.0,
    57000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-matosa-1/punta-matosa.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-matosa-2/punta-matosa.zip"
  },
  {
   "id": "punta-mondinero",
   "cumbre": "punta-mondinero",
   "nombre": "Punta Mondiñero",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 26,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 30,
+  "version": 2,
   "caja": [
    -10000.0,
    46000.0,
    -8000.0,
    48000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-mondinero-1/punta-mondinero.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-mondinero-2/punta-mondinero.zip"
  },
  {
   "id": "punta-napinal",
   "cumbre": "punta-napinal",
   "nombre": "Punta Napinal",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 13,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 17,
+  "version": 2,
   "caja": [
    11000.0,
    29000.0,
    13000.0,
    30000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-napinal-1/punta-napinal.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-napinal-2/punta-napinal.zip"
  },
  {
   "id": "punta-pindolero",
   "cumbre": "punta-pindolero",
   "nombre": "Punta Pindolero",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 27,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 30,
+  "version": 2,
   "caja": [
    -45000.0,
    42000.0,
    -43000.0,
    44000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-pindolero-1/punta-pindolero.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-pindolero-2/punta-pindolero.zip"
  },
  {
   "id": "punta-piniecho",
   "cumbre": "punta-piniecho",
   "nombre": "Punta Piniecho",
-  "detalle": "Desde Ruta en Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 86,
-  "version": 1,
+  "detalle": "Desde Ruta en Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 94,
+  "version": 2,
   "caja": [
    -33000.0,
    4000.0,
    -27000.0,
    7000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-piniecho-1/punta-piniecho.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-piniecho-2/punta-piniecho.zip"
  },
  {
   "id": "punta-plletil-viello",
   "cumbre": "punta-plletil-viello",
   "nombre": "Punta Plletil Viello",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 76,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 82,
+  "version": 2,
   "caja": [
    24000.0,
    23000.0,
    28000.0,
    27000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-plletil-viello-1/punta-plletil-viello.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-plletil-viello-2/punta-plletil-viello.zip"
  },
  {
   "id": "punta-pueyo",
   "cumbre": "punta-pueyo",
   "nombre": "Punta Pueyo",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 14,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 17,
+  "version": 2,
   "caja": [
    -47000.0,
    42000.0,
    -45000.0,
    43000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-pueyo-1/punta-pueyo.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-pueyo-2/punta-pueyo.zip"
  },
  {
   "id": "punta-sorpena",
   "cumbre": "punta-sorpena",
   "nombre": "Punta Sorpena",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 84,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 91,
+  "version": 2,
   "caja": [
    -44000.0,
    -1000.0,
    -40000.0,
    4000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-sorpena-1/punta-sorpena.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-sorpena-2/punta-sorpena.zip"
  },
  {
   "id": "punta-suelsa",
   "cumbre": "punta-suelsa",
   "nombre": "Punta Suelsa",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 103,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 115,
+  "version": 2,
   "caja": [
    9000.0,
    13000.0,
    16000.0,
    18000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-suelsa-1/punta-suelsa.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-suelsa-2/punta-suelsa.zip"
  },
  {
   "id": "punta-sur-2",
   "cumbre": "punta-sur-2",
   "nombre": "Punta Sur · 1.507 m, cerca de San Julián de Banzo",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 94,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 102,
+  "version": 2,
   "caja": [
    -36000.0,
    57000.0,
    -31000.0,
    61000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-sur-2-1/punta-sur-2.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-sur-2-2/punta-sur-2.zip"
  },
  {
   "id": "punta-sur",
   "cumbre": "punta-sur",
   "nombre": "Punta Sur · 1.639 m, cerca de Lúsera",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 86,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 95,
+  "version": 2,
   "caja": [
    -36000.0,
    50000.0,
    -31000.0,
    55000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-sur-1/punta-sur.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-sur-2/punta-sur.zip"
  },
  {
   "id": "punta-vinaza",
   "cumbre": "punta-vinaza",
   "nombre": "Punta Viñaza",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 34,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 39,
+  "version": 2,
   "caja": [
    -45000.0,
    51000.0,
    -42000.0,
    53000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-vinaza-1/punta-vinaza.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-vinaza-2/punta-vinaza.zip"
  },
  {
   "id": "punta-d-espelunz",
   "cumbre": "punta-d-espelunz",
   "nombre": "Punta d'Espelunz",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 26,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 30,
+  "version": 2,
   "caja": [
    -25000.0,
    1000.0,
    -23000.0,
    3000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-espelunz-1/punta-d-espelunz.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-espelunz-2/punta-d-espelunz.zip"
  },
  {
   "id": "punta-d-espluca-ruego",
   "cumbre": "punta-d-espluca-ruego",
   "nombre": "Punta d'Espluca Ruego",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 115,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 127,
+  "version": 2,
   "caja": [
    -1000.0,
    8000.0,
    6000.0,
    13000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-espluca-ruego-1/punta-d-espluca-ruego.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-espluca-ruego-2/punta-d-espluca-ruego.zip"
  },
  {
   "id": "punta-d-ordizeto-tres-buegas",
@@ -3409,31 +3409,31 @@
   "id": "punta-d-a-tronquera",
   "cumbre": "punta-d-a-tronquera",
   "nombre": "Punta d'a Tronquera",
-  "detalle": "Desde Ruta en Los Arañones. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 89,
-  "version": 1,
+  "detalle": "Desde Ruta en Los Arañones. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 98,
+  "version": 2,
   "caja": [
    -52000.0,
    2000.0,
    -46000.0,
    5000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-a-tronquera-1/punta-d-a-tronquera.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-a-tronquera-2/punta-d-a-tronquera.zip"
  },
  {
   "id": "punta-d-o-zecutar",
   "cumbre": "punta-d-o-zecutar",
   "nombre": "Punta d'o Zecutar",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 6,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 9,
+  "version": 2,
   "caja": [
    -43000.0,
    11000.0,
    -42000.0,
    12000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-o-zecutar-1/punta-d-o-zecutar.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-o-zecutar-2/punta-d-o-zecutar.zip"
  },
  {
   "id": "astorg",
@@ -3454,46 +3454,46 @@
   "id": "punta-de-burrambalo",
   "cumbre": "punta-de-burrambalo",
   "nombre": "Punta de Burrambalo",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 56,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 62,
+  "version": 2,
   "caja": [
    -40000.0,
    13000.0,
    -37000.0,
    17000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-de-burrambalo-1/punta-de-burrambalo.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-de-burrambalo-2/punta-de-burrambalo.zip"
  },
  {
   "id": "punta-de-feners",
   "cumbre": "punta-de-feners",
   "nombre": "Punta de Feners",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 44,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 50,
+  "version": 2,
   "caja": [
    -22000.0,
    10000.0,
    -18000.0,
    12000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-de-feners-1/punta-de-feners.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-de-feners-2/punta-de-feners.zip"
  },
  {
   "id": "punta-de-mallarruego",
   "cumbre": "punta-de-mallarruego",
   "nombre": "Punta de Mallarruego",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 26,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 30,
+  "version": 2,
   "caja": [
    -26000.0,
    7000.0,
    -24000.0,
    9000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-de-mallarruego-1/punta-de-mallarruego.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-de-mallarruego-2/punta-de-mallarruego.zip"
  },
  {
   "id": "punta-de-salcorz",
@@ -3514,31 +3514,31 @@
   "id": "punta-de-la-cues",
   "cumbre": "punta-de-la-cues",
   "nombre": "Punta de la Cués",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 26,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 30,
+  "version": 2,
   "caja": [
    12000.0,
    27000.0,
    14000.0,
    29000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-de-la-cues-1/punta-de-la-cues.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-de-la-cues-2/punta-de-la-cues.zip"
  },
  {
   "id": "punta-de-la-valle",
   "cumbre": "punta-de-la-valle",
   "nombre": "Punta de la Valle",
-  "detalle": "Desde Ruta en Espierba. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 64,
-  "version": 1,
+  "detalle": "Desde Ruta en Espierba. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 71,
+  "version": 2,
   "caja": [
    -4000.0,
    11000.0,
    0.0,
    14000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-de-la-valle-1/punta-de-la-valle.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-de-la-valle-2/punta-de-la-valle.zip"
  },
  {
   "id": "olas",
@@ -3574,16 +3574,16 @@
   "id": "punta-del-regal-de-la-neu",
   "cumbre": "punta-del-regal-de-la-neu",
   "nombre": "Punta del Regal de la Neu",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 89,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 96,
+  "version": 2,
   "caja": [
    24000.0,
    23000.0,
    28000.0,
    28000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-del-regal-de-la-neu-1/punta-del-regal-de-la-neu.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-del-regal-de-la-neu-2/punta-del-regal-de-la-neu.zip"
  },
  {
   "id": "sabre",
@@ -3604,196 +3604,196 @@
   "id": "punta-del-paco",
   "cumbre": "punta-del-paco",
   "nombre": "Punta del paco",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 82,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 89,
+  "version": 2,
   "caja": [
    -11000.0,
    50000.0,
    -7000.0,
    55000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-del-paco-1/punta-del-paco.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-del-paco-2/punta-del-paco.zip"
  },
  {
   "id": "punta-el-cuezo",
   "cumbre": "punta-el-cuezo",
   "nombre": "Punta el Cuezo",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 60,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 67,
+  "version": 2,
   "caja": [
    5000.0,
    13000.0,
    9000.0,
    17000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-el-cuezo-1/punta-el-cuezo.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-el-cuezo-2/punta-el-cuezo.zip"
  },
  {
   "id": "punta-las-cometas",
   "cumbre": "punta-las-cometas",
   "nombre": "Punta las Cometas",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 103,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 111,
+  "version": 2,
   "caja": [
    24000.0,
    23000.0,
    28000.0,
    29000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-las-cometas-1/punta-las-cometas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-las-cometas-2/punta-las-cometas.zip"
  },
  {
   "id": "puntal-de-chia",
   "cumbre": "puntal-de-chia",
   "nombre": "Puntal de Chía",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 56,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 62,
+  "version": 2,
   "caja": [
    24000.0,
    23000.0,
    28000.0,
    26000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-puntal-de-chia-1/puntal-de-chia.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-puntal-de-chia-2/puntal-de-chia.zip"
  },
  {
   "id": "puntal-de-pubiello",
   "cumbre": "puntal-de-pubiello",
   "nombre": "Puntal de Pubiello",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 26,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 29,
+  "version": 2,
   "caja": [
    -11000.0,
    48000.0,
    -9000.0,
    50000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-puntal-de-pubiello-1/puntal-de-pubiello.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-puntal-de-pubiello-2/puntal-de-pubiello.zip"
  },
  {
   "id": "puntal-de-los-claveros",
   "cumbre": "puntal-de-los-claveros",
   "nombre": "Puntal de los Claveros",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 25,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 29,
+  "version": 2,
   "caja": [
    -12000.0,
    57000.0,
    -10000.0,
    59000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-puntal-de-los-claveros-1/puntal-de-los-claveros.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-puntal-de-los-claveros-2/puntal-de-los-claveros.zip"
  },
  {
   "id": "puntons-del-ibonet",
   "cumbre": "puntons-del-ibonet",
   "nombre": "Puntons del Ibonet",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 25,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 29,
+  "version": 2,
   "caja": [
    15000.0,
    26000.0,
    17000.0,
    28000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-puntons-del-ibonet-1/puntons-del-ibonet.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-puntons-del-ibonet-2/puntons-del-ibonet.zip"
  },
  {
   "id": "punton-de-andrebod",
   "cumbre": "punton-de-andrebod",
   "nombre": "Puntón de Andrebod",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 67,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 72,
+  "version": 2,
   "caja": [
    -18000.0,
    52000.0,
    -15000.0,
    56000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punton-de-andrebod-1/punton-de-andrebod.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punton-de-andrebod-2/punton-de-andrebod.zip"
  },
  {
   "id": "punton-de-pegolera",
   "cumbre": "punton-de-pegolera",
   "nombre": "Puntón de Pegolera",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 13,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 17,
+  "version": 2,
   "caja": [
    13000.0,
    29000.0,
    15000.0,
    30000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punton-de-pegolera-1/punton-de-pegolera.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punton-de-pegolera-2/punton-de-pegolera.zip"
  },
  {
   "id": "puyal-de-otin",
   "cumbre": "puyal-de-otin",
   "nombre": "Puyal de Otín",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 99,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 108,
+  "version": 2,
   "caja": [
    -17000.0,
    50000.0,
    -13000.0,
    56000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-puyal-de-otin-1/puyal-de-otin.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-puyal-de-otin-2/puyal-de-otin.zip"
  },
  {
   "id": "san-anton",
   "cumbre": "san-anton",
   "nombre": "San Antón",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 35,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 39,
+  "version": 2,
   "caja": [
    -52000.0,
    46000.0,
    -50000.0,
    49000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-san-anton-1/san-anton.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-san-anton-2/san-anton.zip"
  },
  {
   "id": "serrato",
   "cumbre": "serrato",
   "nombre": "Serrato",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 13,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 16,
+  "version": 2,
   "caja": [
    -23000.0,
    46000.0,
    -22000.0,
    48000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-serrato-1/serrato.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-serrato-2/serrato.zip"
  },
  {
   "id": "sestral-baxo",
   "cumbre": "sestral-baxo",
   "nombre": "Sestral Baxo",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 59,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 65,
+  "version": 2,
   "caja": [
    -6000.0,
    22000.0,
    -2000.0,
    25000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-sestral-baxo-1/sestral-baxo.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-sestral-baxo-2/sestral-baxo.zip"
  },
  {
   "id": "soum-blanc-des-especieres",
@@ -3829,16 +3829,16 @@
   "id": "susana-mondarruego",
   "cumbre": "susana-mondarruego",
   "nombre": "Susana Mondarruego",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 75,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 84,
+  "version": 2,
   "caja": [
    -17000.0,
    10000.0,
    -13000.0,
    15000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-susana-mondarruego-1/susana-mondarruego.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-susana-mondarruego-2/susana-mondarruego.zip"
  },
  {
   "id": "tallon",
@@ -3874,376 +3874,376 @@
   "id": "tossal-de-buisis",
   "cumbre": "tossal-de-buisis",
   "nombre": "Tossal de Buisis",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 57,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 63,
+  "version": 2,
   "caja": [
    46000.0,
    23000.0,
    50000.0,
    26000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tossal-de-buisis-1/tossal-de-buisis.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tossal-de-buisis-2/tossal-de-buisis.zip"
  },
  {
   "id": "tossal-de-la-raspa",
   "cumbre": "tossal-de-la-raspa",
   "nombre": "Tossal de la Raspa",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 22,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 26,
+  "version": 2,
   "caja": [
    42000.0,
    23000.0,
    44000.0,
    25000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tossal-de-la-raspa-1/tossal-de-la-raspa.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tossal-de-la-raspa-2/tossal-de-la-raspa.zip"
  },
  {
   "id": "tozal-mamur",
   "cumbre": "tozal-mamur",
   "nombre": "Tozal Mamur",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 51,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 56,
+  "version": 2,
   "caja": [
    -10000.0,
    50000.0,
    -7000.0,
    53000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-mamur-1/tozal-mamur.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-mamur-2/tozal-mamur.zip"
  },
  {
   "id": "tozal-d-a-cana",
   "cumbre": "tozal-d-a-cana",
   "nombre": "Tozal d'a Caña",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 60,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 67,
+  "version": 2,
   "caja": [
    -15000.0,
    13000.0,
    -12000.0,
    18000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-d-a-cana-1/tozal-d-a-cana.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-d-a-cana-2/tozal-d-a-cana.zip"
  },
  {
   "id": "tozal-d-a-forquiella",
   "cumbre": "tozal-d-a-forquiella",
   "nombre": "Tozal d'a Forquiella",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 28,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 32,
+  "version": 2,
   "caja": [
    12000.0,
    33000.0,
    14000.0,
    35000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-d-a-forquiella-1/tozal-d-a-forquiella.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-d-a-forquiella-2/tozal-d-a-forquiella.zip"
  },
  {
   "id": "tozal-de-basones",
   "cumbre": "tozal-de-basones",
   "nombre": "Tozal de Basones",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 113,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 122,
+  "version": 2,
   "caja": [
    -8000.0,
    17000.0,
    2000.0,
    19000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-basones-1/tozal-de-basones.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-basones-2/tozal-de-basones.zip"
  },
  {
   "id": "tozal-de-cochimalla",
   "cumbre": "tozal-de-cochimalla",
   "nombre": "Tozal de Cochimalla",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 75,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 80,
+  "version": 2,
   "caja": [
    -10000.0,
    58000.0,
    -6000.0,
    61000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-cochimalla-1/tozal-de-cochimalla.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-cochimalla-2/tozal-de-cochimalla.zip"
  },
  {
   "id": "tozal-de-fraixineto",
   "cumbre": "tozal-de-fraixineto",
   "nombre": "Tozal de Fraixineto",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 11,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 15,
+  "version": 2,
   "caja": [
    -13000.0,
    46000.0,
    -12000.0,
    48000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-fraixineto-1/tozal-de-fraixineto.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-fraixineto-2/tozal-de-fraixineto.zip"
  },
  {
   "id": "tozal-de-gallipons",
   "cumbre": "tozal-de-gallipons",
   "nombre": "Tozal de Gallipons",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 25,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 28,
+  "version": 2,
   "caja": [
    -25000.0,
    46000.0,
    -23000.0,
    48000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-gallipons-1/tozal-de-gallipons.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-gallipons-2/tozal-de-gallipons.zip"
  },
  {
   "id": "tozal-de-gratal",
   "cumbre": "tozal-de-gratal",
   "nombre": "Tozal de Gratal",
-  "detalle": "Desde Arguis. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 99,
-  "version": 1,
+  "detalle": "Desde Arguis. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 109,
+  "version": 2,
   "caja": [
    -49000.0,
    50000.0,
    -44000.0,
    56000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-gratal-1/tozal-de-gratal.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-gratal-2/tozal-de-gratal.zip"
  },
  {
   "id": "tozal-de-guara",
   "cumbre": "tozal-de-guara",
   "nombre": "Tozal de Guara",
-  "detalle": "Desde Santa Cilia de Panzano o Nocito. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 182,
-  "version": 1,
+  "detalle": "Desde Santa Cilia de Panzano o Nocito. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 197,
+  "version": 2,
   "caja": [
    -29000.0,
    53000.0,
    -21000.0,
    61000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-guara-1/tozal-de-guara.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-guara-2/tozal-de-guara.zip"
  },
  {
   "id": "tozal-de-lusera",
   "cumbre": "tozal-de-lusera",
   "nombre": "Tozal de Lúsera",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 23,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 26,
+  "version": 2,
   "caja": [
    -38000.0,
    49000.0,
    -36000.0,
    51000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-lusera-1/tozal-de-lusera.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-lusera-2/tozal-de-lusera.zip"
  },
  {
   "id": "tozal-de-paco-pana",
   "cumbre": "tozal-de-paco-pana",
   "nombre": "Tozal de Paco Pana",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 24,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 28,
+  "version": 2,
   "caja": [
    -17000.0,
    47000.0,
    -15000.0,
    49000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-paco-pana-1/tozal-de-paco-pana.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-paco-pana-2/tozal-de-paco-pana.zip"
  },
  {
   "id": "tozal-de-paco-tiesto",
   "cumbre": "tozal-de-paco-tiesto",
   "nombre": "Tozal de Paco Tiesto",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 86,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 94,
+  "version": 2,
   "caja": [
    -16000.0,
    52000.0,
    -11000.0,
    56000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-paco-tiesto-1/tozal-de-paco-tiesto.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-paco-tiesto-2/tozal-de-paco-tiesto.zip"
  },
  {
   "id": "tozal-de-pubiello",
   "cumbre": "tozal-de-pubiello",
   "nombre": "Tozal de Pubiello",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 23,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 27,
+  "version": 2,
   "caja": [
    -16000.0,
    43000.0,
    -14000.0,
    45000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-pubiello-1/tozal-de-pubiello.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-pubiello-2/tozal-de-pubiello.zip"
  },
  {
   "id": "tozal-de-san-vicenda",
   "cumbre": "tozal-de-san-vicenda",
   "nombre": "Tozal de San Vicenda",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 170,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 182,
+  "version": 2,
   "caja": [
    -8000.0,
    14000.0,
    1000.0,
    18000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-san-vicenda-1/tozal-de-san-vicenda.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-san-vicenda-2/tozal-de-san-vicenda.zip"
  },
  {
   "id": "tozal-de-la-collata",
   "cumbre": "tozal-de-la-collata",
   "nombre": "Tozal de la Collata",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 12,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 15,
+  "version": 2,
   "caja": [
    -17000.0,
    44000.0,
    -15000.0,
    45000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-collata-1/tozal-de-la-collata.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-collata-2/tozal-de-la-collata.zip"
  },
  {
   "id": "tozal-de-la-guardia",
   "cumbre": "tozal-de-la-guardia",
   "nombre": "Tozal de la Guardia",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 6,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 8,
+  "version": 2,
   "caja": [
    -5000.0,
    49000.0,
    -4000.0,
    50000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-guardia-1/tozal-de-la-guardia.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-guardia-2/tozal-de-la-guardia.zip"
  },
  {
   "id": "tozal-de-la-moreria",
   "cumbre": "tozal-de-la-moreria",
   "nombre": "Tozal de la Morería",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 13,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 16,
+  "version": 2,
   "caja": [
    -8000.0,
    49000.0,
    -6000.0,
    50000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-moreria-1/tozal-de-la-moreria.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-moreria-2/tozal-de-la-moreria.zip"
  },
  {
   "id": "tozal-de-la-plana",
   "cumbre": "tozal-de-la-plana",
   "nombre": "Tozal de la plana",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 75,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 83,
+  "version": 2,
   "caja": [
    -14000.0,
    41000.0,
    -10000.0,
    46000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-plana-1/tozal-de-la-plana.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-plana-2/tozal-de-la-plana.zip"
  },
  {
   "id": "tozal-de-las-comas",
   "cumbre": "tozal-de-las-comas",
   "nombre": "Tozal de las Comas",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 81,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 89,
+  "version": 2,
   "caja": [
    -22000.0,
    12000.0,
    -17000.0,
    16000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-las-comas-1/tozal-de-las-comas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-las-comas-2/tozal-de-las-comas.zip"
  },
  {
   "id": "tozal-del-cagicar",
   "cumbre": "tozal-del-cagicar",
   "nombre": "Tozal del Cagicar",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 46,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 51,
+  "version": 2,
   "caja": [
    -30000.0,
    48000.0,
    -27000.0,
    51000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-del-cagicar-1/tozal-del-cagicar.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-del-cagicar-2/tozal-del-cagicar.zip"
  },
  {
   "id": "tozal-del-chuncaron",
   "cumbre": "tozal-del-chuncaron",
   "nombre": "Tozal del Chuncarón",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 24,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 28,
+  "version": 2,
   "caja": [
    -12000.0,
    41000.0,
    -10000.0,
    43000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-del-chuncaron-1/tozal-del-chuncaron.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-del-chuncaron-2/tozal-del-chuncaron.zip"
  },
  {
   "id": "tozal-del-sarronal",
   "cumbre": "tozal-del-sarronal",
   "nombre": "Tozal del Sarronal",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 102,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 111,
+  "version": 2,
   "caja": [
    -4000.0,
    11000.0,
    0.0,
    16000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-del-sarronal-1/tozal-del-sarronal.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-del-sarronal-2/tozal-del-sarronal.zip"
  },
  {
   "id": "tozal-del-siso",
   "cumbre": "tozal-del-siso",
   "nombre": "Tozal del Siso",
-  "detalle": "Desde Ruta en Revilla. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 165,
-  "version": 1,
+  "detalle": "Desde Ruta en Revilla. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 180,
+  "version": 2,
   "caja": [
    -2000.0,
    13000.0,
    8000.0,
    18000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-del-siso-1/tozal-del-siso.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-del-siso-2/tozal-del-siso.zip"
  },
  {
   "id": "mulleres",
@@ -4264,16 +4264,16 @@
   "id": "tuc-de-la-tallada",
   "cumbre": "tuc-de-la-tallada",
   "nombre": "Tuc de la Tallada",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 27,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 32,
+  "version": 2,
   "caja": [
    49000.0,
    17000.0,
    51000.0,
    19000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuc-de-la-tallada-1/tuc-de-la-tallada.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuc-de-la-tallada-2/tuc-de-la-tallada.zip"
  },
  {
   "id": "tuca-montarruego",
@@ -4309,91 +4309,91 @@
   "id": "tuca-royero",
   "cumbre": "tuca-royero",
   "nombre": "Tuca Royero",
-  "detalle": "Desde Ruta en Cerler. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 74,
-  "version": 1,
+  "detalle": "Desde Ruta en Cerler. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 82,
+  "version": 2,
   "caja": [
    34000.0,
    18000.0,
    40000.0,
    21000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-royero-1/tuca-royero.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-royero-2/tuca-royero.zip"
  },
  {
   "id": "tuca-d-el-dalliu",
   "cumbre": "tuca-d-el-dalliu",
   "nombre": "Tuca d'el Dalliu",
-  "detalle": "Desde Ruta en Benasque. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 87,
-  "version": 1,
+  "detalle": "Desde Ruta en Benasque. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 95,
+  "version": 2,
   "caja": [
    33000.0,
    12000.0,
    37000.0,
    17000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-d-el-dalliu-1/tuca-d-el-dalliu.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-d-el-dalliu-2/tuca-d-el-dalliu.zip"
  },
  {
   "id": "tuca-d-el-quillon",
   "cumbre": "tuca-d-el-quillon",
   "nombre": "Tuca d'el Quillón",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 18,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 22,
+  "version": 2,
   "caja": [
    40000.0,
    15000.0,
    41000.0,
    17000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-d-el-quillon-1/tuca-d-el-quillon.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-d-el-quillon-2/tuca-d-el-quillon.zip"
  },
  {
   "id": "tuca-d-es-pacs",
   "cumbre": "tuca-d-es-pacs",
   "nombre": "Tuca d'es Pacs",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 64,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 71,
+  "version": 2,
   "caja": [
    34000.0,
    18000.0,
    39000.0,
    21000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-d-es-pacs-1/tuca-d-es-pacs.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-d-es-pacs-2/tuca-d-es-pacs.zip"
  },
  {
   "id": "tuca-de-baciver",
   "cumbre": "tuca-de-baciver",
   "nombre": "Tuca de Baciver",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 28,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 32,
+  "version": 2,
   "caja": [
    39000.0,
    25000.0,
    41000.0,
    27000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-baciver-1/tuca-de-baciver.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-baciver-2/tuca-de-baciver.zip"
  },
  {
   "id": "tuca-de-cambra",
   "cumbre": "tuca-de-cambra",
   "nombre": "Tuca de Cambra",
-  "detalle": "Desde Ruta en Sahún. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 112,
-  "version": 1,
+  "detalle": "Desde Ruta en Sahún. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 122,
+  "version": 2,
   "caja": [
    23000.0,
    19000.0,
    28000.0,
    24000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-cambra-1/tuca-de-cambra.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-cambra-2/tuca-de-cambra.zip"
  },
  {
   "id": "gorgs",
@@ -4414,121 +4414,121 @@
   "id": "tuca-de-grist",
   "cumbre": "tuca-de-grist",
   "nombre": "Tuca de Grist",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 28,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 33,
+  "version": 2,
   "caja": [
    28000.0,
    19000.0,
    30000.0,
    21000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-grist-1/tuca-de-grist.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-grist-2/tuca-de-grist.zip"
  },
  {
   "id": "tuca-de-riueno",
   "cumbre": "tuca-de-riueno",
   "nombre": "Tuca de Riueño",
-  "detalle": "Desde Ruta en Sant-Nicolau dels Pontells. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 31,
-  "version": 1,
+  "detalle": "Desde Ruta en Sant-Nicolau dels Pontells. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 35,
+  "version": 2,
   "caja": [
    50000.0,
    20000.0,
    52000.0,
    22000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-riueno-1/tuca-de-riueno.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-riueno-2/tuca-de-riueno.zip"
  },
  {
   "id": "tuca-de-roques-trencades",
   "cumbre": "tuca-de-roques-trencades",
   "nombre": "Tuca de Roques Trencades",
-  "detalle": "Desde Ruta en Cerler. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 103,
-  "version": 1,
+  "detalle": "Desde Ruta en Cerler. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 113,
+  "version": 2,
   "caja": [
    37000.0,
    20000.0,
    42000.0,
    26000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-roques-trencades-1/tuca-de-roques-trencades.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-roques-trencades-2/tuca-de-roques-trencades.zip"
  },
  {
   "id": "tuca-de-urmella",
   "cumbre": "tuca-de-urmella",
   "nombre": "Tuca de Urmella",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 24,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 28,
+  "version": 2,
   "caja": [
    36000.0,
    27000.0,
    38000.0,
    29000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-urmella-1/tuca-de-urmella.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-urmella-2/tuca-de-urmella.zip"
  },
  {
   "id": "tuca-del-mon",
   "cumbre": "tuca-del-mon",
   "nombre": "Tuca del Mon",
-  "detalle": "Desde Ruta en Eriste. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 81,
-  "version": 1,
+  "detalle": "Desde Ruta en Eriste. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 90,
+  "version": 2,
   "caja": [
    30000.0,
    16000.0,
    35000.0,
    20000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-del-mon-1/tuca-del-mon.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-del-mon-2/tuca-del-mon.zip"
  },
  {
   "id": "tuca-dels-tatats",
   "cumbre": "tuca-dels-tatats",
   "nombre": "Tuca dels Tatats",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 17,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 21,
+  "version": 2,
   "caja": [
    39000.0,
    15000.0,
    41000.0,
    16000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-dels-tatats-1/tuca-dels-tatats.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-dels-tatats-2/tuca-dels-tatats.zip"
  },
  {
   "id": "tucon-redono",
   "cumbre": "tucon-redono",
   "nombre": "Tucón Redono",
-  "detalle": "Desde Ruta en Cerler. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 22,
-  "version": 1,
+  "detalle": "Desde Ruta en Cerler. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 27,
+  "version": 2,
   "caja": [
    40000.0,
    19000.0,
    42000.0,
    21000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tucon-redono-1/tucon-redono.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tucon-redono-2/tucon-redono.zip"
  },
  {
   "id": "tuqueta-d-arnau",
   "cumbre": "tuqueta-d-arnau",
   "nombre": "Tuqueta d'Arnau",
-  "detalle": "Desde Ruta en Aneto. Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 133,
-  "version": 1,
+  "detalle": "Desde Ruta en Aneto. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 144,
+  "version": 2,
   "caja": [
    42000.0,
    19000.0,
    50000.0,
    23000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuqueta-d-arnau-1/tuqueta-d-arnau.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuqueta-d-arnau-2/tuqueta-d-arnau.zip"
  },
  {
   "id": "tuqueta-de-marbore",
@@ -4564,90 +4564,90 @@
   "id": "tusal-d-el-sellan",
   "cumbre": "tusal-d-el-sellan",
   "nombre": "Tusal d'el Sellán",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 27,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 31,
+  "version": 2,
   "caja": [
    40000.0,
    27000.0,
    42000.0,
    29000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tusal-d-el-sellan-1/tusal-d-el-sellan.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tusal-d-el-sellan-2/tusal-d-el-sellan.zip"
  },
  {
   "id": "zerro-fanfanrongan",
   "cumbre": "zerro-fanfanrongan",
   "nombre": "Zerro Fanfanrongán",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 26,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 30,
+  "version": 2,
   "caja": [
    -34000.0,
    60000.0,
    -32000.0,
    62000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-fanfanrongan-1/zerro-fanfanrongan.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-fanfanrongan-2/zerro-fanfanrongan.zip"
  },
  {
   "id": "zerro-puyalto",
   "cumbre": "zerro-puyalto",
   "nombre": "Zerro Puyalto",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 85,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 93,
+  "version": 2,
   "caja": [
    -36000.0,
    47000.0,
    -31000.0,
    52000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-puyalto-1/zerro-puyalto.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-puyalto-2/zerro-puyalto.zip"
  },
  {
   "id": "zerro-san-miguel",
   "cumbre": "zerro-san-miguel",
   "nombre": "Zerro San Miguel",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 86,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 93,
+  "version": 2,
   "caja": [
    -42000.0,
    46000.0,
    -36000.0,
    49000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-san-miguel-1/zerro-san-miguel.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-san-miguel-2/zerro-san-miguel.zip"
  },
  {
   "id": "zerro-a-cuasta",
   "cumbre": "zerro-a-cuasta",
   "nombre": "Zerro a Cuasta",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 25,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 28,
+  "version": 2,
   "caja": [
    -36000.0,
    61000.0,
    -34000.0,
    63000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-a-cuasta-1/zerro-a-cuasta.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-a-cuasta-2/zerro-a-cuasta.zip"
  },
  {
   "id": "punta-santa-cruz",
   "cumbre": "punta-santa-cruz",
   "nombre": "punta Santa Cruz",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm",
-  "mb": 27,
-  "version": 1,
+  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 30,
+  "version": 2,
   "caja": [
    -38000.0,
    44000.0,
    -36000.0,
    46000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-santa-cruz-1/punta-santa-cruz.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-santa-cruz-2/punta-santa-cruz.zip"
  }
 ]
