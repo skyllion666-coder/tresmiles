@@ -2,7 +2,7 @@
 """Resumen de las visitas de Tresmiles (GoatCounter) por Telegram a Frank.
 
 - Lee la API de GoatCounter con la clave de solo lectura (~/.secretos/goatcounter-api.txt, «tresmiles», Read statistics).
-- La cuenta es compartida con la Bolsa de Horas: solo se mira la ruta «/tresmiles» y los eventos «tresmiles-vez-…».
+- La cuenta es compartida con la Bolsa de Horas: solo se mira la ruta «/tresmiles» y los eventos «tresmiles-vez-…»; la app de campo, «/tresmiles-campo» y «tresmiles-campo-…».
 - Cuenta: total (el mismo número que enseña la web), visitas de los últimos N días por día y comparadas con los N anteriores,
   móvil/ordenador, Android/iPhone, países, de dónde llegan (las apps como WhatsApp no dicen de dónde vienen: salen «directas»),
   cuántas llegan por un enlace de cumbre (c/<id>, botón «Compartir»), cuántas veces vuelve la gente (tramos de index.html)
@@ -110,6 +110,22 @@ def main():
     if vistas:
         L += ['', f'⛰️ Cumbres más miradas ({sum(vistas.values())} fichas abiertas):']
         L += [f'  {i}. {k}: {v}' for i, (k, v) in enumerate(vistas.most_common(10), 1)]
+    # la app de campo (js/cuenta.js de la beta): «/tresmiles-campo» cada vez que se abre y eventos «tresmiles-campo-…» con lo que se usa
+    app = next((p['id'] for p in ps if p['path'] == '/tresmiles-campo'), None)
+    if app:
+        da = visitas(ini, hoy, [app]); na = sum(da.values())
+        uso = {p['path'].removeprefix('tresmiles-campo-'): p['id'] for p in ps if p['event'] and p['path'].startswith('tresmiles-campo-')}
+        cuenta = collections.Counter()
+        if uso:
+            for h in api('stats/hits', start=iso(ini), end=iso(hoy), include_paths=list(uso.values()), limit=100)['hits']: cuenta[h['path'].removeprefix('tresmiles-campo-')] += h['count']
+        L += ['', f'📲 App Tresmiles Campo: abierta {na} veces estos {DIAS} días']
+        NOM = {'gps': 'andando con GPS', 'cimas': 'Cimas', 'camara': 'cámara', 'foto': 'fotos', '2d': 'mapa 2D', 'sendas': 'sendas', 'zonas': 'zonas', 'simular': 'simular', 'ibon': 'rutas a ibones'}
+        usos = [f'{NOM[k]} {cuenta[k]}' for k in NOM if cuenta.get(k)]
+        if usos: L.append('  Lo que se usa: ' + ' · '.join(usos))
+        vers = sorted(((k[1:], v) for k, v in cuenta.items() if k.startswith('v')), key=lambda kv: -int(kv[0]) if kv[0].isdigit() else 0)
+        if vers: L.append('  Versiones: ' + ' · '.join(f'{k} ({v})' for k, v in vers[:4]))
+        zonas = [(k[5:], v) for k, v in cuenta.most_common() if k.startswith('zona-')]
+        if zonas: L.append('  Zonas: ' + ', '.join(f'{k} {v}' for k, v in zonas[:6]))
     texto = '\n'.join(L)
     print(texto)
     if PRUEBA: return
