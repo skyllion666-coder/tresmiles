@@ -754,30 +754,30 @@
   "cumbre": "bachimala",
   "nombre": "Gran Bachimala",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 427,
-  "version": 5,
+  "mb": 459,
+  "version": 6,
   "caja": [
    13000.0,
    8000.0,
    24000.0,
    25000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-bachimala-5/bachimala.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-bachimala-6/bachimala.zip"
  },
  {
   "id": "gran-facha",
   "cumbre": "gran-facha",
   "nombre": "Gran Facha",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 508,
-  "version": 4,
+  "mb": 548,
+  "version": 5,
   "caja": [
    -38000.0,
-   -7500.0,
+   -8000.0,
    -24500.0,
    3000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gran-facha-4/gran-facha.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-gran-facha-5/gran-facha.zip"
  },
  {
   "id": "gran-eriste",
@@ -1820,15 +1820,15 @@
   "cumbre": "pic-alphonse-meillon",
   "nombre": "Pic Alphonse Meillon",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 255,
-  "version": 2,
+  "mb": 303,
+  "version": 3,
   "caja": [
    -26000.0,
    -9000.0,
-   -20000.0,
+   -19500.0,
    -1000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pic-alphonse-meillon-2/pic-alphonse-meillon.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pic-alphonse-meillon-3/pic-alphonse-meillon.zip"
  },
  {
   "id": "pic-entre-les-ports",
@@ -2405,15 +2405,15 @@
   "cumbre": "pico-de-boum",
   "nombre": "Pico de Boum",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 508,
-  "version": 7,
+  "mb": 582,
+  "version": 8,
   "caja": [
    35000.0,
-   6000.0,
+   5000.0,
    51000.0,
    16000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-boum-7/pico-de-boum.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-boum-8/pico-de-boum.zip"
  },
  {
   "id": "pico-de-cambales",
@@ -2570,15 +2570,15 @@
   "cumbre": "pico-de-peyrelue-o-peiralun",
   "nombre": "Pico de Peyrelue o Peiralun",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 80,
-  "version": 2,
+  "mb": 96,
+  "version": 3,
   "caja": [
-   -42000.0,
+   -43000.0,
    -6000.0,
    -39000.0,
-   -2000.0
+   -1500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-peyrelue-o-peiralun-2/pico-de-peyrelue-o-peiralun.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-peyrelue-o-peiralun-3/pico-de-peyrelue-o-peiralun.zip"
  },
  {
   "id": "pico-de-salarons-o-gallinero",
