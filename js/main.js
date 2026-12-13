@@ -15,7 +15,7 @@ import { crearLagos, crearAves, crearSonido } from './vida.js?v=24';
 import { crearFauna } from './fauna.js?v=16';
 import { cargarRuta, crearRuta, COLOR_RUTA } from './ruta.js?v=91';
 import { crearPanorama } from './panorama.js?v=38';
-import { crearPlano } from './plano.js?v=7';
+import { crearPlano } from './plano.js?v=8';
 import { crearUbicacion } from './ubicacion.js?v=36';
 import { crearSeguridad } from './seguridad.js?v=32';
 import { crearPaquete } from './paquete.js?v=11';
@@ -28,7 +28,7 @@ import { zonasWebPosible, listaWeb, bajaWeb, abreArchivoWeb, borraWeb, fuenteWeb
 import { crearRealidad } from './realidad.js?v=33';
 import { crearSelector } from './selector.js?v=33';
 import { crearGlaciares, COLOR_EPOCA } from './glaciar.js?v=2';
-import { t, EN_INGLES } from './i18n.js?v=61';
+import { t, EN_INGLES } from './i18n.js?v=62';
 import { reglaTexto, reglaCampo } from './i18n_reglas.js?v=4';
 import { crearGlosario } from './glosario.js?v=6';
 import { crearEnciclopedia } from './enciclopedia.js?v=6';
@@ -1220,7 +1220,10 @@ async function boot() {
     const hueco = fichaBody.querySelector('.subidas-hueco'); if (!hueco) return;
     subidasIdx ??= json('data/subidas/index.json').then((l) => new Set(l)).catch(() => new Set());
     if (!(await subidasIdx).has(p.id)) return;
-    const d = await json(`data/subidas/${p.id}.json`).catch(() => null);
+    // fuera las que pasan antes por otra cumbre más alta si la cumbre tiene otras; si no, con aviso (tools/subidas_cumbres.py; p. ej. el Pavots por el Posets)
+    const d0 = await json(`data/subidas/${p.id}.json`).catch(() => null);
+    const cumb = await (pintaSubidas.cumb ??= json('data/subidas_cumbres.json').catch(() => ({ pasa: {}, quita: [] })));
+    const d = d0 && { ...d0, subidas: (d0.subidas ?? []).filter((s) => !cumb.quita.includes(s.id)) };
     if (!d?.subidas?.length || S.active !== p.id) return;
     pintaSubidas.datos = d;
     const r0 = rutasDe(p.id)[0]?.ruta?.puntos?.[0];
@@ -1231,6 +1234,7 @@ async function boot() {
         return `<li><button type="button" class="subida" data-act="subida" data-id="${s.id}" aria-pressed="false" style="--c:${COLORES_SUB[d.subidas.indexOf(s) % COLORES_SUB.length]}">
           <b>${t('Desde {d}', { d: esc(s.desde) })}</b>${s.por.length ? `<small>${t('por {l}', { l: s.por.map(esc).join(', ') })}</small>` : ''}
           <span class="subida-datos">${km(s.distancia)} km · +${fmt(s.desnivel)} m · ≈ ${horas(tramoMIDE(s.puntos))} ${t('de subida')} · ${t(NIVEL_SUBIDA[s.nivel])}${ej ? ` · ${t('como la ruta de ejemplo')}` : ''}</span>
+          ${(cumb.pasa[s.id] ?? []).map(([n, a]) => `<span class="subida-aviso">⚠ ${t('Pasa antes por {c} ({a} m)', { c: esc(n), a: fmt(Math.round(a)) })}</span>`).join('')}
           ${s.hielo.length ? `<span class="subida-aviso">❄ ${t('Pasa por hielo o nieve: crampones y piolet')}</span>` : ''}
           ${s.empinado.length ? `<span class="subida-aviso">⚠ ${t('Tramo muy empinado (más de 30°): puede haber trepada')}</span>` : ''}
         </button></li>`; }).join('')}</ul>
