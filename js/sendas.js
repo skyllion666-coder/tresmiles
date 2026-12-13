@@ -1,6 +1,6 @@
 // Capa «Sendas y pistas»: todos los caminos de OpenStreetMap (data/sendas/, tools/build_sendas.py) sobre el relieve, para ver por dónde se puede ir
 // además de la ruta. Teselas de 5 km: se cargan las de alrededor del punto que se mira y se sueltan las lejanas; de muy lejos no se dibujan (serían una maraña).
-// Sendas en crema, pistas en ocre, vías ferratas en rojo. Como la línea de la ruta, se levantan más sobre el suelo cuanto más lejos está la cámara.
+// Sendas en crema, pistas en ocre, vías ferratas en rojo; las que casi nadie pisa (según el mapa de calor), tenues. Como la línea de la ruta, se levantan más sobre el suelo cuanto más lejos está la cámara.
 import * as THREE from 'three';
 import { EXAG } from './geo.js';
 
@@ -9,19 +9,21 @@ const COLORES = ['#fff4d6', '#d9a866', '#ff5a3c'];
 
 export function crearSendas({ scene, geo }) {
   const grupo = new THREE.Group(); grupo.visible = false; grupo.renderOrder = 1; scene.add(grupo);
-  const mats = COLORES.map((c) => {
-    const m = new THREE.LineBasicMaterial({ color: c, transparent: true, opacity: 0.9, depthWrite: false, fog: true });
+  // índice tipo + 3·uso (tools/build_sendas.py, según el mapa de calor): los caminos que casi nadie pisa (atajos, variantes viejas, trazados a ojo) más tenues
+  const OPAC = [0.9, 0.5, 0.25];
+  const mats = OPAC.flatMap((op) => COLORES.map((c) => {
+    const m = new THREE.LineBasicMaterial({ color: c, transparent: true, opacity: op, depthWrite: false, fog: true });
     m.onBeforeCompile = (sh) => { sh.vertexShader = sh.vertexShader.replace('#include <begin_vertex>', `#include <begin_vertex>
       float dd = distance((modelMatrix * vec4(position, 1.0)).xyz, cameraPosition); transformed.y += clamp(dd * 0.003, 1.5, 22.0);`); };
     m.customProgramCacheKey = () => 'sendas';
     return m;
-  });
+  }));
   let idx = null, on = false, lado = 5000;
   const teselas = new Map();   // "i_j" -> { obj, datos, cargando }
   const base = () => fetch(`data/sendas/index.json?dv=${window.DATOS_V || 0}`, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
   function malla(datos) {
-    const pos = [[], [], []];
+    const pos = mats.map(() => []);
     for (const l of datos.l) {
       const tipo = l[0], P = pos[tipo] ?? pos[0]; let x = l[1], z = l[2];
       const q = [[x, z]];   // puntos cada ≤20 m para que la línea siga el relieve

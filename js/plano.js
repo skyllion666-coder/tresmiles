@@ -201,19 +201,21 @@ export function crearPlano({ geo, meta, store, peaks, json, refugios = () => [],
     const L = idx.lado, claves = [];
     for (let j = Math.floor((zA - 50) / L); j <= Math.floor((zB + 50) / L); j++) for (let i = Math.floor((xA - 50) / L); i <= Math.floor((xB + 50) / L); i++) if (idx.hay.has(`${i}_${j}`)) claves.push(`${i}_${j}`);
     const datos = await Promise.all(claves.map(tesela));
-    const tipos = [new Path2D(), new Path2D(), new Path2D()];
+    const usos = [0, 1, 2].map(() => [new Path2D(), new Path2D(), new Path2D()]);   // tipo + 3·uso (según el mapa de calor: 0 normal, 1 poco usado, 2 casi nadie)
     for (const d of datos) for (const l of d?.l || []) {
-      const P = tipos[l[0]] ?? tipos[0]; let x = l[1], z = l[2];
+      const P = usos[Math.min(2, Math.floor(l[0] / 3))][l[0] % 3] ?? usos[0][0]; let x = l[1], z = l[2];
       let [a, b] = pxDe(...lonLat(x, z)); P.moveTo(a, b);
       for (let q = 3; q < l.length; q += 2) { x += l[q]; z += l[q + 1]; [a, b] = pxDe(...lonLat(x, z)); P.lineTo(a, b); }
     }
-    const w = (c.z >= 15 ? 1.6 : c.z >= 13 ? 1.25 : 0.9) * s;
-    ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.globalAlpha = c.z >= 13 ? 1 : 0.7;
+    const w0 = (c.z >= 15 ? 1.6 : c.z >= 13 ? 1.25 : 0.9) * s, a0 = c.z >= 13 ? 1 : 0.7;
+    ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    for (const u of [2, 1, 0]) { const tipos = usos[u], w = w0 * [1, 0.8, 0.6][u]; ctx.globalAlpha = a0 * [1, 0.6, 0.35][u];   // los poco usados debajo, tenues y finos
     ctx.setLineDash([]); ctx.strokeStyle = 'rgba(255,250,236,.9)'; ctx.lineWidth = w * 3.2; ctx.stroke(tipos[1]);   // pista: borde claro y centro ocre
     ctx.strokeStyle = '#a2722e'; ctx.lineWidth = w * 1.7; ctx.stroke(tipos[1]);
     ctx.strokeStyle = 'rgba(255,250,236,.75)'; ctx.lineWidth = w * 2.6; ctx.stroke(tipos[0]);   // senda: a trazos, rojo oscuro, sobre un halo claro
     ctx.setLineDash([4.5 * s, 3 * s]); ctx.strokeStyle = '#9b2f22'; ctx.lineWidth = w * 1.3; ctx.stroke(tipos[0]);
     ctx.setLineDash([2 * s, 2.5 * s]); ctx.strokeStyle = '#e0321c'; ctx.lineWidth = w * 2; ctx.stroke(tipos[2]);   // vía ferrata
+    }
     ctx.setLineDash([]); ctx.globalAlpha = 1;
   }
 
