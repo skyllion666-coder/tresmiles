@@ -52,6 +52,9 @@ for e in get()['elements']:
     if web: r['web'] = (web if web.startswith('http') else 'https://' + web).split(';')[0].strip()
     if t.get('operator'): r['gestor'] = t['operator']
     out.append(r)
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from refugios_repetidos import quita_repetidos
+out = quita_repetidos(out)   # el mismo sitio dos veces en OSM
 out.sort(key=lambda r: (-r['alt']))
 json.dump(out, open(os.path.join(ROOT, 'data', 'refugios.json'), 'w', encoding='utf-8'), separators=(',', ':'), ensure_ascii=False)
 print(len(out), 'refugios:', sum(r['tipo'] == 'guardado' for r in out), 'guardados,', sum(r['tipo'] == 'libre' for r in out), 'libres,', sum(r['tipo'] == 'cabana' for r in out), 'cabañas o abrigos;', sum('tel' in r for r in out), 'con teléfono,', sum('plazas' in r for r in out), 'con plazas')
