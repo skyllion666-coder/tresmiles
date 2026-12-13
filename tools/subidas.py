@@ -39,7 +39,8 @@ def overpass(q, f):
     sys.exit('Overpass no responde')
 
 def hacer(pid):
-    pico = next(p for p in json.load(open(os.path.join(ROOT, 'data/peaks.json')))['picos'] if p['id'] == pid)
+    men = json.load(open(os.path.join(ROOT, 'data/menores.json'))); men = men['picos'] if isinstance(men, dict) else men   # también las cumbres que no son tresmiles (zonas de la app de campo)
+    pico = next(p for p in json.load(open(os.path.join(ROOT, 'data/peaks.json')))['picos'] + men if p['id'] == pid)
     idx = json.load(open(os.path.join(ROOT, 'data/calor/index.json')))
     zona, z = next((k, v) for k, v in idx.items() if v['caja'][0] < pico['lon'] < v['caja'][2] and v['caja'][1] < pico['lat'] < v['caja'][3])
     w, s, e, n = z['caja']; mLat, mLon = 111132, 111320 * math.cos(math.radians((s + n) / 2)); PX = 10.0 * F
