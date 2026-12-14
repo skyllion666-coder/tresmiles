@@ -199,15 +199,15 @@
   "cumbre": "cap-dera-picada",
   "nombre": "Cap dera Picada",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 19,
-  "version": 2,
+  "mb": 47,
+  "version": 3,
   "caja": [
-   44000.0,
+   43000.0,
    9000.0,
    46000.0,
-   10000.0
+   11500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cap-dera-picada-2/cap-dera-picada.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cap-dera-picada-3/cap-dera-picada.zip"
  },
  {
   "id": "casco",
@@ -634,15 +634,15 @@
   "cumbre": "forca-estasen",
   "nombre": "Forca Estasen",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 122,
-  "version": 4,
+  "mb": 179,
+  "version": 5,
   "caja": [
    44000.0,
    15000.0,
-   48000.0,
-   19000.0
+   48500.0,
+   22500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-forca-estasen-4/forca-estasen.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-forca-estasen-5/forca-estasen.zip"
  },
  {
   "id": "forcas",
@@ -663,16 +663,16 @@
   "id": "forqueta-dos-guertos",
   "cumbre": "forqueta-dos-guertos",
   "nombre": "Forqueta D´os Güertos",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 32,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 67,
+  "version": 3,
   "caja": [
    -38000.0,
-   11000.0,
-   -36000.0,
+   8500.0,
+   -35000.0,
    13000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-forqueta-dos-guertos-2/forqueta-dos-guertos.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-forqueta-dos-guertos-3/forqueta-dos-guertos.zip"
  },
  {
   "id": "frondella",
@@ -919,15 +919,15 @@
   "cumbre": "la-pala-el-millar",
   "nombre": "La Pala el Millar",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 31,
-  "version": 2,
+  "mb": 149,
+  "version": 3,
   "caja": [
    24000.0,
    10000.0,
-   26000.0,
-   12000.0
+   34500.0,
+   14500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-la-pala-el-millar-2/la-pala-el-millar.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-la-pala-el-millar-3/la-pala-el-millar.zip"
  },
  {
   "id": "lacuna-alta",
@@ -964,15 +964,15 @@
   "cumbre": "les-pics-jumeaux",
   "nombre": "Les Pics Jumeaux",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 39,
-  "version": 2,
+  "mb": 119,
+  "version": 3,
   "caja": [
-   -26000.0,
+   -29000.0,
    -3000.0,
    -24000.0,
-   -1000.0
+   2500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-les-pics-jumeaux-2/les-pics-jumeaux.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-les-pics-jumeaux-3/les-pics-jumeaux.zip"
  },
  {
   "id": "loma-de-espinabiecho",
@@ -1159,16 +1159,16 @@
   "id": "morro-del-ubago",
   "cumbre": "morro-del-ubago",
   "nombre": "Morró del Ubago",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 27,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 74,
+  "version": 3,
   "caja": [
-   37000.0,
-   16000.0,
+   36500.0,
+   11500.0,
    39000.0,
    18000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-morro-del-ubago-2/morro-del-ubago.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-morro-del-ubago-3/morro-del-ubago.zip"
  },
  {
   "id": "o-fronton",
@@ -1459,16 +1459,16 @@
   "id": "pena-cuchiblanga",
   "cumbre": "pena-cuchiblanga",
   "nombre": "Peña Cuchiblanga",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 29,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 50,
+  "version": 3,
   "caja": [
-   -31000.0,
+   -32500.0,
    3000.0,
    -29000.0,
-   5000.0
+   6000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-cuchiblanga-2/pena-cuchiblanga.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-cuchiblanga-3/pena-cuchiblanga.zip"
  },
  {
   "id": "pena-espluga",
@@ -1880,15 +1880,15 @@
   "cumbre": "pic-de-gabiet",
   "nombre": "Pic de Gabiet",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 34,
-  "version": 2,
+  "mb": 119,
+  "version": 3,
   "caja": [
-   -17000.0,
+   -19500.0,
    5000.0,
    -15000.0,
-   7000.0
+   13500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pic-de-gabiet-2/pic-de-gabiet.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pic-de-gabiet-3/pic-de-gabiet.zip"
  },
  {
   "id": "pic-de-port-vieux",
@@ -2434,16 +2434,16 @@
   "id": "pico-de-campo-ro-plano",
   "cumbre": "pico-de-campo-ro-plano",
   "nombre": "Pico de Campo ro Plano",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 19,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 111,
+  "version": 3,
   "caja": [
-   -31000.0,
+   -32000.0,
    -4000.0,
-   -30000.0,
-   -2000.0
+   -27500.0,
+   2500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-campo-ro-plano-2/pico-de-campo-ro-plano.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-campo-ro-plano-3/pico-de-campo-ro-plano.zip"
  },
  {
   "id": "pico-de-castanesa",
@@ -2584,16 +2584,16 @@
   "id": "pico-de-salarons-o-gallinero",
   "cumbre": "pico-de-salarons-o-gallinero",
   "nombre": "Pico de Salarons o Gallinero",
-  "detalle": "Desde Ruta en Torla. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 26,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 63,
+  "version": 3,
   "caja": [
    -15000.0,
    11000.0,
-   -13000.0,
-   13000.0
+   -11500.0,
+   15000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-salarons-o-gallinero-2/pico-de-salarons-o-gallinero.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-salarons-o-gallinero-3/pico-de-salarons-o-gallinero.zip"
  },
  {
   "id": "tempestades",
@@ -2809,16 +2809,16 @@
   "id": "pico-dero-sarrato",
   "cumbre": "pico-dero-sarrato",
   "nombre": "Pico dero Sarrato",
-  "detalle": "Desde Ruta en Baños de Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 36,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 124,
+  "version": 3,
   "caja": [
-   -27000.0,
-   -1000.0,
-   -25000.0,
-   1000.0
+   -29000.0,
+   -2500.0,
+   -24500.0,
+   2500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-dero-sarrato-2/pico-dero-sarrato.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-dero-sarrato-3/pico-dero-sarrato.zip"
  },
  {
   "id": "pico-el-forato",
@@ -2944,16 +2944,16 @@
   "id": "punda-baldairan",
   "cumbre": "punda-baldairan",
   "nombre": "Punda Baldairán",
-  "detalle": "Desde Ruta en Panticosa. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura · rutas a sus ibones",
-  "mb": 142,
-  "version": 3,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 200,
+  "version": 4,
   "caja": [
    -31500.0,
-   4000.0,
+   1000.0,
    -24000.0,
    8000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punda-baldairan-3/punda-baldairan.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punda-baldairan-4/punda-baldairan.zip"
  },
  {
   "id": "punda-fazeras",
