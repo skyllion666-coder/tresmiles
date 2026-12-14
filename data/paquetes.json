@@ -1100,15 +1100,15 @@
   "cumbre": "montagne-de-pouchergues",
   "nombre": "Montagne de Pouchergues",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 38,
-  "version": 2,
+  "mb": 223,
+  "version": 4,
   "caja": [
-   27000.0,
-   8000.0,
-   29000.0,
-   10000.0
+   24000.0,
+   3000.0,
+   34500.0,
+   14500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-montagne-de-pouchergues-2/montagne-de-pouchergues.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-montagne-de-pouchergues-4/montagne-de-pouchergues.zip"
  },
  {
   "id": "monte-bachesango",
