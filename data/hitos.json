@@ -34,8 +34,7 @@
   "foto": "diagonal",
   "pico": "balaitus",
   "picos": [
-   "balaitus",
-   "frondiellas"
+   "balaitus"
   ]
  },
  {
@@ -81,17 +80,6 @@
   "pie": "El desvío hacia Respomuso, con neveros a comienzos de temporada."
  },
  {
-  "id": "desvio-arriel",
-  "nombre": "Desvío al pico Arriel",
-  "tipo": "paso",
-  "lat": 42.817397,
-  "lon": -0.336975,
-  "nota": "Bifurcación del camino hacia el pico Arriel. Altitud del GPS del track: 1.641 m.",
-  "pico": "balaitus",
-  "foto": "w-desvio-arriel",
-  "pie": "Camino hacia los ibones de Arriel, entre el bosque."
- },
- {
   "id": "ermita",
   "nombre": "Ermita",
   "tipo": "lugar",
@@ -121,141 +109,6 @@
   "pico": "balaitus"
  },
  {
-  "id": "desvio-2",
-  "nombre": "Desvío (La Sarra)",
-  "tipo": "paso",
-  "lat": 42.79731,
-  "lon": -0.332619,
-  "nota": "Bifurcación marcada en el track, cerca de La Sarra. Punto marcado en el track de atiempo (Wikiloc).",
-  "pico": "balaitus",
-  "foto": "w-desvio-2",
-  "pie": "El barranco junto al desvío, con el pico al fondo."
- },
- {
-  "id": "barranco-1",
-  "nombre": "Barranco 1",
-  "tipo": "barranco",
-  "lat": 42.799249,
-  "lon": -0.334297,
-  "nota": "Cruce de barranco. Punto marcado en el track de atiempo (Wikiloc).",
-  "pico": "balaitus"
- },
- {
-  "id": "barranco-2",
-  "nombre": "Barranco 2",
-  "tipo": "barranco",
-  "lat": 42.803662,
-  "lon": -0.336283,
-  "nota": "Cruce de barranco. Punto marcado en el track de atiempo (Wikiloc).",
-  "pico": "balaitus",
-  "foto": "w-barranco-2",
-  "pie": "Pasarela sobre el barranco."
- },
- {
-  "id": "barranco-3",
-  "nombre": "Barranco 3",
-  "tipo": "barranco",
-  "lat": 42.808146,
-  "lon": -0.339356,
-  "nota": "Cruce de barranco. Punto marcado en el track de atiempo (Wikiloc).",
-  "pico": "balaitus",
-  "foto": "w-barranco-3",
-  "pie": "La cascada del barranco de Balsaroleta."
- },
- {
-  "id": "barranco-4",
-  "nombre": "Barranco 4",
-  "tipo": "barranco",
-  "lat": 42.816592,
-  "lon": -0.337819,
-  "nota": "Cruce de barranco. Punto marcado en el track de atiempo (Wikiloc).",
-  "pico": "balaitus"
- },
- {
-  "id": "barranco-5",
-  "nombre": "Barranco 5",
-  "tipo": "barranco",
-  "lat": 42.822751,
-  "lon": -0.326644,
-  "nota": "Cruce de barranco. Punto marcado en el track de atiempo (Wikiloc).",
-  "pico": "balaitus",
-  "foto": "w-barranco-5",
-  "pie": "El último barranco antes del collado."
- },
- {
-  "id": "puente",
-  "nombre": "Puente",
-  "tipo": "lugar",
-  "lat": 42.797258,
-  "lon": -0.332744,
-  "nota": "Puente sobre el río, cerca de La Sarra. Punto marcado en el track de atiempo (Wikiloc).",
-  "pico": "balaitus"
- },
- {
-  "id": "area-recreativa",
-  "nombre": "Área recreativa de La Sarra",
-  "tipo": "lugar",
-  "lat": 42.79665,
-  "lon": -0.331364,
-  "nota": "Área recreativa junto al final del recorrido.",
-  "pico": "balaitus",
-  "foto": "w-area-recreativa",
-  "pie": "La pista y las mesas del área recreativa de La Sarra."
- },
- {
-  "id": "frondiellas",
-  "nombre": "Punta Alta de las Frondiellas",
-  "tipo": "cima",
-  "lat": 42.83307,
-  "lon": -0.29031,
-  "nota": "Cima vecina de unos 3.070 m (según OpenStreetMap).",
-  "pico": "balaitus",
-  "foto": "w-frondiellas",
-  "pie": "La piedra de la cima de la Punta Alta de las Frondiellas."
- },
- {
-  "id": "arremoulit",
-  "nombre": "Refuge d'Arrémoulit",
-  "tipo": "refugio",
-  "lat": 42.84605,
-  "lon": -0.32916,
-  "nota": "Refugio de la vertiente francesa, a unos 2.265 m (según OpenStreetMap).",
-  "pico": "balaitus",
-  "foto": "arremoulit",
-  "pie": "El refugio de Arrémoulit, en la vertiente francesa."
- },
- {
-  "id": "wallon",
-  "nombre": "Collado Wallon",
-  "tipo": "paso",
-  "lat": 42.8359,
-  "lon": -0.30539,
-  "nota": "Collado a unos 2.506 m (según OpenStreetMap).",
-  "pico": "balaitus"
- },
- {
-  "id": "col-arremoulit",
-  "nombre": "Col d'Arrémoulit",
-  "tipo": "paso",
-  "lat": 42.83966,
-  "lon": -0.32152,
-  "nota": "Collado a unos 2.448 m (según OpenStreetMap).",
-  "pico": "balaitus",
-  "foto": "w-col-arremoulit",
-  "pie": "El ibón de Arrémoulit visto desde el collado."
- },
- {
-  "id": "col-arriel",
-  "nombre": "Col d'Arriel",
-  "tipo": "paso",
-  "lat": 42.83689,
-  "lon": -0.33368,
-  "nota": "Collado a unos 2.608 m (según OpenStreetMap).",
-  "pico": "balaitus",
-  "foto": "w-col-arriel",
-  "pie": "Las crestas desde el Col d'Arriel."
- },
- {
   "id": "canal",
   "nombre": "Comienzo de la canal",
   "tipo": "paso",
@@ -263,16 +116,6 @@
   "lon": -0.29083,
   "nota": "Punto marcado por el autor del track como buen comienzo de la canal hacia la cumbre. La foto es de la bajada por la canal.",
   "foto": "canal",
-  "pico": "balaitus"
- },
- {
-  "id": "parking-sarra",
-  "nombre": "Aparcamiento de La Sarra",
-  "tipo": "lugar",
-  "lat": 42.797327,
-  "lon": -0.332508,
-  "nota": "Aparcamiento donde empieza y acaba la excursión desde el valle. Altitud del GPS del track: 1.446 m.",
-  "foto": "parking",
   "pico": "balaitus"
  },
  {
@@ -809,7 +652,7 @@
  },
  {
   "id": "goriz",
-  "pico": "perdido",
+  "pico": "cilindro",
   "nombre": "Refugio de Góriz",
   "tipo": "refugio",
   "lat": 42.66328,
@@ -817,13 +660,9 @@
   "nota": "Refugio de Góriz, punto de partida del recorrido. Altitud del GPS del track: 2.172 m.",
   "inicio": true,
   "picos": [
-   "perdido",
    "cilindro",
-   "soum",
    "marbore",
-   "tallon",
-   "olas",
-   "casco"
+   "tallon"
   ],
   "foto": "goriz",
   "pie": "El refugio de Góriz, junto al arranque de las rutas a Monte Perdido y al Cilindro."
@@ -853,8 +692,7 @@
   "pie": "El Lago Helado, visto desde arriba, en otoño.",
   "picos": [
    "perdido",
-   "cilindro",
-   "soum"
+   "cilindro"
   ]
  },
  {
@@ -902,13 +740,12 @@
   "picos": [
    "aneto",
    "maladeta",
-   "diente-alba",
    "espalda-aneto"
   ]
  },
  {
   "id": "salterillo",
-  "pico": "aneto",
+  "pico": "espalda-aneto",
   "nombre": "Ibón de Salterillo",
   "tipo": "ibon",
   "lat": 42.654512,
@@ -917,13 +754,12 @@
   "foto": "aneto-salterillo",
   "pie": "La basa del Salterillo, vista desde lo alto.",
   "picos": [
-   "aneto",
    "espalda-aneto"
   ]
  },
  {
   "id": "aneto-collado",
-  "pico": "aneto",
+  "pico": "espalda-aneto",
   "nombre": "Collado de La Renclusa",
   "tipo": "paso",
   "lat": 42.666647,
@@ -932,7 +768,6 @@
   "foto": "aneto-col-renclusa",
   "pie": "El refugio de La Renclusa visto desde el collado, en la bajada.",
   "picos": [
-   "aneto",
    "espalda-aneto"
   ]
  },
@@ -1194,8 +1029,7 @@
    "espadas",
    "llardaneta",
    "paul",
-   "diente-llardana",
-   "bardamina"
+   "diente-llardana"
   ]
  },
  {
@@ -1210,8 +1044,7 @@
   "pie": "La cascada de la Espigantosa, en una fotografía antigua.",
   "picos": [
    "posets",
-   "diente-llardana",
-   "bardamina"
+   "diente-llardana"
   ]
  },
  {
@@ -1261,17 +1094,6 @@
   "pie": "La piedra pintada de la cumbre, junto al vértice geodésico."
  },
  {
-  "id": "prd-parking",
-  "pico": "perdiguero",
-  "nombre": "Parking Literola",
-  "tipo": "lugar",
-  "lat": 42.683841,
-  "lon": 0.609611,
-  "nota": "Parking de Llanos del Hospital, donde termina el recorrido. Altitud del GPS del track: 1.749 m.",
-  "foto": "prd-hospital",
-  "pie": "Los Llanos del Hospital de Benasque, donde termina el recorrido."
- },
- {
   "id": "prd-cascada",
   "pico": "perdiguero",
   "nombre": "Cascada en el Barranco de Literola",
@@ -1309,21 +1131,6 @@
   "nota": "Pedrera alta del valle de Literola, camino de la cresta. Altitud del GPS del track: 2.878 m.",
   "foto": "prd-lliterola",
   "pie": "La pedrera de la subida, cerca de Lliterola (agosto de 2026)."
- },
- {
-  "id": "prd-portal",
-  "pico": "perdiguero",
-  "nombre": "Portal de Remuñé",
-  "tipo": "paso",
-  "lat": 42.690004,
-  "lon": 0.539883,
-  "nota": "Paso entre los valles de Remuñé y Literola; el recorrido baja por aquí. Altitud del GPS del track: 2.821 m.",
-  "foto": "w-prd-portal",
-  "pie": "Los ibones junto al Portal de Remuñé.",
-  "picos": [
-   "perdiguero",
-   "lliterola"
-  ]
  },
  {
   "id": "prd-oriental",
@@ -1900,10 +1707,8 @@
  },
  {
   "id": "soum-collado",
-  "pico": "soum",
+  "pico": "piton-so-del-cilindro",
   "picos": [
-   "soum",
-   "pico-baudrimont-se",
    "piton-so-del-cilindro"
   ],
   "nombre": "Collado Oriental de Monte Perdido",
@@ -1962,10 +1767,8 @@
  },
  {
   "id": "soum-perdido",
-  "pico": "soum",
+  "pico": "piton-so-del-cilindro",
   "picos": [
-   "soum",
-   "pico-baudrimont-se",
    "piton-so-del-cilindro"
   ],
   "nombre": "Monte Perdido",
@@ -1976,10 +1779,8 @@
  },
  {
   "id": "soum-cilindro",
-  "pico": "soum",
+  "pico": "piton-so-del-cilindro",
   "picos": [
-   "soum",
-   "pico-baudrimont-se",
    "piton-so-del-cilindro"
   ],
   "nombre": "Cilindro de Marboré",
@@ -1993,7 +1794,6 @@
   "pico": "marbore",
   "picos": [
    "marbore",
-   "casco",
    "pico-oriental-de-la-cascada",
    "pico-central-de-la-cascada",
    "espalda-del-marbore",
@@ -2010,7 +1810,6 @@
   "pico": "marbore",
   "picos": [
    "marbore",
-   "casco",
    "pico-oriental-de-la-cascada",
    "pico-central-de-la-cascada",
    "espalda-del-marbore",
@@ -2065,7 +1864,6 @@
   "pico": "marbore",
   "picos": [
    "marbore",
-   "casco",
    "pico-oriental-de-la-cascada",
    "pico-central-de-la-cascada",
    "espalda-del-marbore",
@@ -2082,7 +1880,6 @@
   "pico": "marbore",
   "picos": [
    "marbore",
-   "casco",
    "pico-oriental-de-la-cascada",
    "pico-central-de-la-cascada",
    "espalda-del-marbore",
@@ -2099,7 +1896,6 @@
   "pico": "marbore",
   "picos": [
    "marbore",
-   "casco",
    "pico-oriental-de-la-cascada",
    "pico-central-de-la-cascada",
    "espalda-del-marbore",
@@ -2116,7 +1912,6 @@
   "pico": "marbore",
   "picos": [
    "marbore",
-   "casco",
    "pico-oriental-de-la-cascada",
    "pico-central-de-la-cascada",
    "espalda-del-marbore",
@@ -2133,7 +1928,6 @@
   "pico": "marbore",
   "picos": [
    "marbore",
-   "casco",
    "pico-oriental-de-la-cascada",
    "pico-central-de-la-cascada",
    "espalda-del-marbore",
@@ -2150,7 +1944,6 @@
   "pico": "marbore",
   "picos": [
    "marbore",
-   "casco",
    "pico-oriental-de-la-cascada",
    "pico-central-de-la-cascada",
    "espalda-del-marbore",
@@ -2166,8 +1959,7 @@
   "id": "tal-circo",
   "pico": "tallon",
   "picos": [
-   "tallon",
-   "casco"
+   "tallon"
   ],
   "nombre": "Circo",
   "tipo": "lugar",
@@ -2222,8 +2014,7 @@
   "id": "tal-gruta",
   "pico": "tallon",
   "picos": [
-   "tallon",
-   "casco"
+   "tallon"
   ],
   "nombre": "Gruta Helada de Casteret",
   "tipo": "lugar",
@@ -2254,25 +2045,6 @@
   "lat": 42.693721,
   "lon": -0.051338,
   "nota": "Cumbre del Tallón (Taillon), en la frontera con Francia. Altitud del GPS del track: 3.136 m."
- },
- {
-  "id": "lli-blanco",
-  "pico": "lliterola",
-  "picos": [
-   "lliterola",
-   "hito-occidental-del-perdiguero",
-   "pico-royo",
-   "tuca-de-lliterola",
-   "aguja-de-lliterola",
-   "hito-oriental-de-perdiguero"
-  ],
-  "nombre": "Ibón Blanco de Lliterola",
-  "tipo": "ibon",
-  "lat": 42.691011,
-  "lon": 0.535977,
-  "nota": "Ibón bajo la cresta, donde se gira hacia el collado. Altitud del GPS del track: 2.787 m.",
-  "foto": "lli-blanco",
-  "pie": "El Ibón Blanco de Lliterola, con neveros."
  },
  {
   "id": "lli-royo",
@@ -2311,58 +2083,6 @@
   "nota": "Collado entre la Tuca de Lliterola y el Perdiguero. Altitud del GPS del track: 3.060 m.",
   "foto": "lli-collado-sup",
   "pie": "Vista desde el Collado Superior de Lliterola."
- },
- {
-  "id": "lli-parking",
-  "pico": "lliterola",
-  "picos": [
-   "lliterola",
-   "hito-occidental-del-perdiguero",
-   "pico-royo",
-   "tuca-de-lliterola",
-   "aguja-de-lliterola",
-   "hito-oriental-de-perdiguero"
-  ],
-  "nombre": "Aparcamiento (Parquin)",
-  "tipo": "lugar",
-  "lat": 42.682423,
-  "lon": 0.60277,
-  "nota": "Punto de partida del recorrido, en Llanos del Hospital. Altitud del GPS del track: 1.833 m.",
-  "inicio": true
- },
- {
-  "id": "lli-capellans",
-  "pico": "lliterola",
-  "picos": [
-   "lliterola",
-   "hito-occidental-del-perdiguero",
-   "pico-royo",
-   "tuca-de-lliterola",
-   "aguja-de-lliterola",
-   "hito-oriental-de-perdiguero"
-  ],
-  "nombre": "Pleta des Capellans",
-  "tipo": "lugar",
-  "lat": 42.685406,
-  "lon": 0.581909,
-  "nota": "Pleta junto al camino, al empezar la subida. Altitud del GPS del track: 2.137 m."
- },
- {
-  "id": "lli-arenals",
-  "pico": "lliterola",
-  "picos": [
-   "lliterola",
-   "hito-occidental-del-perdiguero",
-   "pico-royo",
-   "tuca-de-lliterola",
-   "aguja-de-lliterola",
-   "hito-oriental-de-perdiguero"
-  ],
-  "nombre": "Ibonet de les Arenals",
-  "tipo": "ibon",
-  "lat": 42.69008,
-  "lon": 0.55021,
-  "nota": "Pequeño ibón en el camino hacia el Portal de Remuñé. Altitud del GPS del track: 2.433 m."
  },
  {
   "id": "lli-collado-inf",
@@ -2482,113 +2202,6 @@
   "pie": "La antecima SE del Russell, entre nubes."
  },
  {
-  "id": "rus-ibon-llauset",
-  "pico": "russell",
-  "picos": [
-   "russell",
-   "antecima-sureste-russell",
-   "punta-oriental-russell"
-  ],
-  "nombre": "Ibón Cap de Llauset",
-  "tipo": "ibon",
-  "lat": 42.596383,
-  "lon": 0.686946,
-  "nota": "Ibón junto al refugio, en la bajada hacia el embalse. Altitud del GPS del track: 2.465 m.",
-  "foto": "rus-ibon-llauset",
-  "pie": "El ibón de Cap de Llauset."
- },
- {
-  "id": "rus-refugio",
-  "pico": "russell",
-  "picos": [
-   "russell",
-   "antecima-sureste-russell",
-   "punta-oriental-russell"
-  ],
-  "nombre": "Refugio Cap de Llauset",
-  "tipo": "refugio",
-  "lat": 42.59625,
-  "lon": 0.68324,
-  "nota": "Refugio de montaña sobre el embalse de Llauset. Altitud del GPS del track: 2.421 m.",
-  "foto": "rus-refugio",
-  "pie": "El refugio de Cap de Llauset."
- },
- {
-  "id": "rus-estany",
-  "pico": "russell",
-  "picos": [
-   "russell",
-   "antecima-sureste-russell",
-   "punta-oriental-russell"
-  ],
-  "nombre": "Estany de la Cap de la Vall",
-  "tipo": "ibon",
-  "lat": 42.608828,
-  "lon": 0.688649,
-  "nota": "Ibón en la bajada del Russell, que da nombre a la cumbre (Cap de la Vall). Altitud del GPS del track: 2.670 m.",
-  "foto": "rus-estany",
-  "pie": "El ibón de la Cap de la Vall visto desde la Collada de los Bucardos."
- },
- {
-  "id": "rus-botornas",
-  "pico": "russell",
-  "picos": [
-   "russell",
-   "antecima-sureste-russell",
-   "punta-oriental-russell"
-  ],
-  "nombre": "Refugio de Botornás",
-  "tipo": "refugio",
-  "lat": 42.58945,
-  "lon": 0.68193,
-  "nota": "Refugio junto al camino de vuelta al embalse. Altitud del GPS del track: 2.345 m.",
-  "foto": "rus-botornas",
-  "pie": "El refugio de Botornás, una cabaña de piedra."
- },
- {
-  "id": "rus-parking",
-  "pico": "russell",
-  "picos": [
-   "russell",
-   "antecima-sureste-russell",
-   "punta-oriental-russell"
-  ],
-  "nombre": "Aparcamiento del embalse de Llauset",
-  "tipo": "lugar",
-  "lat": 42.581724,
-  "lon": 0.696197,
-  "nota": "Punto de partida y de llegada del recorrido. Altitud del GPS del track: 2.195 m.",
-  "inicio": true
- },
- {
-  "id": "rus-vallibierna",
-  "pico": "russell",
-  "picos": [
-   "russell",
-   "antecima-sureste-russell",
-   "punta-oriental-russell"
-  ],
-  "nombre": "Collado de Vallibierna",
-  "tipo": "paso",
-  "lat": 42.602769,
-  "lon": 0.675015,
-  "nota": "Collado en la subida, hacia el valle de Vallibierna. Altitud del GPS del track: 2.723 m."
- },
- {
-  "id": "rus-bucardos",
-  "pico": "russell",
-  "picos": [
-   "russell",
-   "antecima-sureste-russell",
-   "punta-oriental-russell"
-  ],
-  "nombre": "Collada de los Bucardos o de Isards",
-  "tipo": "paso",
-  "lat": 42.606118,
-  "lon": 0.676196,
-  "nota": "Collada desde la que se ve el ibón de la Cap de la Vall. Altitud del GPS del track: 2.793 m."
- },
- {
   "id": "rus-oriental",
   "pico": "russell",
   "picos": [
@@ -2601,34 +2214,6 @@
   "lat": 42.616585,
   "lon": 0.67708,
   "nota": "Cumbre menor al este del Russell (3.051 m según el track). Altitud del GPS del track: 3.040 m."
- },
- {
-  "id": "rus-negre",
-  "pico": "russell",
-  "picos": [
-   "russell",
-   "antecima-sureste-russell",
-   "punta-oriental-russell"
-  ],
-  "nombre": "Collado de Estany Negre",
-  "tipo": "paso",
-  "lat": 42.602467,
-  "lon": 0.689503,
-  "nota": "Collado en la bajada, sobre el Estany Negre. Altitud del GPS del track: 2.689 m."
- },
- {
-  "id": "rus-ibones",
-  "pico": "russell",
-  "picos": [
-   "russell",
-   "antecima-sureste-russell",
-   "punta-oriental-russell"
-  ],
-  "nombre": "Collado de los Ibones",
-  "tipo": "paso",
-  "lat": 42.5956,
-  "lon": 0.689145,
-  "nota": "Último collado antes de bajar al embalse. Altitud del GPS del track: 2.533 m."
  },
  {
   "id": "alg-collado-arg",
@@ -2835,36 +2420,6 @@
   "nota": "Cumbre de la Frondiella (3.071 m según OpenStreetMap). Altitud del GPS del track: 3.047 m.",
   "foto": "fro-cima",
   "pie": "La cima de la Frondiella, con nieve en las laderas."
- },
- {
-  "id": "fro-arriel-alto",
-  "pico": "frondiellas",
-  "picos": [
-   "frondiellas",
-   "frondella"
-  ],
-  "nombre": "Ibón de Arriel Alto",
-  "tipo": "ibon",
-  "lat": 42.835457,
-  "lon": -0.31517,
-  "nota": "Ibón en la subida desde Arriel. Altitud del GPS del track: 2.230 m.",
-  "foto": "fro-arriel-alto",
-  "pie": "El ibón de Arriel Alto, con las cumbres al fondo."
- },
- {
-  "id": "fro-arriel-bajo",
-  "pico": "frondiellas",
-  "picos": [
-   "frondiellas",
-   "frondella"
-  ],
-  "nombre": "Ibón Arriel Bajo",
-  "tipo": "ibon",
-  "lat": 42.831509,
-  "lon": -0.31723,
-  "nota": "Ibón al comienzo de la subida. Altitud del GPS del track: 2.169 m.",
-  "foto": "fro-arriel-bajo",
-  "pie": "El ibón de Arriel Bajo, tranquilo y reflejando el cielo."
  },
  {
   "id": "fro-central",
@@ -3284,7 +2839,6 @@
   "pico": "paul",
   "picos": [
    "paul",
-   "bardamina",
    "pico-inferior-de-la-paul"
   ],
   "nombre": "Paso acrobático",
@@ -3300,7 +2854,6 @@
   "pico": "paul",
   "picos": [
    "paul",
-   "bardamina",
    "pico-inferior-de-la-paul"
   ],
   "nombre": "Pico de la Paúl",
@@ -3314,7 +2867,6 @@
   "pico": "paul",
   "picos": [
    "paul",
-   "bardamina",
    "pico-inferior-de-la-paul"
   ],
   "nombre": "Gendarmes",
@@ -3330,7 +2882,6 @@
   "pico": "paul",
   "picos": [
    "paul",
-   "bardamina",
    "pico-inferior-de-la-paul"
   ],
   "nombre": "Pico Inferior de la Paúl",
@@ -3344,7 +2895,6 @@
   "pico": "paul",
   "picos": [
    "paul",
-   "bardamina",
    "pico-inferior-de-la-paul"
   ],
   "nombre": "Collado de la Paúl",
@@ -3360,7 +2910,6 @@
   "pico": "paul",
   "picos": [
    "paul",
-   "bardamina",
    "pico-inferior-de-la-paul"
   ],
   "nombre": "Ibón de Farradura",
@@ -3589,20 +3138,6 @@
   "pie": "Una roca con «OLAS» pintado en rojo, en la subida a la cima."
  },
  {
-  "id": "ola-refugio",
-  "pico": "olas",
-  "picos": [
-   "olas"
-  ],
-  "nombre": "Refugio de Góriz a la vista",
-  "tipo": "lugar",
-  "lat": 42.661057,
-  "lon": 0.018267,
-  "nota": "Punto de la vuelta desde el que se ve ya el refugio de Góriz.",
-  "foto": "ola-refugio",
-  "pie": "El sendero de vuelta hacia el refugio de Góriz."
- },
- {
   "id": "mar-cresta",
   "pico": "margalida",
   "picos": [
@@ -3687,8 +3222,7 @@
   "id": "alb-cima",
   "pico": "alba",
   "picos": [
-   "alba",
-   "diente-alba"
+   "alba"
   ],
   "nombre": "Pico de Alba",
   "tipo": "cima",
@@ -3697,34 +3231,6 @@
   "nota": "Cima de 3.118 m según las guías. Altitud del GPS del track: 3.095 m.",
   "foto": "alb-cima",
   "pie": "El hito de la cima, entre nubes."
- },
- {
-  "id": "die-puente",
-  "pico": "diente-alba",
-  "picos": [
-   "diente-alba"
-  ],
-  "nombre": "Pasamos el puente",
-  "tipo": "paso",
-  "lat": 42.669018,
-  "lon": 0.643548,
-  "nota": "Pasarela de madera sobre el arroyo, en el camino desde La Renclusa.",
-  "foto": "die-puente",
-  "pie": "La pasarela de madera sobre el arroyo."
- },
- {
-  "id": "die-ibon",
-  "pico": "diente-alba",
-  "picos": [
-   "diente-alba"
-  ],
-  "nombre": "Ibón de la Renclusa",
-  "tipo": "ibon",
-  "lat": 42.668098,
-  "lon": 0.64247,
-  "nota": "Aquí el track gira a la derecha, hacia las pedreras de Alba.",
-  "foto": "die-ibon",
-  "pie": "El entorno del ibón de la Renclusa."
  },
  {
   "id": "die-chimenea",
@@ -4005,33 +3511,6 @@
   "nota": "Cumbre de 3.219 m según OpenStreetMap; el track pasa a pocos metros. Altitud del GPS del track: 3.252 m."
  },
  {
-  "id": "vet-refugio",
-  "pico": "veteranos",
-  "picos": [
-   "veteranos"
-  ],
-  "nombre": "Refugio de Estós",
-  "tipo": "refugio",
-  "lat": 42.67555,
-  "lon": 0.48521,
-  "nota": "Punto de partida, junto al refugio de Estós, a 1.890 m. Altitud del GPS del track: 1.891 m.",
-  "inicio": true,
-  "foto": "vet-refugio",
-  "pie": "El refugio de Estós, con sus contraventanas rojas."
- },
- {
-  "id": "vet-cascada",
-  "pico": "veteranos",
-  "picos": [
-   "veteranos"
-  ],
-  "nombre": "Cascada de Clarabide",
-  "tipo": "barranco",
-  "lat": 42.680401,
-  "lon": 0.458359,
-  "nota": "Cascada del barranco de Clarabide, junto al camino."
- },
- {
   "id": "vet-ibones",
   "pico": "veteranos",
   "picos": [
@@ -4075,7 +3554,6 @@
   "picos": [
    "eriste-norte",
    "forqueta",
-   "sabre",
    "pico-de-eriste-sur",
    "pico-de-la-forqueta"
   ],
@@ -4108,10 +3586,8 @@
   "pico": "eriste-norte",
   "picos": [
    "eriste-norte",
-   "forqueta",
    "gran-eriste",
-   "pico-de-eriste-sur",
-   "pico-de-la-forqueta"
+   "pico-de-eriste-sur"
   ],
   "nombre": "Paso de la Gralla",
   "tipo": "paso",
@@ -4126,10 +3602,8 @@
   "pico": "eriste-norte",
   "picos": [
    "eriste-norte",
-   "forqueta",
    "gran-eriste",
-   "pico-de-eriste-sur",
-   "pico-de-la-forqueta"
+   "pico-de-eriste-sur"
   ],
   "nombre": "Eriste Sur",
   "tipo": "cima",
@@ -4142,10 +3616,8 @@
   "pico": "eriste-norte",
   "picos": [
    "eriste-norte",
-   "forqueta",
    "gran-eriste",
-   "pico-de-eriste-sur",
-   "pico-de-la-forqueta"
+   "pico-de-eriste-sur"
   ],
   "nombre": "Gran Pico Eriste",
   "tipo": "cima",
@@ -4160,10 +3632,8 @@
   "pico": "eriste-norte",
   "picos": [
    "eriste-norte",
-   "forqueta",
    "gran-eriste",
-   "pico-de-eriste-sur",
-   "pico-de-la-forqueta"
+   "pico-de-eriste-sur"
   ],
   "nombre": "Pico Eriste Norte",
   "tipo": "cima",
@@ -4178,9 +3648,7 @@
   "pico": "eriste-norte",
   "picos": [
    "eriste-norte",
-   "forqueta",
-   "pico-de-eriste-sur",
-   "pico-de-la-forqueta"
+   "pico-de-eriste-sur"
   ],
   "nombre": "Collado de Millares",
   "tipo": "paso",
@@ -4237,10 +3705,8 @@
  },
  {
   "id": "casco-millaris",
-  "pico": "casco",
+  "pico": "tuqueta-de-marbore",
   "picos": [
-   "casco",
-   "torre-del-marbore",
    "tuqueta-de-marbore"
   ],
   "nombre": "Collado de Millaris",
@@ -4253,9 +3719,8 @@
  },
  {
   "id": "casco-torre",
-  "pico": "casco",
+  "pico": "torre-del-marbore",
   "picos": [
-   "casco",
    "torre-del-marbore",
    "tuqueta-de-marbore"
   ],
@@ -4272,7 +3737,6 @@
   "pico": "casco",
   "picos": [
    "casco",
-   "torre-del-marbore",
    "tuqueta-de-marbore"
   ],
   "nombre": "Casco de Marboré",
