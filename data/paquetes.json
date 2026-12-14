@@ -214,15 +214,15 @@
   "cumbre": "casco",
   "nombre": "Casco de Marboré",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 410,
-  "version": 5,
+  "mb": 455,
+  "version": 7,
   "caja": [
-   -15000.0,
+   -18500.0,
    4000.0,
    -5500.0,
    15000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-casco-5/casco.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-casco-7/casco.zip"
  },
  {
   "id": "castiello-mayor",
@@ -454,15 +454,15 @@
   "cumbre": "diente-alba",
   "nombre": "Diente de Alba",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 114,
-  "version": 4,
+  "mb": 154,
+  "version": 5,
   "caja": [
-   41000.0,
-   11000.0,
+   39500.0,
+   9500.0,
    45500.0,
    15000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-diente-alba-4/diente-alba.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-diente-alba-5/diente-alba.zip"
  },
  {
   "id": "diente-llardana",
@@ -2735,15 +2735,15 @@
   "cumbre": "veteranos",
   "nombre": "Pico de los Veteranos",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 412,
-  "version": 5,
+  "mb": 478,
+  "version": 6,
   "caja": [
-   26000.0,
+   21000.0,
    9000.0,
    35000.0,
    19000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-veteranos-5/veteranos.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-veteranos-6/veteranos.zip"
  },
  {
   "id": "pico-del-clot-de-la-hount",
@@ -3545,15 +3545,15 @@
   "cumbre": "olas",
   "nombre": "Punta de las Olas",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 204,
-  "version": 5,
+  "mb": 272,
+  "version": 6,
   "caja": [
-   -9000.0,
+   -11000.0,
    10000.0,
    3000.0,
-   15000.0
+   17500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-olas-5/olas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-olas-6/olas.zip"
  },
  {
   "id": "punta-del-puerto-viejo",
@@ -3860,15 +3860,15 @@
   "cumbre": "torre-del-marbore",
   "nombre": "Torre del Marboré",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 404,
-  "version": 5,
+  "mb": 469,
+  "version": 6,
   "caja": [
    -15000.0,
    4000.0,
-   -6000.0,
-   15000.0
+   -5500.0,
+   16500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-torre-del-marbore-5/torre-del-marbore.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-torre-del-marbore-6/torre-del-marbore.zip"
  },
  {
   "id": "tossal-de-buisis",
