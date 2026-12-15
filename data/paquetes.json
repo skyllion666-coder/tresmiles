@@ -2509,16 +2509,16 @@
   "id": "pico-de-hercules",
   "cumbre": "pico-de-hercules",
   "nombre": "Pico de Hércules",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 31,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 161,
+  "version": 3,
   "caja": [
-   6000.0,
-   10000.0,
-   8000.0,
+   4500.0,
+   1500.0,
+   8500.0,
    12000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-hercules-2/pico-de-hercules.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-hercules-3/pico-de-hercules.zip"
  },
  {
   "id": "pico-de-luna",
