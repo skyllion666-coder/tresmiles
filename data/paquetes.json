@@ -3664,16 +3664,16 @@
   "id": "puntal-de-pubiello",
   "cumbre": "puntal-de-pubiello",
   "nombre": "Puntal de Pubiello",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 29,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 97,
+  "version": 3,
   "caja": [
    -11000.0,
-   48000.0,
-   -9000.0,
-   50000.0
+   47500.0,
+   -5000.0,
+   53000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-puntal-de-pubiello-2/puntal-de-pubiello.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-puntal-de-pubiello-3/puntal-de-pubiello.zip"
  },
  {
   "id": "puntal-de-los-claveros",
