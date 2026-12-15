@@ -138,16 +138,16 @@
   "id": "balcon-de-pilatos",
   "cumbre": "balcon-de-pilatos",
   "nombre": "Balcón de Pilatos",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 17,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 155,
+  "version": 3,
   "caja": [
    -43000.0,
-   10000.0,
-   -41000.0,
-   11000.0
+   7000.0,
+   -34000.0,
+   14000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-balcon-de-pilatos-2/balcon-de-pilatos.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-balcon-de-pilatos-3/balcon-de-pilatos.zip"
  },
  {
   "id": "baziero-oriental",
