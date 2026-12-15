@@ -2134,16 +2134,16 @@
   "id": "pico-mener",
   "cumbre": "pico-mener",
   "nombre": "Pico Mener",
-  "detalle": "Desde Ruta en Parzán. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 16,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 88,
+  "version": 3,
   "caja": [
-   10000.0,
-   9000.0,
+   7500.0,
+   8500.0,
    11000.0,
-   11000.0
+   16000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-mener-2/pico-mener.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-mener-3/pico-mener.zip"
  },
  {
   "id": "pico-mobison-gran",
