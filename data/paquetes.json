@@ -3424,16 +3424,16 @@
   "id": "punta-d-o-zecutar",
   "cumbre": "punta-d-o-zecutar",
   "nombre": "Punta d'o Zecutar",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 9,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 119,
+  "version": 3,
   "caja": [
    -43000.0,
-   11000.0,
-   -42000.0,
-   12000.0
+   10500.0,
+   -36000.0,
+   17500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-o-zecutar-2/punta-d-o-zecutar.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-o-zecutar-3/punta-d-o-zecutar.zip"
  },
  {
   "id": "astorg",
