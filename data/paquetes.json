@@ -3364,16 +3364,16 @@
   "id": "punta-d-espelunz",
   "cumbre": "punta-d-espelunz",
   "nombre": "Punta d'Espelunz",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 30,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 150,
+  "version": 3,
   "caja": [
-   -25000.0,
-   1000.0,
+   -31500.0,
+   500.0,
    -23000.0,
-   3000.0
+   6000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-espelunz-2/punta-d-espelunz.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-espelunz-3/punta-d-espelunz.zip"
  },
  {
   "id": "punta-d-espluca-ruego",
