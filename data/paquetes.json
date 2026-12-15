@@ -1804,16 +1804,16 @@
   "id": "penuzco",
   "cumbre": "penuzco",
   "nombre": "Peñuzco",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 28,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 141,
+  "version": 3,
   "caja": [
-   -43000.0,
+   -46000.0,
    47000.0,
    -41000.0,
-   49000.0
+   59000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-penuzco-2/penuzco.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-penuzco-3/penuzco.zip"
  },
  {
   "id": "pic-alphonse-meillon",
