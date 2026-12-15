@@ -3094,16 +3094,16 @@
   "id": "punta-fulsa",
   "cumbre": "punta-fulsa",
   "nombre": "Punta Fulsa",
-  "detalle": "Desde Ruta en Parzán. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 31,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 142,
+  "version": 3,
   "caja": [
    12000.0,
-   12000.0,
-   14000.0,
-   14000.0
+   11500.0,
+   20000.0,
+   18500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-fulsa-2/punta-fulsa.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-fulsa-3/punta-fulsa.zip"
  },
  {
   "id": "punta-gallinero-2",
