@@ -3199,16 +3199,16 @@
   "id": "punta-mondinero",
   "cumbre": "punta-mondinero",
   "nombre": "Punta Mondiñero",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 30,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 56,
+  "version": 3,
   "caja": [
-   -10000.0,
-   46000.0,
+   -10500.0,
+   44000.0,
    -8000.0,
    48000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-mondinero-2/punta-mondinero.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-mondinero-3/punta-mondinero.zip"
  },
  {
   "id": "punta-napinal",
