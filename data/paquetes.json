@@ -258,16 +258,16 @@
   "id": "cerro-chinestruso",
   "cumbre": "cerro-chinestruso",
   "nombre": "Cerro Chinestruso",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 31,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 68,
+  "version": 3,
   "caja": [
-   -14000.0,
+   -14500.0,
    55000.0,
    -12000.0,
-   57000.0
+   59500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-chinestruso-2/cerro-chinestruso.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-chinestruso-3/cerro-chinestruso.zip"
  },
  {
   "id": "cerro-coton",
