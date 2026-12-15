@@ -273,16 +273,16 @@
   "id": "cerro-coton",
   "cumbre": "cerro-coton",
   "nombre": "Cerro Cotón",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 15,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 95,
+  "version": 3,
   "caja": [
    -13000.0,
-   48000.0,
-   -11000.0,
-   49000.0
+   47500.0,
+   -7000.0,
+   52000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-coton-2/cerro-coton.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-coton-3/cerro-coton.zip"
  },
  {
   "id": "cerro-estillero",
