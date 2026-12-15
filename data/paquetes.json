@@ -288,16 +288,16 @@
   "id": "cerro-estillero",
   "cumbre": "cerro-estillero",
   "nombre": "Cerro Estillero",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 29,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 69,
+  "version": 3,
   "caja": [
    -39000.0,
-   54000.0,
-   -37000.0,
+   50500.0,
+   -36000.0,
    56000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-estillero-2/cerro-estillero.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-estillero-3/cerro-estillero.zip"
  },
  {
   "id": "cerro-gordo",
