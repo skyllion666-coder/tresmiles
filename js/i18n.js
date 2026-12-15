@@ -11,7 +11,7 @@ export function cambiaIdioma(l) { try { localStorage.setItem('tresmiles-lang', l
 
 const EN = {
   // — cabecera, portada e introducción —
-  'Acerca de': 'About', 'Tresmiles, volver al inicio': 'Tresmiles, back to the start', 'Pirineo aragonés': 'Aragonese Pyrenees',
+  'Acerca de': 'About', 'Tresmiles, volver al inicio': 'Tresmiles, back to the start', 'Pirineo aragonés': 'Aragonese Pyrenees', 'Pirineo': 'Pyrenees', 'Explora el Pirineo': 'Explore the Pyrenees', 'Cumbres · Ibones · Rutas': 'Peaks · Lakes · Routes', 'Mapas 3D y 2D sin cobertura · GPS': '3D and 2D maps that work offline · GPS',
   'En el corazón del Pirineo aragonés': 'In the heart of the Aragonese Pyrenees', 'Los tresmiles': 'The 3,000ers',
   'Una vista de pájaro a las cumbres que superan los 3.000 metros. Elige a dónde quieres ir.': 'A bird’s-eye view of the summits above 3,000 metres. Choose where you want to go.',
   'Elegir cumbre': 'Choose a summit', 'Explorar todo el mapa': 'Explore the whole map', 'Creado por SKYLLION (FRANK)': 'Created by SKYLLION (FRANK)',
@@ -170,7 +170,7 @@ if (EN_INGLES) new MutationObserver((ms) => {
 }).observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['aria-label', 'title', 'placeholder', 'alt'] });
 {
   const cab = document.querySelector('header.top'), ab = document.querySelector('#btn-about');
-  if (cab && ab) {
+  if (cab && ab && !document.querySelector('#btn-idioma')) {   // (una sola vez aunque el módulo se cargue con otra ?v)
     const b = document.createElement('button'); b.type = 'button'; b.className = 'textbtn'; b.id = 'btn-idioma';
     b.textContent = EN_INGLES ? 'ES' : 'EN'; b.lang = EN_INGLES ? 'es' : 'en';
     b.setAttribute('aria-label', EN_INGLES ? 'Ver en español' : 'View in English');
