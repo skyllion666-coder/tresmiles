@@ -20,7 +20,7 @@ import { crearUbicacion } from './ubicacion.js?v=36';
 import { crearSeguridad } from './seguridad.js?v=32';
 import { crearPaquete } from './paquete.js?v=11';
 import { datoJson, imgRemota } from './datos.js?v=4';
-import { iniciaNovedades } from './novedades.js?v=1';
+import { iniciaNovedades } from './novedades.js?v=2';
 import { crearSendas } from './sendas.js?v=4';
 import { crearAyuda } from './ayuda.js?v=2';
 import { crearVivacs } from './vivacs.js?v=2';
@@ -28,7 +28,7 @@ import { zonasWebPosible, listaWeb, bajaWeb, abreArchivoWeb, borraWeb, fuenteWeb
 import { crearRealidad } from './realidad.js?v=33';
 import { crearSelector } from './selector.js?v=34';
 import { crearGlaciares, COLOR_EPOCA } from './glaciar.js?v=2';
-import { t, EN_INGLES } from './i18n.js?v=65';
+import { t, EN_INGLES } from './i18n.js?v=66';
 import { reglaTexto, reglaCampo } from './i18n_reglas.js?v=4';
 import { crearGlosario } from './glosario.js?v=6';
 import { crearEnciclopedia } from './enciclopedia.js?v=6';

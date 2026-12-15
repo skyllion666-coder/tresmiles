@@ -62,7 +62,7 @@ export function iniciaNovedades({ t, EN_INGLES, store, EN_APP, SIN_APK, APK_URL,
     const a = await datoJson('data/app.json').catch(() => null);
     if (!a) return;
     const btn = document.getElementById('descarga-app'), lig = document.getElementById('descarga-minima');
-    if (btn?.querySelector('small')) btn.querySelector('small').textContent = `${en ? 'works offline' : 'sin conexión'} · ${a.mb} MB`;
+    if (btn?.querySelector('small')) btn.querySelector('small').textContent = `${en ? 'the website on your phone' : 'la web en el móvil'} · ${a.mb} MB`;   // (la app de siempre pasa a «versión anterior»: la buena es la de campo)
     if (lig?.querySelector('small')) lig.querySelector('small').textContent = `${a.mb_minima} MB`;
     const ver = document.createElement('p');
     ver.className = 'app-version';

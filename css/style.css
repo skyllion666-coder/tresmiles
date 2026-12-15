@@ -1072,3 +1072,8 @@ ul.ay-ley li { margin: 5px 0; }
 /* portada: enlace a la página de probadores de la app de campo */
 #intro .probadores-link { display: block; width: max-content; max-width: 92%; margin: 12px auto 0; padding: 7px 14px; border-radius: 999px; background: rgba(217,154,69,.92); color: #1f3530; font: 700 .72rem var(--cond); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; box-shadow: 0 2px 8px rgba(0,0,0,.35); }
 #intro .probadores-link small { display: block; margin-top: 1px; font-weight: 600; font-size: .62rem; letter-spacing: .04em; text-transform: none; opacity: .85; }
+/* portada (15-12-2026): la app de campo, lo principal; la de siempre, como «versión anterior» en pequeño */
+#intro .probadores-link { margin-top: 16px; padding: 9px 18px; font-size: .78rem; }
+#intro .descarga-app { display: block; width: max-content; max-width: 100%; margin: 12px auto 0; padding: 0; border: 0; background: none; font: 500 .66rem var(--cond); letter-spacing: .06em; text-transform: none; color: #f7f2e4; opacity: .8; text-decoration: underline; text-underline-offset: 3px; }
+#intro .descarga-app small { margin-left: 4px; }
+#intro .descarga-app[hidden] { display: none; }
