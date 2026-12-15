@@ -39,7 +39,7 @@ def caminos():
     # Con stats/hits, quitando en cada vuelta los ya vistos (exclude_paths), salen todos.
     vistos = {}
     while True:
-        d = api('stats/hits', start='2026-10-01T00:00:00Z', end=iso(datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=1)),
+        d = api('stats/hits', start='2026-10-01T00:00:00Z', end=iso(datetime.datetime.now(datetime.timezone.utc)),   # (hasta ahora: con un final en el futuro la API da 404 desde diciembre de 2026)
                 limit=100, exclude_paths=list(vistos))
         for h in d['hits']: vistos[h['path_id']] = {'id': h['path_id'], 'path': h['path'], 'title': h.get('title', ''), 'event': h['event']}
         if not d.get('more') or not d['hits']: return list(vistos.values())
