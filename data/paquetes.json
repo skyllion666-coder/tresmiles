@@ -1444,16 +1444,16 @@
   "id": "pena-cruz",
   "cumbre": "pena-cruz",
   "nombre": "Peña Cruz",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 30,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 84,
+  "version": 3,
   "caja": [
    -41000.0,
-   45000.0,
-   -39000.0,
+   40500.0,
+   -38500.0,
    47000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-cruz-2/pena-cruz.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-cruz-3/pena-cruz.zip"
  },
  {
   "id": "pena-cuchiblanga",
