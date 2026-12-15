@@ -3080,15 +3080,15 @@
   "cumbre": "punta-eydoux",
   "nombre": "Punta Eydoux",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 20,
-  "version": 2,
+  "mb": 188,
+  "version": 3,
   "caja": [
    26000.0,
-   9000.0,
-   28000.0,
-   10000.0
+   8500.0,
+   36000.0,
+   18500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-eydoux-2/punta-eydoux.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-eydoux-3/punta-eydoux.zip"
  },
  {
   "id": "punta-fulsa",
