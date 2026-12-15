@@ -438,16 +438,16 @@
   "id": "cruz-de-san-jorge",
   "cumbre": "cruz-de-san-jorge",
   "nombre": "Cruz de San Jorge",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 28,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 46,
+  "version": 3,
   "caja": [
-   -11000.0,
-   45000.0,
-   -9000.0,
+   -11500.0,
+   44000.0,
+   -8500.0,
    47000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cruz-de-san-jorge-2/cruz-de-san-jorge.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cruz-de-san-jorge-3/cruz-de-san-jorge.zip"
  },
  {
   "id": "diente-alba",
