@@ -677,7 +677,7 @@ async function boot() {
   const ORDEN_REF = { guardado: 0, libre: 1, cabana: 2 }, tipoRef = (r) => r.tipo ?? (r.guardado ? 'guardado' : 'libre');
   for (const r of [...refugiosDatos].sort((a, b) => ORDEN_REF[tipoRef(a)] - ORDEN_REF[tipoRef(b)])) {
     const q = geo.toXZ(r.lon, r.lat); if (!geo.dentro(q.x, q.z, 300)) continue;
-    const vivac = /^viva[cq]$/i.test(r.nombre.trim());   // parapeto de piedras sin techo (OSM los marca como refugio)
+    const vivac = /^viva[cq]$/i.test(r.nombre.trim()) || r.clase === 'vivac';   // parapeto de piedras sin techo (OSM los marca como refugio)
     const el = document.createElement('span'); el.className = `hito hito-refugio refugio-osm${r.guardado ? '' : ' refugio-libre'}${tipoRef(r) === 'cabana' ? ' refugio-cabana' : ''}${vivac ? ' refugio-vivac' : ''} is-hidden`;
     el.innerHTML = vivac ? `<button type="button" class="hito-btn" aria-expanded="false" aria-label="${t('Vivac')}">${PIEDRAS}</button><span class="ref-nombre">${t('Vivac')}</span><b>${t('Vivac')}<em>${t('Parapeto de piedras, sin techo')} · ${fmt(r.alt)} m</em></b>`
       : `<button type="button" class="hito-btn" aria-expanded="false" aria-label="${esc(r.nombre)}">${CASITA}</button><span class="ref-nombre">${esc(/^(Refugio guardado|Refugio libre|Cabaña o abrigo)$/.test(r.nombre) ? t(r.nombre) : r.nombre.replace(/^(Refugio|Refugi|Refuge|Cabaña|Abrigo|Borda|Caseta) (de |del |d'|dera |deth |de la |de los |de las )?/i, ''))}</span><b>${esc(r.nombre)}<em>${t({ guardado: 'Refugio guardado', libre: 'Refugio libre', cabana: 'Cabaña o abrigo' }[tipoRef(r)])} · ${fmt(r.alt)} m</em>${datoRef(r)}</b>`;
