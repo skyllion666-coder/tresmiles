@@ -1489,16 +1489,16 @@
   "id": "pena-foratata-3",
   "cumbre": "pena-foratata-3",
   "nombre": "Peña Foratata · 1.136 m, cerca de San Julián de Banzo",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 84,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 124,
+  "version": 3,
   "caja": [
-   -36000.0,
+   -38000.0,
    57000.0,
    -31000.0,
    61000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-foratata-3-2/pena-foratata-3.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-foratata-3-3/pena-foratata-3.zip"
  },
  {
   "id": "pena-foratata",
