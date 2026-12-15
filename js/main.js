@@ -26,9 +26,9 @@ import { crearAyuda } from './ayuda.js?v=2';
 import { crearVivacs } from './vivacs.js?v=2';
 import { zonasWebPosible, listaWeb, bajaWeb, abreArchivoWeb, borraWeb, fuenteWeb } from './zonasweb.js?v=4';
 import { crearRealidad } from './realidad.js?v=33';
-import { crearSelector } from './selector.js?v=33';
+import { crearSelector } from './selector.js?v=34';
 import { crearGlaciares, COLOR_EPOCA } from './glaciar.js?v=2';
-import { t, EN_INGLES } from './i18n.js?v=63';
+import { t, EN_INGLES } from './i18n.js?v=64';
 import { reglaTexto, reglaCampo } from './i18n_reglas.js?v=4';
 import { crearGlosario } from './glosario.js?v=6';
 import { crearEnciclopedia } from './enciclopedia.js?v=6';
@@ -993,9 +993,38 @@ async function boot() {
   const listEl = $('#picker'), listBtn = $('#btn-list');
   const kmAlCentro = (p) => Math.hypot(p.q.x - controls.target.x, p.q.z - controls.target.z) / 1000;   // distancia (km) de la cumbre al punto del mapa que se está mirando
   const hayFiltros = () => !!(S.filters.hecho || S.filters.macizo.size || S.filters.dif.size || S.filters.alt > 3000);
+  // zonas descargadas en este navegador (solo en la web; la app tiene «Mis zonas»): salen arriba en los dos buscadores, para ir a ellas o borrarlas
+  let catZ = [];   // el catálogo de zonas (data/paquetes.json), cuando llegue
+  const zonasSel = !EN_APP && zonasWebPosible() ? {
+    lista: () => { const l = listaWeb(); return catZ.filter((z) => l[z.id] != null).map((z) => ({ id: z.id, nombre: z.nombre, mb: z.mb, vieja: l[z.id] < z.version })).sort((a, b) => a.nombre.localeCompare(b.nombre, 'es')); },
+    tiene: (pid) => { const l = listaWeb(); return catZ.some((z) => z.cumbre === pid && l[z.id] != null); },
+    borrar: async (id) => {
+      const z = catZ.find((c) => c.id === id); if (!z || !confirm(t('¿Borrar el paquete {n}? Se libera su espacio ({m} MB); lo puedes volver a descargar cuando quieras.', { n: z.nombre, m: z.mb }))) return;
+      if (paqActivo === id) { paquete?.quitar(); paquete = null; paqActivo = null; }
+      await borraWeb(id); paqCajas.delete(id); await leePaquetes(); refreshLists(); pintaAvisoZonas();
+      if (S.active) pintaZona(byId[S.active]).catch(() => {});
+    },
+  } : null;
+  // ir a una zona: a su cumbre si está dentro de la zona y tiene ficha; si no (zonas de ibones), al centro de la zona
+  function irAZona(id, desdeInicio) {
+    const z = catZ.find((c) => c.id === id); if (!z) return;
+    const p = byId[z.cumbre], c = z.caja, dentro = p && (!c || (p.q.x >= c[0] && p.q.x <= c[2] && p.q.z >= c[1] && p.q.z <= c[3]));
+    if (p?.activo && dentro) { if (desdeInicio) irDesdeInicio(p.id); else openPeak(p.id); return; }
+    if (!c) return;
+    aExplorar(); closeFicha(); const x = (c[0] + c[2]) / 2, zz = (c[1] + c[3]) / 2;
+    flyTo({ t: new THREE.Vector3(x, geo.heightAt(x, zz), zz), theta: -0.45, phi: 1.0, r: Math.max(6000, Math.hypot(c[2] - c[0], c[3] - c[1]) * 1.2) }, { shift: { x: 0, y: 0 } });
+  }
+  // en la portada, bajo «Elegir cumbre»: cuántas zonas hay descargadas (al tocarlo se abre el buscador, con ellas arriba)
+  function pintaAvisoZonas() {
+    const el = $('#intro-zonas'); if (!el) return;
+    const n = zonasSel?.lista().length ?? 0; el.hidden = !n;
+    if (n) el.textContent = n === 1 ? t('Tienes 1 zona descargada') : t('Tienes {n} zonas descargadas', { n });
+  }
+  $('#intro-zonas')?.addEventListener('click', () => $('#btn-elegir')?.click());
   const selMapa = crearSelector(listEl, {
     picos: peaks, macizos: data.macizos, activa: () => S.active, hecho: (id) => hechos.has(id), pasa: passes, filtrado: hayFiltros, capa: capaSel, cercania: kmAlCentro,
     quitarFiltros: () => $('#f-reset').click(), elegir: (id) => { setList(false); openPeak(id); },
+    zonas: zonasSel, irZona: (id) => { setList(false); irAZona(id, false); },
   });
   function refreshLists() {
     if (!listEl.hidden) selMapa.pinta();
@@ -1815,6 +1844,7 @@ async function boot() {
   const catRemoto = (u) => fetch(u, { cache: 'no-cache', signal: AbortSignal.timeout?.(6000) }).then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((d) => (Array.isArray(d) && d.length ? d : Promise.reject('vacío')));
   const catalogoZonas = (EN_APP ? catRemoto('https://tresmiles.pages.dev/data/paquetes.json').catch(() => catRemoto('https://skyllion666-coder.github.io/tresmiles/data/paquetes.json')) : Promise.reject())
     .catch(() => json('data/paquetes.json')).catch(() => []);
+  catalogoZonas.then((c) => { catZ = c; refreshLists(); pintaAvisoZonas(); });
   const zonasDlg = document.createElement('dialog'); zonasDlg.id = 'zonas'; document.body.appendChild(zonasDlg);
   const avance = {};   // id -> { pct, estado }
   // la lista sale ordenada desde donde se mira: primero la zona de la cumbre abierta, luego las más cercanas al centro del mapa; con buscador por nombre
@@ -2326,7 +2356,7 @@ async function boot() {
   }
   (function buildIntro() {
     const lista = $('#intro-picos'), btn = $('#btn-elegir');
-    const sel = introSel = crearSelector(lista, { picos: peaks, macizos: data.macizos, hecho: (id) => hechos.has(id), pasa: enCapa, capa: capaSel, cercania: kmAlCentro, elegir: (id) => { abre(false); irDesdeInicio(id); } });
+    const sel = introSel = crearSelector(lista, { picos: peaks, macizos: data.macizos, hecho: (id) => hechos.has(id), pasa: enCapa, capa: capaSel, cercania: kmAlCentro, elegir: (id) => { abre(false); irDesdeInicio(id); }, zonas: zonasSel, irZona: (id) => { abre(false); irAZona(id, true); } });
     // en el escritorio el desplegable se ajusta al espacio real: se abre hacia el lado con más sitio y se desplaza por dentro (en el móvil es una hoja a pantalla casi completa)
     const ajusta = () => {
       if (lista.hidden || isMobile()) { lista.style.maxHeight = ''; return; }

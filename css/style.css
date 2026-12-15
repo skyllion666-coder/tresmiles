@@ -1050,3 +1050,18 @@ ul.ay-ley li { margin: 5px 0; }
 .leyenda-lineas { max-width: min(62vw, 260px); }
 .tool-i { position: absolute; top: -5px; left: -5px; width: 17px; height: 17px; border-radius: 50%; background: #b9772f; color: #fffbe7; font: 700 .68rem/17px var(--sans); text-align: center; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.4); }
 .tool-i[hidden] { display: none; }
+/* zonas descargadas en este navegador (web): arriba del buscador, con papelera; marca en las cumbres con su zona descargada; aviso en la portada */
+.sel-desc { margin: 4px 0 6px; padding-bottom: 6px; border-bottom: 1px solid rgba(36,48,44,.14); }
+.sel-desc-tit { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 6px 18px 2px; font: 700 .68rem var(--cond); letter-spacing: .16em; text-transform: uppercase; color: var(--spruce, #2d4a43); }
+.sel-desc-tit span { font-weight: 500; letter-spacing: .06em; color: var(--ink-2, #5b6760); text-transform: none; font-size: .74rem; }
+.sel-desc-z { display: flex; align-items: stretch; }
+.sel-desc-z .sel-desc-ir { flex: 1; min-width: 0; padding-left: 18px; }
+.sel-desc-nueva { display: block; margin-top: 1px; font: 600 .66rem var(--cond); letter-spacing: .06em; text-transform: none; color: #a8601a; }
+.sel-desc-borra { flex: none; width: 46px; display: grid; place-items: center; color: #9b2f22; border-radius: 8px; }
+.sel-desc-borra:hover, .sel-desc-borra:focus-visible { background: rgba(155,47,34,.1); }
+.sel-dl { display: inline-block; width: 13px; height: 13px; margin: 0 7px 0 0; vertical-align: -1px; background: #2d6a4f;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1.5v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1.5v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+.sel-pico .sel-n > .sel-dl:not(:first-child) { margin: 0 0 0 7px; }
+#intro .intro-zonas { margin: 14px 0 0; padding: 4px 10px; font: 600 .72rem var(--cond); letter-spacing: .1em; text-transform: uppercase; color: #cfe8d8; text-decoration: underline; text-underline-offset: 3px; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+#intro .intro-zonas[hidden] { display: none; }

@@ -1,6 +1,6 @@
 // Selector de cumbres (el del inicio y el del mapa): buscador sin tildes que mira también los nombres alternativos,
 // macizos plegados de oeste a este con su número, principales primero y secundarias plegadas dentro de cada macizo.
-import { t as tr, EN_INGLES } from './i18n.js?v=63';   // «tr»: aquí «t» es nombre de variable en muchas funciones
+import { t as tr, EN_INGLES } from './i18n.js?v=64';   // «tr»: aquí «t» es nombre de variable en muchas funciones
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const fmt = (n) => new Intl.NumberFormat(EN_INGLES ? 'en-GB' : 'es-ES', { useGrouping: 'always' }).format(n);
 
@@ -67,7 +67,7 @@ const CAPAS = [['tres', EN_INGLES ? '3,000ers' : 'Tresmiles'], ['menos', 'Menos 
 
 const ATAJOS = [['subidos', 'Mis subidos'], ['pend', 'Pendientes'], ['cerca', 'Cercanas'], ['altas', 'Más altas']];
 
-export function crearSelector(root, { picos, macizos, activa = () => null, hecho = () => false, pasa = () => true, filtrado = () => false, quitarFiltros = null, capa = null, cercania = null, elegir }) {
+export function crearSelector(root, { picos, macizos, activa = () => null, hecho = () => false, pasa = () => true, filtrado = () => false, quitarFiltros = null, capa = null, cercania = null, elegir, zonas = null, irZona = null }) {
   const nombreMacizo = Object.fromEntries(macizos.map((m) => [m.id, m.nombre]));
   // cumbres que se llaman igual (dos «Punta Sur» en Guara): bajo el nombre, además de la zona, el pueblo cercano
   const cuentaNombre = {}; for (const p of picos) cuentaNombre[p.nombre] = (cuentaNombre[p.nombre] ?? 0) + 1;
@@ -95,8 +95,9 @@ export function crearSelector(root, { picos, macizos, activa = () => null, hecho
 
   const fila = (p, extra = '', nombreHTML = esc(p.nombre)) => {
     const on = p.activo !== false, h = hecho(p.id);
+    const dl = zonas?.tiene(p.id) ? `<i class="sel-dl" title="${tr('Zona descargada')}" aria-label="${tr('Zona descargada')}"></i>` : '';
     return on
-      ? `<button type="button" role="option" class="sel-pico${h ? ' hecho' : ''}${esPrincipal(p) ? '' : ' sec'}" data-id="${p.id}" aria-selected="${activa() === p.id}"><span class="sel-n">${nombreHTML}${h ? '<i class="sel-flag" aria-label="subido"></i>' : ''}${extra}</span><span class="sel-alt">${fmt(p.altitud)} m</span></button>`
+      ? `<button type="button" role="option" class="sel-pico${h ? ' hecho' : ''}${esPrincipal(p) ? '' : ' sec'}" data-id="${p.id}" aria-selected="${activa() === p.id}"><span class="sel-n">${nombreHTML}${h ? '<i class="sel-flag" aria-label="subido"></i>' : ''}${dl}${extra}</span><span class="sel-alt">${fmt(p.altitud)} m</span></button>`
       : `<span class="sel-pico prox"><span class="sel-n">${nombreHTML}${extra}</span><span class="sel-alt">Próximamente</span></span>`;
   };
   const etiqueta = (p) => (p.clase === 'discutida' ? '<small class="sel-tag">discutida</small>' : '');
@@ -162,6 +163,15 @@ export function crearSelector(root, { picos, macizos, activa = () => null, hecho
     return `<p class="sel-cuenta">${titulo}: ${ps.length}</p>` + ps.map((p) => fila(p, `${etiqueta(p)}<small class="sel-mz">${zonaDe(p)}${nota(p)}</small>`)).join('');
   }
 
+  // zonas descargadas en este navegador (web): arriba del todo, para ir a ellas o borrarlas; al buscar no salen (en los resultados llevan su marca)
+  function descargadas() {
+    const zs = zonas?.lista() ?? []; if (!zs.length) return '';
+    const mb = zs.reduce((a, z) => a + (z.mb || 0), 0);
+    return `<div class="sel-desc"><p class="sel-desc-tit">${tr('Descargadas en este navegador')}<span>${zs.length === 1 ? tr('1 zona · {m} MB', { m: fmt(mb) }) : tr('{n} zonas · {m} MB', { n: zs.length, m: fmt(mb) })}</span></p>`
+      + zs.map((z) => `<div class="sel-desc-z"><button type="button" class="sel-pico sel-desc-ir" data-zona="${esc(z.id)}"><span class="sel-n"><i class="sel-dl" aria-hidden="true"></i>${esc(z.nombre)}${z.vieja ? `<small class="sel-desc-nueva">${tr('Hay una versión nueva')}</small>` : ''}</span><span class="sel-alt">${fmt(z.mb)} MB</span></button>`
+        + `<button type="button" class="sel-desc-borra" data-borra="${esc(z.id)}" aria-label="${esc(tr('Borrar {n}', { n: z.nombre }))}" title="${esc(tr('Borrar {n}', { n: z.nombre }))}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13M10 11v6M14 11v6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>`).join('') + '</div>';
+  }
+
   let tPinta = 0;
   function pinta() {
     const f = norm(q.value); tPinta = performance.now();
@@ -175,7 +185,7 @@ export function crearSelector(root, { picos, macizos, activa = () => null, hecho
     }
     filtroEl.hidden = !filtrado();
     if (filtrado()) filtroEl.innerHTML = `${tr('Con filtros: {n} de {t} cumbres', { n, t: picos.length })}${quitarFiltros ? ` · <button type="button" class="sel-quita">${tr('Quitar filtros')}</button>` : ''}`;
-    lista.innerHTML = f ? porBusqueda(f) : atajo ? porAtajo() : (porMacizos() || '<p class="sel-vacio">Ninguna cumbre con estos filtros.</p>');
+    lista.innerHTML = f ? porBusqueda(f) : descargadas() + (atajo ? porAtajo() : (porMacizos() || '<p class="sel-vacio">Ninguna cumbre con estos filtros.</p>'));
   }
   function alAbrir() {
     q.value = ''; pinta(); lista.scrollTop = 0;
@@ -197,7 +207,11 @@ export function crearSelector(root, { picos, macizos, activa = () => null, hecho
     const i = items.indexOf(document.activeElement), j = i + (e.key === 'ArrowDown' ? 1 : -1);
     if (j < 0) q.focus(); else items[Math.min(j, items.length - 1)]?.focus();
   });
-  lista.addEventListener('click', (e) => { const b = e.target.closest('button[data-id]'); if (b) elegir(b.dataset.id); });
+  lista.addEventListener('click', (e) => {
+    const bo = e.target.closest('button[data-borra]'); if (bo) { zonas?.borrar(bo.dataset.borra).then(pinta).catch(() => {}); return; }
+    const z = e.target.closest('button[data-zona]'); if (z) { irZona?.(z.dataset.zona); return; }
+    const b = e.target.closest('button[data-id]'); if (b) elegir(b.dataset.id);
+  });
   root.querySelector('.sel-capa')?.addEventListener('click', (e) => { const b = e.target.closest('[data-capa]'); if (b && b.dataset.capa !== capa.get()) { capa.set(b.dataset.capa); pinta(); } });
   root.querySelector('.sel-atajos')?.addEventListener('click', (e) => { const b = e.target.closest('[data-atajo]'); if (!b) return; atajo = atajo === b.dataset.atajo ? null : b.dataset.atajo; pinta(); lista.scrollTop = 0; });
   filtroEl.addEventListener('click', (e) => { if (e.target.closest('.sel-quita')) { quitarFiltros(); pinta(); } });

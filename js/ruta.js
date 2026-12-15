@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { crearMontaneroAnim as crearMontanero } from './montanero_anim.js?v=9';
-import { t as tr } from './i18n.js?v=63';
+import { t as tr } from './i18n.js?v=64';
 import { datoJson } from './datos.js?v=2';
 import { EXAG } from './geo.js';
 
