@@ -1069,3 +1069,6 @@ ul.ay-ley li { margin: 5px 0; }
 .pueblo, .refugio-osm .ref-nombre { text-shadow: -1px -1px 0 rgba(22,28,24,.85), 1px -1px 0 rgba(22,28,24,.85), -1px 1px 0 rgba(22,28,24,.85), 1px 1px 0 rgba(22,28,24,.85), 0 0 4px rgba(22,28,24,.95), 0 1px 8px rgba(22,28,24,.8); }
 .pueblo.sin-nombre { text-shadow: none; }
 .pueblo::before { box-shadow: 0 0 0 1.5px rgba(22,28,24,.85), 0 0 4px rgba(22,28,24,.7); }
+/* portada: enlace a la página de probadores de la app de campo */
+#intro .probadores-link { display: block; width: max-content; max-width: 92%; margin: 12px auto 0; padding: 7px 14px; border-radius: 999px; background: rgba(217,154,69,.92); color: #1f3530; font: 700 .72rem var(--cond); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; box-shadow: 0 2px 8px rgba(0,0,0,.35); }
+#intro .probadores-link small { display: block; margin-top: 1px; font-weight: 600; font-size: .62rem; letter-spacing: .04em; text-transform: none; opacity: .85; }
