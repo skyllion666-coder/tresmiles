@@ -3184,16 +3184,16 @@
   "id": "punta-matosa",
   "cumbre": "punta-matosa",
   "nombre": "Punta Matosa",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 15,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 174,
+  "version": 3,
   "caja": [
-   -35000.0,
-   56000.0,
+   -44000.0,
+   55500.0,
    -33000.0,
-   57000.0
+   60500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-matosa-2/punta-matosa.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-matosa-3/punta-matosa.zip"
  },
  {
   "id": "punta-mondinero",
