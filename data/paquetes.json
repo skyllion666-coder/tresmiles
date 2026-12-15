@@ -1249,16 +1249,16 @@
   "id": "pabellon",
   "cumbre": "pabellon",
   "nombre": "Pabellón",
-  "detalle": "Desde Ruta en Yosa de Sobremonte. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 30,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 118,
+  "version": 3,
   "caja": [
    -43000.0,
-   8000.0,
-   -41000.0,
-   10000.0
+   7000.0,
+   -34500.0,
+   11500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pabellon-2/pabellon.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pabellon-3/pabellon.zip"
  },
  {
   "id": "pala-de-ip",
