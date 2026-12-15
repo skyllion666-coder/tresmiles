@@ -153,16 +153,16 @@
   "id": "baziero-oriental",
   "cumbre": "baziero-oriental",
   "nombre": "Baziero Oriental",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 118,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 220,
+  "version": 3,
   "caja": [
    28000.0,
-   33000.0,
-   34000.0,
-   36000.0
+   31500.0,
+   40500.0,
+   37000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-baziero-oriental-2/baziero-oriental.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-baziero-oriental-3/baziero-oriental.zip"
  },
  {
   "id": "bones",
