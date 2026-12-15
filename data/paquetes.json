@@ -2869,16 +2869,16 @@
   "id": "picos-de-espelunz",
   "cumbre": "picos-de-espelunz",
   "nombre": "Picos de Espelunz",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 13,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 146,
+  "version": 3,
   "caja": [
    -24000.0,
    5000.0,
-   -22000.0,
-   6000.0
+   -17000.0,
+   13500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-picos-de-espelunz-2/picos-de-espelunz.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-picos-de-espelunz-3/picos-de-espelunz.zip"
  },
  {
   "id": "infiernos",
