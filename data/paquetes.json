@@ -2420,15 +2420,15 @@
   "cumbre": "pico-de-cambales",
   "nombre": "Pico de Cambalés",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 40,
-  "version": 2,
+  "mb": 190,
+  "version": 3,
   "caja": [
-   -30000.0,
-   -6000.0,
-   -28000.0,
-   -4000.0
+   -32500.0,
+   -6500.0,
+   -27500.0,
+   2500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-cambales-2/pico-de-cambales.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-cambales-3/pico-de-cambales.zip"
  },
  {
   "id": "pico-de-campo-ro-plano",
