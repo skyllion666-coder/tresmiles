@@ -1065,3 +1065,7 @@ ul.ay-ley li { margin: 5px 0; }
 .sel-pico .sel-n > .sel-dl:not(:first-child) { margin: 0 0 0 7px; }
 #intro .intro-zonas { margin: 14px 0 0; padding: 4px 10px; font: 600 .72rem var(--cond); letter-spacing: .1em; text-transform: uppercase; color: #cfe8d8; text-decoration: underline; text-underline-offset: 3px; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
 #intro .intro-zonas[hidden] { display: none; }
+/* nombres blancos sobre nieve (capa «Nieve ahora» o el relieve de invierno): contorno oscuro todo alrededor, no solo sombra, para que se lean sobre blanco */
+.pueblo, .refugio-osm .ref-nombre { text-shadow: -1px -1px 0 rgba(22,28,24,.85), 1px -1px 0 rgba(22,28,24,.85), -1px 1px 0 rgba(22,28,24,.85), 1px 1px 0 rgba(22,28,24,.85), 0 0 4px rgba(22,28,24,.95), 0 1px 8px rgba(22,28,24,.8); }
+.pueblo.sin-nombre { text-shadow: none; }
+.pueblo::before { box-shadow: 0 0 0 1.5px rgba(22,28,24,.85), 0 0 4px rgba(22,28,24,.7); }
