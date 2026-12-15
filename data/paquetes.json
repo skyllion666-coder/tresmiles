@@ -1789,16 +1789,16 @@
   "id": "penon-de-los-cuervos",
   "cumbre": "penon-de-los-cuervos",
   "nombre": "Peñon de los Cuervos",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 15,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 205,
+  "version": 3,
   "caja": [
    -43000.0,
-   43000.0,
-   -42000.0,
+   28500.0,
+   -37000.0,
    45000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-penon-de-los-cuervos-2/penon-de-los-cuervos.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-penon-de-los-cuervos-3/penon-de-los-cuervos.zip"
  },
  {
   "id": "penuzco",
