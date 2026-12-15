@@ -1369,16 +1369,16 @@
   "id": "pena-blanca-6",
   "cumbre": "pena-blanca-6",
   "nombre": "Peña Blanca · 1.335 m, cerca de Ibirque",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 27,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 54,
+  "version": 3,
   "caja": [
    -32000.0,
    49000.0,
-   -30000.0,
-   51000.0
+   -29000.0,
+   53000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-blanca-6-2/pena-blanca-6.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-blanca-6-3/pena-blanca-6.zip"
  },
  {
   "id": "pena-cagico",
