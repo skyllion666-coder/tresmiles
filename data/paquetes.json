@@ -1384,16 +1384,16 @@
   "id": "pena-cagico",
   "cumbre": "pena-cagico",
   "nombre": "Peña Cagico",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 17,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 56,
+  "version": 3,
   "caja": [
    -41000.0,
    44000.0,
-   -39000.0,
-   45000.0
+   -38000.0,
+   47000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-cagico-2/pena-cagico.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-cagico-3/pena-cagico.zip"
  },
  {
   "id": "pena-castech",
