@@ -3560,15 +3560,15 @@
   "cumbre": "punta-del-puerto-viejo",
   "nombre": "Punta del Puerto Viejo",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 35,
-  "version": 2,
+  "mb": 141,
+  "version": 3,
   "caja": [
-   -4000.0,
-   7000.0,
-   -2000.0,
+   -5500.0,
+   2000.0,
+   -500.0,
    9000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-del-puerto-viejo-2/punta-del-puerto-viejo.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-del-puerto-viejo-3/punta-del-puerto-viejo.zip"
  },
  {
   "id": "punta-del-regal-de-la-neu",
@@ -3949,16 +3949,16 @@
   "id": "tozal-de-basones",
   "cumbre": "tozal-de-basones",
   "nombre": "Tozal de Basones",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 122,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 225,
+  "version": 3,
   "caja": [
    -8000.0,
-   17000.0,
+   10500.0,
    2000.0,
    19000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-basones-2/tozal-de-basones.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-basones-3/tozal-de-basones.zip"
  },
  {
   "id": "tozal-de-cochimalla",
@@ -4099,16 +4099,16 @@
   "id": "tozal-de-san-vicenda",
   "cumbre": "tozal-de-san-vicenda",
   "nombre": "Tozal de San Vicenda",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 182,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 243,
+  "version": 3,
   "caja": [
    -8000.0,
-   14000.0,
+   10500.0,
    1000.0,
    18000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-san-vicenda-2/tozal-de-san-vicenda.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-san-vicenda-3/tozal-de-san-vicenda.zip"
  },
  {
   "id": "tozal-de-la-collata",
@@ -4339,16 +4339,16 @@
   "id": "tuca-d-el-quillon",
   "cumbre": "tuca-d-el-quillon",
   "nombre": "Tuca d'el Quillón",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 22,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 127,
+  "version": 3,
   "caja": [
-   40000.0,
-   15000.0,
-   41000.0,
+   37500.0,
+   9500.0,
+   42000.0,
    17000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-d-el-quillon-2/tuca-d-el-quillon.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-d-el-quillon-3/tuca-d-el-quillon.zip"
  },
  {
   "id": "tuca-d-es-pacs",
@@ -4489,31 +4489,31 @@
   "id": "tuca-dels-tatats",
   "cumbre": "tuca-dels-tatats",
   "nombre": "Tuca dels Tatats",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 21,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 143,
+  "version": 3,
   "caja": [
-   39000.0,
-   15000.0,
-   41000.0,
+   37500.0,
+   9500.0,
+   44500.0,
    16000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-dels-tatats-2/tuca-dels-tatats.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-dels-tatats-3/tuca-dels-tatats.zip"
  },
  {
   "id": "tucon-redono",
   "cumbre": "tucon-redono",
   "nombre": "Tucón Redono",
-  "detalle": "Desde Ruta en Cerler. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 27,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 190,
+  "version": 3,
   "caja": [
    40000.0,
-   19000.0,
-   42000.0,
-   21000.0
+   18000.0,
+   53500.0,
+   21500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tucon-redono-2/tucon-redono.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tucon-redono-3/tucon-redono.zip"
  },
  {
   "id": "tuqueta-d-arnau",
