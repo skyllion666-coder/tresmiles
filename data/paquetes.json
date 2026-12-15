@@ -2224,16 +2224,16 @@
   "id": "pico-posento",
   "cumbre": "pico-posento",
   "nombre": "Pico Posento",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 27,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 63,
+  "version": 3,
   "caja": [
-   -29000.0,
-   51000.0,
+   -31000.0,
+   50000.0,
    -27000.0,
-   53000.0
+   53500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-posento-2/pico-posento.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-posento-3/pico-posento.zip"
  },
  {
   "id": "robinera",
