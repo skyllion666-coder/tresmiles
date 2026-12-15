@@ -3395,15 +3395,15 @@
   "cumbre": "punta-d-ordizeto-tres-buegas",
   "nombre": "Punta d'Ordizeto / Tres Buegas",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 16,
-  "version": 2,
+  "mb": 86,
+  "version": 3,
   "caja": [
    14000.0,
    11000.0,
-   16000.0,
-   12000.0
+   20000.0,
+   15500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-ordizeto-tres-buegas-2/punta-d-ordizeto-tres-buegas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-ordizeto-tres-buegas-3/punta-d-ordizeto-tres-buegas.zip"
  },
  {
   "id": "punta-d-a-tronquera",
