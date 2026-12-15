@@ -814,15 +814,15 @@
   "cumbre": "grand-pic-d-arratille",
   "nombre": "Grand Pic d'Arratille",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 20,
-  "version": 2,
+  "mb": 158,
+  "version": 3,
   "caja": [
-   -24000.0,
-   -2000.0,
-   -23000.0,
-   0.0
+   -24500.0,
+   -2500.0,
+   -16000.0,
+   3000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-grand-pic-d-arratille-2/grand-pic-d-arratille.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-grand-pic-d-arratille-3/grand-pic-d-arratille.zip"
  },
  {
   "id": "guarra",
