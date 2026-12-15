@@ -1729,16 +1729,16 @@
   "id": "pena-deras-forcas",
   "cumbre": "pena-deras-forcas",
   "nombre": "Peña deras Forcas",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 26,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 217,
+  "version": 3,
   "caja": [
-   -43000.0,
-   4000.0,
+   -51500.0,
+   -3000.0,
    -41000.0,
    6000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-deras-forcas-2/pena-deras-forcas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-deras-forcas-3/pena-deras-forcas.zip"
  },
  {
   "id": "pena-dero-calzin-e",
