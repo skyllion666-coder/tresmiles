@@ -2449,16 +2449,16 @@
   "id": "pico-de-castanesa",
   "cumbre": "pico-de-castanesa",
   "nombre": "Pico de Castanesa",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura · rutas a sus ibones",
-  "mb": 85,
-  "version": 3,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 154,
+  "version": 4,
   "caja": [
    36500.0,
-   22000.0,
-   41000.0,
+   19500.0,
+   41500.0,
    26000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-castanesa-3/pico-de-castanesa.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-castanesa-4/pico-de-castanesa.zip"
  },
  {
   "id": "culfreda",
