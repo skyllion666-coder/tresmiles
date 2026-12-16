@@ -4144,16 +4144,16 @@
   "id": "tozal-de-la-moreria",
   "cumbre": "tozal-de-la-moreria",
   "nombre": "Tozal de la Morería",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 16,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 130,
+  "version": 3,
   "caja": [
-   -8000.0,
-   49000.0,
-   -6000.0,
-   50000.0
+   -8500.0,
+   48500.0,
+   -5000.0,
+   58000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-moreria-2/tozal-de-la-moreria.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-moreria-3/tozal-de-la-moreria.zip"
  },
  {
   "id": "tozal-de-la-plana",
