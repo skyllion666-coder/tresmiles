@@ -4459,16 +4459,16 @@
   "id": "tuca-de-urmella",
   "cumbre": "tuca-de-urmella",
   "nombre": "Tuca de Urmella",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 28,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 157,
+  "version": 3,
   "caja": [
-   36000.0,
-   27000.0,
+   31500.0,
+   26000.0,
    38000.0,
-   29000.0
+   32000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-urmella-2/tuca-de-urmella.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-urmella-3/tuca-de-urmella.zip"
  },
  {
   "id": "tuca-del-mon",
