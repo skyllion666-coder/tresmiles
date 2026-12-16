@@ -44,7 +44,11 @@ const lerp = (a, b, t) => a + (b - a) * t;
 const ease = (k) => (k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2);
 const wrapPi = (a) => ((a + Math.PI) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI) - Math.PI;
 const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* sin almacenamiento */ } } };
-const isMobile = () => innerWidth <= 760;
+// tamaño de la pantalla guardado (se actualiza al cambiar): leer innerWidth/innerHeight después de tocar la página obliga al navegador a recalcular
+//   los estilos al momento; en el bucle de cada fotograma pasaba ~47 veces por fotograma (unos 300 ms por fotograma en un móvil normal: 16-12-2026)
+let VW = innerWidth, VH = innerHeight;
+addEventListener('resize', () => { VW = innerWidth; VH = innerHeight; });
+const isMobile = () => VW <= 760;
 const EN_APP = /[?&]app=1\b/.test(location.search);   // dentro de la APK (TresmilesApp); sin HD usa la versión de móvil
 // en la app, «Calidad alta» (HD) dibuja y carga como en el ordenador (ortofotos grandes de las zonas, relieve, árboles, rocas, cimas a la vez)
 const APK_URL = 'https://github.com/skyllion666-coder/tresmiles/releases/latest/download/tresmiles.apk';   // última versión de la app (Release de GitHub; la web no puede alojar archivos de ese tamaño)
@@ -443,7 +447,7 @@ async function boot() {
   }
   let cimaCerca = null;   // cumbre con detalle propio a menos de 450 m de la cámara: su marcador se eleva y se aclara para dejar ver la cima
   function updatePins() {
-    const W = innerWidth, H = innerHeight; const cimaPrev = cimaCerca; cimaCerca = null;
+    const W = VW, H = VH; const cimaPrev = cimaCerca; cimaCerca = null;
     obstaculos.length = 0; pinAct = null; candPicos.length = 0;
     if (picoSel) {   // pico que se ha tocado en el mapa
       tmp.set(picoSel.x, picoSel.y + 10, picoSel.z); tmp.project(camera);
@@ -517,7 +521,7 @@ async function boot() {
   let pinAct = null; const labAct = { id: null, lado: null, cnt: 0, x: 0, y: 0 };
   // — nombres de las demás cumbres: ocultos por defecto; solo salen unos pocos, cerca de la cámara y si caben sin pisar nada —
   function etiquetasPicos() {
-    const W = innerWidth, H = innerHeight;
+    const W = VW, H = VH;
     const hay = !S.active && S.mode === 'explore' && !S.vuelo && performance.now() > callaHasta;   // al cerrar la ficha, el terreno queda despejado hasta que el usuario lo mueva
     const LIM = 7000, MAX = isMobile() ? 2 : 4;
     let n = 0;
@@ -540,7 +544,7 @@ async function boot() {
   const rtmp = new THREE.Vector3();
   function colocaEtiquetaActiva(dt) {
     const P = pinAct; if (!P || !P.lb) return;
-    const W = innerWidth, H = innerHeight, { el, lb, px, py } = P;
+    const W = VW, H = VH, { el, lb, px, py } = P;
     const clave = P.id + '|' + W;
     if (el._lc !== clave) { el._lc = clave; lb.style.cssText = ''; el._lw = lb.offsetWidth; el._lh = lb.offsetHeight; }   // medida con su estilo de cumbre abierta
     const w = el._lw, h = el._lh, gap = 26;
@@ -650,7 +654,7 @@ async function boot() {
   addEventListener('keydown', (e) => { if (e.key === 'Escape') closeHitos(); });
   const hitoTmp = new THREE.Vector3();
   function updateHitos() {
-    const W = innerWidth, H = innerHeight;
+    const W = VW, H = VH;
     for (const o of hitos) {
       hitoTmp.set(o.x, o.y, o.z);
       const dist = camera.position.distanceTo(hitoTmp);
@@ -732,7 +736,7 @@ async function boot() {
       <p class="ruta-credito">${t('Según OpenStreetMap: puede estar seca o no ser potable; si dudas, potabiliza el agua.')}</p>`;
   }
   function updateRefugios() {
-    const W = innerWidth, H = innerHeight;
+    const W = VW, H = VH;
     const deRuta = hitos.filter((o) => o.h.tipo === 'refugio' && !o.el.classList.contains('is-hidden'));   // el hito de la ruta ya lo enseña (con su foto)
     const nombres = [];
     for (const o of refugios) {
@@ -873,7 +877,7 @@ async function boot() {
   let uiRects = [], uiT = 0;
   const hayChoque = (a, b, m) => a.x < b.x + b.w + m && a.x + a.w + m > b.x && a.y < b.y + b.h + m && a.y + a.h + m > b.y;
   function distribuyeEtiquetas(dt) {
-    const W = innerWidth, H = innerHeight;
+    const W = VW, H = VH;
     if (!etiquetas.length) return;
     if (--uiT <= 0) {   // rectángulos de la interfaz fija (se refrescan de vez en cuando)
       uiT = 30; uiRects = [];
@@ -931,7 +935,7 @@ async function boot() {
 
   const puebloTmp = new THREE.Vector3();
   function updatePueblos() {
-    const W = innerWidth, H = innerHeight;
+    const W = VW, H = VH;
     for (const o of puebloEls) {
       puebloTmp.set(o.x, 0, o.z);
       let show = S.mode === 'explore' && Math.hypot(camera.position.x - o.x, camera.position.z - o.z) < o.lim;
@@ -944,7 +948,7 @@ async function boot() {
 
   const lagoTmp = new THREE.Vector3();
   function updateLagos() {
-    const W = innerWidth, H = innerHeight;
+    const W = VW, H = VH;
     let cerca = Infinity;
     for (const { l, el } of lagoEls) {
       lagoTmp.set(l.x, l.y, l.z);
