@@ -4204,16 +4204,16 @@
   "id": "tozal-del-chuncaron",
   "cumbre": "tozal-del-chuncaron",
   "nombre": "Tozal del Chuncarón",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 28,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 56,
+  "version": 3,
   "caja": [
    -12000.0,
-   41000.0,
-   -10000.0,
+   40000.0,
+   -8500.0,
    43000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-del-chuncaron-2/tozal-del-chuncaron.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-del-chuncaron-3/tozal-del-chuncaron.zip"
  },
  {
   "id": "tozal-del-sarronal",
