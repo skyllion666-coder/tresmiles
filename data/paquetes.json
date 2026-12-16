@@ -543,16 +543,16 @@
   "id": "el-turbon",
   "cumbre": "el-turbon",
   "nombre": "El Turbón",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 87,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 99,
+  "version": 3,
   "caja": [
    31000.0,
-   39000.0,
+   38000.0,
    36000.0,
    42000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-el-turbon-2/el-turbon.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-el-turbon-3/el-turbon.zip"
  },
  {
   "id": "ereta-de-la-viana",
