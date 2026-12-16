@@ -4579,16 +4579,16 @@
   "id": "zerro-fanfanrongan",
   "cumbre": "zerro-fanfanrongan",
   "nombre": "Zerro Fanfanrongán",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 30,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 154,
+  "version": 3,
   "caja": [
-   -34000.0,
-   60000.0,
+   -41000.0,
+   57000.0,
    -32000.0,
    62000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-fanfanrongan-2/zerro-fanfanrongan.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-fanfanrongan-3/zerro-fanfanrongan.zip"
  },
  {
   "id": "zerro-puyalto",
