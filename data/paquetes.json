@@ -4624,16 +4624,16 @@
   "id": "zerro-a-cuasta",
   "cumbre": "zerro-a-cuasta",
   "nombre": "Zerro a Cuasta",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 28,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 215,
+  "version": 3,
   "caja": [
-   -36000.0,
-   61000.0,
+   -46000.0,
+   56500.0,
    -34000.0,
    63000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-a-cuasta-2/zerro-a-cuasta.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-a-cuasta-3/zerro-a-cuasta.zip"
  },
  {
   "id": "punta-santa-cruz",
