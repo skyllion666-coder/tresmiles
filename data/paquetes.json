@@ -3274,16 +3274,16 @@
   "id": "punta-pueyo",
   "cumbre": "punta-pueyo",
   "nombre": "Punta Pueyo",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 17,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 241,
+  "version": 3,
   "caja": [
-   -47000.0,
-   42000.0,
-   -45000.0,
+   -48500.0,
+   28000.0,
+   -37000.0,
    43000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-pueyo-2/punta-pueyo.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-pueyo-3/punta-pueyo.zip"
  },
  {
   "id": "punta-sorpena",
