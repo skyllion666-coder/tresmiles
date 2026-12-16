@@ -408,16 +408,16 @@
   "id": "cotiella",
   "cumbre": "cotiella",
   "nombre": "Cotiella",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 143,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 205,
+  "version": 3,
   "caja": [
-   16000.0,
+   15000.0,
    27000.0,
    24000.0,
-   31000.0
+   33500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cotiella-2/cotiella.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cotiella-3/cotiella.zip"
  },
  {
   "id": "crapamote",
