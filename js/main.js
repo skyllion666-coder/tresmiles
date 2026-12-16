@@ -1270,7 +1270,6 @@ async function boot() {
           ${(cumb.pasa[s.id] ?? []).map(([n, a]) => `<span class="subida-aviso">⚠ ${t('Pasa antes por {c} ({a} m)', { c: esc(n), a: fmt(Math.round(a)) })}</span>`).join('')}
           ${s.hielo.length ? `<span class="subida-aviso">❄ ${t('Pasa por hielo o nieve: crampones y piolet')}</span>` : ''}
           ${s.empinado.length ? `<span class="subida-aviso">⚠ ${t('Tramo muy empinado (más de 30°): puede haber trepada')}</span>` : ''}
-          ${s.sinCamino?.length ? `<span class="subida-aviso">⚠ ${t('{m} m sin camino conocido: la línea es orientativa', { m: Math.round(s.sinCamino.reduce((x, [a, b]) => x + b - a, 0)) })}</span>` : ''}
         </button></li>`; }).join('')}</ul>
       <p class="ruta-credito">${t('Calculadas automáticamente: son orientativas, no reseñas. Una variante poco frecuentada puede ser una bajada de emergencia o de alguien que se perdió. Antes de ir, consulta una guía.')} <a href="${esc(d.autorUrl)}" target="_blank" rel="noopener">© OpenStreetMap</a></p>`;
   }
