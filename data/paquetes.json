@@ -3979,16 +3979,16 @@
   "id": "tozal-de-fraixineto",
   "cumbre": "tozal-de-fraixineto",
   "nombre": "Tozal de Fraixineto",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 15,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 49,
+  "version": 3,
   "caja": [
-   -13000.0,
+   -13500.0,
    46000.0,
-   -12000.0,
+   -9000.0,
    48000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-fraixineto-2/tozal-de-fraixineto.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-fraixineto-3/tozal-de-fraixineto.zip"
  },
  {
   "id": "tozal-de-gallipons",
