@@ -4429,16 +4429,16 @@
   "id": "tuca-de-riueno",
   "cumbre": "tuca-de-riueno",
   "nombre": "Tuca de Riueño",
-  "detalle": "Desde Ruta en Sant-Nicolau dels Pontells. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 35,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 74,
+  "version": 3,
   "caja": [
    50000.0,
-   20000.0,
-   52000.0,
+   19000.0,
+   53500.0,
    22000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-riueno-2/tuca-de-riueno.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-riueno-3/tuca-de-riueno.zip"
  },
  {
   "id": "tuca-de-roques-trencades",
