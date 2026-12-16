@@ -259,15 +259,15 @@
   "cumbre": "cerro-chinestruso",
   "nombre": "Cerro Chinestruso",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 68,
-  "version": 3,
+  "mb": 70,
+  "version": 4,
   "caja": [
    -14500.0,
    55000.0,
    -12000.0,
    59500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-chinestruso-3/cerro-chinestruso.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-chinestruso-4/cerro-chinestruso.zip"
  },
  {
   "id": "cerro-coton",
@@ -1235,15 +1235,15 @@
   "cumbre": "os-ixarruegos",
   "nombre": "Os Ixarruegos",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 131,
-  "version": 3,
+  "mb": 132,
+  "version": 4,
   "caja": [
    14000.0,
    32500.0,
    21500.0,
    39000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-os-ixarruegos-3/os-ixarruegos.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-os-ixarruegos-4/os-ixarruegos.zip"
  },
  {
   "id": "pabellon",
@@ -1445,15 +1445,15 @@
   "cumbre": "pena-cruz",
   "nombre": "Peña Cruz",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 84,
-  "version": 3,
+  "mb": 88,
+  "version": 4,
   "caja": [
    -41000.0,
    40500.0,
    -38500.0,
    47000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-cruz-3/pena-cruz.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-cruz-4/pena-cruz.zip"
  },
  {
   "id": "pena-cuchiblanga",
@@ -1490,15 +1490,15 @@
   "cumbre": "pena-foratata-3",
   "nombre": "Peña Foratata · 1.136 m, cerca de San Julián de Banzo",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 124,
-  "version": 3,
+  "mb": 126,
+  "version": 4,
   "caja": [
    -38000.0,
    57000.0,
    -31000.0,
    61000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-foratata-3-3/pena-foratata-3.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-foratata-3-4/pena-foratata-3.zip"
  },
  {
   "id": "pena-foratata",
@@ -1790,30 +1790,30 @@
   "cumbre": "penon-de-los-cuervos",
   "nombre": "Peñon de los Cuervos",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 205,
-  "version": 3,
+  "mb": 226,
+  "version": 4,
   "caja": [
    -43000.0,
    28500.0,
    -37000.0,
    45000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-penon-de-los-cuervos-3/penon-de-los-cuervos.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-penon-de-los-cuervos-4/penon-de-los-cuervos.zip"
  },
  {
   "id": "penuzco",
   "cumbre": "penuzco",
   "nombre": "Peñuzco",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 141,
-  "version": 3,
+  "mb": 145,
+  "version": 4,
   "caja": [
    -46000.0,
    47000.0,
    -41000.0,
    59000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-penuzco-3/penuzco.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-penuzco-4/penuzco.zip"
  },
  {
   "id": "pic-alphonse-meillon",
@@ -1985,15 +1985,15 @@
   "cumbre": "pico-airal",
   "nombre": "Pico Airal",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 244,
-  "version": 3,
+  "mb": 251,
+  "version": 4,
   "caja": [
    -28000.0,
    47000.0,
    -15000.0,
    58000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-airal-3/pico-airal.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-airal-4/pico-airal.zip"
  },
  {
   "id": "algas",
@@ -3275,15 +3275,15 @@
   "cumbre": "punta-pueyo",
   "nombre": "Punta Pueyo",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 241,
-  "version": 3,
+  "mb": 266,
+  "version": 4,
   "caja": [
    -48500.0,
    28000.0,
    -37000.0,
    43000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-pueyo-3/punta-pueyo.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-pueyo-4/punta-pueyo.zip"
  },
  {
   "id": "punta-sorpena",
@@ -3425,15 +3425,15 @@
   "cumbre": "punta-d-o-zecutar",
   "nombre": "Punta d'o Zecutar",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 119,
-  "version": 3,
+  "mb": 257,
+  "version": 4,
   "caja": [
    -43000.0,
    10500.0,
-   -36000.0,
-   17500.0
+   -34500.0,
+   21000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-o-zecutar-3/punta-d-o-zecutar.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-d-o-zecutar-4/punta-d-o-zecutar.zip"
  },
  {
   "id": "astorg",
@@ -4130,15 +4130,15 @@
   "cumbre": "tozal-de-la-guardia",
   "nombre": "Tozal de la Guardia",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 186,
-  "version": 3,
+  "mb": 188,
+  "version": 4,
   "caja": [
    -7500.0,
    49000.0,
    -3000.0,
    64000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-guardia-3/tozal-de-la-guardia.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-guardia-4/tozal-de-la-guardia.zip"
  },
  {
   "id": "tozal-de-la-moreria",
@@ -4146,14 +4146,14 @@
   "nombre": "Tozal de la Morería",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
   "mb": 130,
-  "version": 3,
+  "version": 4,
   "caja": [
    -8500.0,
    48500.0,
    -5000.0,
    58000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-moreria-3/tozal-de-la-moreria.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-moreria-4/tozal-de-la-moreria.zip"
  },
  {
   "id": "tozal-de-la-plana",
@@ -4580,15 +4580,15 @@
   "cumbre": "zerro-fanfanrongan",
   "nombre": "Zerro Fanfanrongán",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 154,
-  "version": 3,
+  "mb": 211,
+  "version": 4,
   "caja": [
-   -41000.0,
+   -42500.0,
    57000.0,
    -32000.0,
    62000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-fanfanrongan-3/zerro-fanfanrongan.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-fanfanrongan-4/zerro-fanfanrongan.zip"
  },
  {
   "id": "zerro-puyalto",
@@ -4640,14 +4640,14 @@
   "cumbre": "punta-santa-cruz",
   "nombre": "punta Santa Cruz",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 152,
-  "version": 3,
+  "mb": 165,
+  "version": 4,
   "caja": [
    -42500.0,
    36500.0,
    -36000.0,
    46500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-santa-cruz-3/punta-santa-cruz.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-santa-cruz-4/punta-santa-cruz.zip"
  }
 ]
