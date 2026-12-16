@@ -3934,16 +3934,16 @@
   "id": "tozal-d-a-forquiella",
   "cumbre": "tozal-d-a-forquiella",
   "nombre": "Tozal d'a Forquiella",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 32,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 127,
+  "version": 3,
   "caja": [
    12000.0,
-   33000.0,
-   14000.0,
-   35000.0
+   32000.0,
+   19500.0,
+   36500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-d-a-forquiella-2/tozal-d-a-forquiella.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-d-a-forquiella-3/tozal-d-a-forquiella.zip"
  },
  {
   "id": "tozal-de-basones",
