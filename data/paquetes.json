@@ -633,16 +633,16 @@
   "id": "forca-estasen",
   "cumbre": "forca-estasen",
   "nombre": "Forca Estasen",
-  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 179,
-  "version": 5,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 258,
+  "version": 6,
   "caja": [
-   44000.0,
-   15000.0,
+   43500.0,
+   10500.0,
    48500.0,
    22500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-forca-estasen-5/forca-estasen.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-forca-estasen-6/forca-estasen.zip"
  },
  {
   "id": "forcas",
@@ -1744,16 +1744,16 @@
   "id": "pena-dero-calzin-e",
   "cumbre": "pena-dero-calzin-e",
   "nombre": "Peña dero Calzín (E)",
-  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 158,
-  "version": 3,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 334,
+  "version": 4,
   "caja": [
    -52000.0,
-   1500.0,
-   -42000.0,
+   -7000.0,
+   -39500.0,
    7000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-dero-calzin-e-3/pena-dero-calzin-e.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-dero-calzin-e-4/pena-dero-calzin-e.zip"
  },
  {
   "id": "pena-las-onze",
@@ -2420,30 +2420,30 @@
   "cumbre": "pico-de-cambales",
   "nombre": "Pico de Cambalés",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 190,
-  "version": 3,
+  "mb": 288,
+  "version": 4,
   "caja": [
-   -32500.0,
+   -37500.0,
    -6500.0,
    -27500.0,
    2500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-cambales-3/pico-de-cambales.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-cambales-4/pico-de-cambales.zip"
  },
  {
   "id": "pico-de-campo-ro-plano",
   "cumbre": "pico-de-campo-ro-plano",
   "nombre": "Pico de Campo ro Plano",
-  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 111,
-  "version": 3,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 231,
+  "version": 4,
   "caja": [
-   -32000.0,
-   -4000.0,
+   -37500.0,
+   -6000.0,
    -27500.0,
    2500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-campo-ro-plano-3/pico-de-campo-ro-plano.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-campo-ro-plano-4/pico-de-campo-ro-plano.zip"
  },
  {
   "id": "pico-de-castanesa",
@@ -2510,15 +2510,15 @@
   "cumbre": "pico-de-hercules",
   "nombre": "Pico de Hércules",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 161,
-  "version": 3,
+  "mb": 296,
+  "version": 4,
   "caja": [
-   4500.0,
+   -3000.0,
    1500.0,
    8500.0,
-   12000.0
+   13500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-hercules-3/pico-de-hercules.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-hercules-4/pico-de-hercules.zip"
  },
  {
   "id": "pico-de-luna",
@@ -3185,15 +3185,15 @@
   "cumbre": "punta-matosa",
   "nombre": "Punta Matosa",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 174,
-  "version": 3,
+  "mb": 258,
+  "version": 4,
   "caja": [
-   -44000.0,
+   -45000.0,
    55500.0,
    -33000.0,
-   60500.0
+   63000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-matosa-3/punta-matosa.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-matosa-4/punta-matosa.zip"
  },
  {
   "id": "punta-mondinero",
@@ -3500,15 +3500,15 @@
   "cumbre": "punta-de-salcorz",
   "nombre": "Punta de Salcorz",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 151,
-  "version": 3,
+  "mb": 240,
+  "version": 6,
   "caja": [
-   6000.0,
-   4000.0,
-   13000.0,
+   5000.0,
+   -3000.0,
+   15000.0,
    8000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-de-salcorz-3/punta-de-salcorz.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-de-salcorz-6/punta-de-salcorz.zip"
  },
  {
   "id": "punta-de-la-cues",
