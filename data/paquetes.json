@@ -4234,16 +4234,16 @@
   "id": "tozal-del-siso",
   "cumbre": "tozal-del-siso",
   "nombre": "Tozal del Siso",
-  "detalle": "Desde Ruta en Revilla. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 180,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 246,
+  "version": 3,
   "caja": [
    -2000.0,
    13000.0,
-   8000.0,
-   18000.0
+   9500.0,
+   19500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-del-siso-2/tozal-del-siso.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-del-siso-3/tozal-del-siso.zip"
  },
  {
   "id": "mulleres",
