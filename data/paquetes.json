@@ -1954,16 +1954,16 @@
   "id": "picardiello",
   "cumbre": "picardiello",
   "nombre": "Picardiello",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 61,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 131,
+  "version": 3,
   "caja": [
-   -31000.0,
+   -33000.0,
    46000.0,
    -27000.0,
-   49000.0
+   51000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-picardiello-2/picardiello.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-picardiello-3/picardiello.zip"
  },
  {
   "id": "abadias",
