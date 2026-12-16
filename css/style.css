@@ -942,7 +942,9 @@ body.plano-ruta #plano .leaflet-control-scale { display: none; }
 .pl-lago span { display: block; left: 0; transform: translate(-50%, -50%); font: italic 600 13px/1.1 var(--serif, 'Cormorant Garamond', serif); color: #1d5f8c; text-shadow: 0 0 2px #f2f7f6, 0 0 3px #f2f7f6, 0 0 5px #f2f7f6; }
 #plano.pl-fondo-orto .pl-lago span { color: #e4f4ff; text-shadow: 0 0 2px #0c2636, 0 0 3px #0c2636, 0 0 6px rgba(12,38,54,.9); }
 #plano.pl-fondo-ign .pl-lago { display: none; }
-.pl-pueblo span { display: block; left: 0; transform: translate(-50%, -50%); font: 600 12px var(--cond); letter-spacing: .06em; text-transform: uppercase; color: #2c2c2c; }
+.pl-pueblo span { display: block; left: 0; transform: translate(-50%, -50%); font: 600 12px var(--cond); letter-spacing: .06em; text-transform: uppercase; color: #2c2c2c; text-shadow: 0 0 2px #f4f1ea, 0 0 3px #f4f1ea, 0 0 5px #f4f1ea; }
+#plano.pl-fondo-orto .pl-pueblo span { color: #fff; text-shadow: 0 0 2px #000, 0 0 3px #000, 0 0 6px rgba(0,0,0,.85); }
+#plano.pl-fondo-ign .pl-pueblo { display: none; }   /* el mapa del IGN ya trae los nombres impresos */
 .pl-pop { display: grid; gap: 2px; font: 500 .9rem var(--cond, sans-serif); color: #24302c; }
 .pl-pop b { font: 600 1.05rem var(--serif, serif); }
 .pl-pop-b { display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap; }

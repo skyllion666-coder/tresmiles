@@ -244,7 +244,8 @@ export function crearPlano({ geo, meta, store, peaks, json, refugios = () => [],
       }
       pon();
     }).catch(() => {});
-    for (const [nombre, lon, lat] of pueblos() || []) lista.push({ ll: [lat, lon], z: 11, crea: () => L.marker([lat, lon], { icon: icono('pl-pueblo', `<span>${escHtml(nombre)}</span>`), interactive: false, zIndexOffset: -100 }) });
+    // pueblos: los grandes desde lejos; los caseríos, solo de cerca
+    for (const [nombre, lon, lat, tipo] of pueblos() || []) lista.push({ ll: [lat, lon], z: tipo === 'city' || tipo === 'town' ? 9 : tipo === 'village' ? 11 : tipo === 'hamlet' ? 13 : 11, crea: () => L.marker([lat, lon], { icon: icono('pl-pueblo', `<span>${escHtml(nombre)}</span>`), interactive: false, zIndexOffset: -100 }) });
     marcas = L.layerGroup().addTo(map);
     const pon = () => {
       const z = map.getZoom(), b = map.getBounds().pad(0.3);
