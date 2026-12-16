@@ -1,0 +1,4 @@
+{
+  "_nota": "Subidas que CRUZAN UNA PARED (comprobado con el LiDAR de 1 m: más de 150 m de diferencia entre lo que hay 8-35 m antes y 8-35 m después). tools/subidas_cumbres.py las pone siempre en «quita». Salen del mapa de calor (tools/subidas.py): las pasadas GPS de los escaladores en las paredes del Salto de Roldán unían la Peña de San Miguel (930 → 782 m en 5 m) con la de l'Amán (796 → 1.020 m en 5 m). La app de campo hace la misma comprobación con el LiDAR de la zona (js/campo.js).",
+  "salto-de-roldan": ["punta-matosa-1", "punta-matosa-3", "punta-matosa-4", "zerro-a-cuasta-1", "zerro-a-cuasta-3", "zerro-a-cuasta-4", "zerro-fanfanrongan-1", "tozal-de-lusera-4", "cerro-estillero-4", "penuzco-3"]
+}

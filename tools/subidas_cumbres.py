@@ -5,7 +5,7 @@ Ejemplo: la subida al Pavots (3095 m) desde la Cabaña de Santa Ana sube al Pose
 es una travesía de cresta. Una subida pasa por una cumbre si va a menos de CERCA m de ella (de data/peaks.json o data/menores.json) antes de los últimos
 FIN m y la cumbre es al menos MAS m más alta que la de la ruta (altitudes del mapa, no las del GPS de la traza).
 Si la cumbre tiene otras subidas que no pasan por ninguna más alta, estas se quitan (fiable antes que cantidad); si no (a Las Espadas se va siempre
-por el Posets), se quedan con el aviso. Uso: python3 tools/subidas_cumbres.py (después de tools/subidas.py)."""
+por el Posets), se quedan con el aviso. También se quitan siempre las que cruzan una pared (tools/datos/subidas_pared.json). Uso: python3 tools/subidas_cumbres.py (después de tools/subidas.py)."""
 import json, math, glob, os
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 CERCA, FIN, MAS = 40, 150, 30
@@ -34,6 +34,9 @@ for f in sorted(glob.glob(f'{R}/data/subidas/*.json')):
         if vistos: pasa[s['id']] = [v[:2] for v in sorted(vistos.values(), key=lambda v: v[2])]
     limpias = [s for s in sub if s['id'] not in pasa]
     if limpias: quita += [s['id'] for s in sub if s['id'] in pasa]
+# y las que cruzan una pared (comprobadas con el LiDAR, tools/datos/subidas_pared.json): fuera siempre, tenga o no otras la cumbre
+pared = [i for k, v in json.load(open(f'{R}/tools/datos/subidas_pared.json')).items() if not k.startswith('_') for i in v]
+quita += [i for i in pared if i not in quita]
 json.dump({'pasa': {k: v for k, v in pasa.items() if k not in quita}, 'quita': quita}, open(f'{R}/data/subidas_cumbres.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print(len(pasa), 'subidas pasan antes por una cumbre más alta:', len(quita), 'se quitan (la cumbre tiene otras),', len(pasa) - len(quita), 'se quedan con aviso')
 for k, v in pasa.items(): print(' ', 'QUITA' if k in quita else 'aviso', k, ', '.join(f'{n} {a}' for n, a in v))

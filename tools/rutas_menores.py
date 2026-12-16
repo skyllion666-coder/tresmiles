@@ -112,7 +112,7 @@ for z in zonas:
     grafo, coche, nombres, lugares = red(bbox)
     n0 = hechas
     for p in ps:
-        if p.get('rutas'): continue
+        if p.get('rutas') or p.get('sinRuta'): continue   # sinRuta: su senda cruza una pared (LiDAR); no se vuelve a calcular
         cam = subida(grafo, coche, (p['lon'], p['lat']))
         if not cam: continue
         puntos, d, sube = trazar(cam)
