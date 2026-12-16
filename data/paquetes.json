@@ -4639,15 +4639,15 @@
   "id": "punta-santa-cruz",
   "cumbre": "punta-santa-cruz",
   "nombre": "punta Santa Cruz",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 30,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 152,
+  "version": 3,
   "caja": [
-   -38000.0,
-   44000.0,
+   -42500.0,
+   36500.0,
    -36000.0,
-   46000.0
+   46500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-santa-cruz-2/punta-santa-cruz.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-santa-cruz-3/punta-santa-cruz.zip"
  }
 ]
