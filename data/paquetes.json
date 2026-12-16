@@ -4414,16 +4414,16 @@
   "id": "tuca-de-grist",
   "cumbre": "tuca-de-grist",
   "nombre": "Tuca de Grist",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 33,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 67,
+  "version": 3,
   "caja": [
    28000.0,
    19000.0,
-   30000.0,
-   21000.0
+   33500.0,
+   21500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-grist-2/tuca-de-grist.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuca-de-grist-3/tuca-de-grist.zip"
  },
  {
   "id": "tuca-de-riueno",
