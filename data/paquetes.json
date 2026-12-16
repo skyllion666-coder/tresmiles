@@ -2029,16 +2029,16 @@
   "id": "pico-arroyetas",
   "cumbre": "pico-arroyetas",
   "nombre": "Pico Arroyetas",
-  "detalle": "Desde Ruta en El Portalet. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura · rutas a sus ibones",
-  "mb": 103,
-  "version": 3,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 205,
+  "version": 6,
   "caja": [
-   -48000.0,
-   -1000.0,
-   -42000.0,
-   2000.0
+   -51000.0,
+   -3000.0,
+   -40500.0,
+   2500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-arroyetas-3/pico-arroyetas.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-arroyetas-6/pico-arroyetas.zip"
  },
  {
   "id": "pico-bazias",
