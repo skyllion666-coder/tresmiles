@@ -4264,16 +4264,16 @@
   "id": "tuc-de-la-tallada",
   "cumbre": "tuc-de-la-tallada",
   "nombre": "Tuc de la Tallada",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 32,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 174,
+  "version": 3,
   "caja": [
-   49000.0,
-   17000.0,
+   43500.0,
+   10500.0,
    51000.0,
    19000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuc-de-la-tallada-2/tuc-de-la-tallada.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tuc-de-la-tallada-3/tuc-de-la-tallada.zip"
  },
  {
   "id": "tuca-montarruego",
