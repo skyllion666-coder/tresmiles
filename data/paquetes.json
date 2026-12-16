@@ -3694,16 +3694,16 @@
   "id": "puntons-del-ibonet",
   "cumbre": "puntons-del-ibonet",
   "nombre": "Puntons del Ibonet",
-  "detalle": "Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 29,
-  "version": 2,
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 54,
+  "version": 3,
   "caja": [
    15000.0,
-   26000.0,
+   24000.0,
    17000.0,
    28000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-puntons-del-ibonet-2/puntons-del-ibonet.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-puntons-del-ibonet-3/puntons-del-ibonet.zip"
  },
  {
   "id": "punton-de-andrebod",
