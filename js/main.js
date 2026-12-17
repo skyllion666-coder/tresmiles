@@ -28,7 +28,7 @@ import { zonasWebPosible, listaWeb, bajaWeb, abreArchivoWeb, borraWeb, fuenteWeb
 import { crearRealidad } from './realidad.js?v=33';
 import { crearSelector } from './selector.js?v=34';
 import { crearGlaciares, COLOR_EPOCA } from './glaciar.js?v=2';
-import { t, EN_INGLES } from './i18n.js?v=67';
+import { t, EN_INGLES } from './i18n.js?v=68';
 import { reglaTexto, reglaCampo } from './i18n_reglas.js?v=4';
 import { crearGlosario } from './glosario.js?v=6';
 import { crearEnciclopedia } from './enciclopedia.js?v=6';
@@ -1218,7 +1218,7 @@ async function boot() {
       </div>
       ${p.id === 'aneto' ? `<h3>Paso de Mahoma</h3><p class="ruta-credito">Vista opcional de detalle de la arista entre la antecima y la cumbre. Relieve: MDT05 del IGN; los bloques de granito son una aproximación visual.</p><div class="ruta-acciones"><button type="button" class="btn-ruta" data-act="vista" data-vista="antecima">Ver desde la antecima</button><button type="button" class="btn-ruta" data-act="vista" data-vista="lateral">Ver desde un lateral</button></div>` : ''}
       ${r.propia ? `<p class="enlace-ruta"><a href="${esc(r.gpx)}" download>Descargar el GPX ↓</a></p>
-      <p class="ruta-credito">${t('Track de {a}, autor de Tresmiles, ajustado a los senderos. Es orientativo y no sustituye a un GPS ni a un mapa.', { a: esc(r.autor) })}</p>`
+      <p class="ruta-credito">${t('Track de {a}, autor de Tresmiles, ajustado a los senderos. Es orientativo y no sustituye a un GPS ni a un mapa.', { a: esc(r.autor) })}${r.añadido ? ' ' + t('El último tramo hasta la cima no está en el track: se ha añadido.') : ''}</p>`
       : r.osm ? `<p class="enlace-ruta"><a href="${esc(r.gpx)}" download>Descargar el GPX ↓</a></p>
       <p class="ruta-credito">Recorrido trazado por los senderos de <a href="${esc(r.autorUrl)}" target="_blank" rel="noopener">© OpenStreetMap</a> (licencia ODbL), con altitudes del modelo Copernicus GLO-30. Es orientativo y no sustituye a un GPS ni a un mapa: comprueba el estado de los caminos antes de salir.</p>`
       : `<p class="enlace-ruta"><a href="${esc(r.fuenteUrl)}" target="_blank" rel="noopener">Descargar el GPX y ver la ruta completa en Wikiloc ↗</a></p>

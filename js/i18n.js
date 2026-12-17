@@ -87,6 +87,7 @@ const EN = {
   'Descargar el GPX y ver la ruta completa en Wikiloc ↗': 'Download the GPX and see the full route on Wikiloc ↗',
   'Basada en la ruta de {a} (Wikiloc), corregida por Tresmiles para seguir los senderos. El track original, para descargar, está en su ficha de Wikiloc. Es orientativa y no sustituye a un GPS ni a un mapa.': 'Based on the route by {a} (Wikiloc), corrected by Tresmiles to follow the paths. The original track, to download, is on its Wikiloc page. It is for guidance only and does not replace a GPS or a map.',
   'Track de {a}, autor de Tresmiles, ajustado a los senderos. Es orientativo y no sustituye a un GPS ni a un mapa.': 'Track by {a}, author of Tresmiles, adjusted to the paths. It is for guidance only and does not replace a GPS or a map.',
+  'El último tramo hasta la cima no está en el track: se ha añadido.': 'The last stretch to the summit is not in the track: it has been added.',
   'Vista previa del recorrido sobre el mapa. El track original, para descargar, está en la ficha de Wikiloc. El trazado está simplificado y colocado sobre un modelo de relieve: es orientativo y no sustituye a un GPS ni a un mapa.': 'Preview of the route on the map. The original track, to download, is on its Wikiloc page. The line is simplified and laid over a terrain model: it is for guidance only and does not replace a GPS or a map.',
   '{n} de {t} cumbres': '{n} of {t} summits',
   // — selector de cumbres —
