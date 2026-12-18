@@ -124,15 +124,15 @@
   "cumbre": "balaitus",
   "nombre": "Balaitús",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
-  "mb": 444,
-  "version": 6,
+  "mb": 665,
+  "version": 10,
   "caja": [
    -38000.0,
    -8000.0,
-   -26000.0,
-   4000.0
+   -24500.0,
+   5500.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-balaitus-6/balaitus.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-balaitus-10/balaitus.zip"
  },
  {
   "id": "balcon-de-pilatos",
@@ -2901,14 +2901,14 @@
   "nombre": "Posets",
   "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
   "mb": 461,
-  "version": 4,
+  "version": 5,
   "caja": [
    26000.0,
    9000.0,
    35000.0,
    20000.0
   ],
-  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-posets-4/posets.zip"
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-posets-5/posets.zip"
  },
  {
   "id": "presin",
@@ -4664,5 +4664,50 @@
    -8000.0
   ],
   "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pic-lariste-1/pic-lariste.zip"
+ },
+ {
+  "id": "la-cuta",
+  "cumbre": "la-cuta",
+  "nombre": "La Cuta",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 81,
+  "version": 1,
+  "caja": [
+   -19000.0,
+   13500.0,
+   -12500.0,
+   17000.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-la-cuta-1/la-cuta.zip"
+ },
+ {
+  "id": "tozal-dasba",
+  "cumbre": "tozal-dasba",
+  "nombre": "Tozal d’Asba",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 82,
+  "version": 1,
+  "caja": [
+   -9500.0,
+   52500.0,
+   -5500.0,
+   58000.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-dasba-1/tozal-dasba.zip"
+ },
+ {
+  "id": "pico-de-montidinera",
+  "cumbre": "pico-de-montidinera",
+  "nombre": "Pico de Montidinera",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 68,
+  "version": 1,
+  "caja": [
+   -32500.0,
+   56500.0,
+   -28500.0,
+   60500.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-montidinera-1/pico-de-montidinera.zip"
  }
 ]
