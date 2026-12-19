@@ -136,6 +136,12 @@ for p in out:
     if p['id'] in OTROS: p['alias'] = 'También «' + OTROS[p['id']].split(' (')[0] + '»'; p['nombres'] = OTROS[p['id']].split(' (')[0] + ' · Pico Estatás'
 json.dump(fijos, open(RIDS, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
 out.sort(key=lambda p: -p['altitud'])
+# cimas cuyo punto de OSM no está en lo más alto del relieve LiDAR (tools/datos/cimas_lidar.json, 19-12-2026): se ponen en la cima de verdad
+_cl = D('tools', 'datos', 'cimas_lidar.json')
+if os.path.exists(_cl):
+    _cl = json.load(open(_cl, encoding='utf-8'))['cimas']
+    for p in out:
+        if p['id'] in _cl: p['lon'], p['lat'] = _cl[p['id']]['lon'], _cl[p['id']]['lat']
 json.dump({'fotos': {'m-' + k: v for k, v in fotos.items() if any(p['id'] == k for p in out)}, 'zonas': [{'id': z['id'], 'nombre': z['nombre']} for z in ZONAS_NUEVAS if any(p['macizo'] == z['id'] for p in out)], 'picos': out},
           open(D('data', 'menores.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print(len(out), 'picos (2.000–3.000 m, y 1.000–3.000 m en Guara);', sum('foto' in p for p in out), 'con foto;', sum(p['frontera'] for p in out), 'en la frontera con Francia;', os.path.getsize(D('data', 'menores.json')) // 1024, 'KB')

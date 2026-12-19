@@ -1,0 +1,179 @@
+{
+ "_nota": "Cimas cuyo punto (OSM) estaba a 15-80 m de lo más alto del relieve LiDAR de los paquetes (19-12-2026): cima del LiDAR a ±8 m de la cota oficial y el punto ≥10 m más bajo. tools/build_menores.py las aplica.",
+ "cimas": {
+  "agulla-superiror-del-clot": {
+   "lon": 0.411336,
+   "lat": 42.654777,
+   "antes_m": 70,
+   "cota_lidar": 2536
+  },
+  "pequena-munia": {
+   "lon": 0.133433,
+   "lat": 42.716083,
+   "antes_m": 60,
+   "cota_lidar": 3096
+  },
+  "punta-lourde-rocheblave": {
+   "lon": 0.474143,
+   "lat": 42.700115,
+   "antes_m": 50,
+   "cota_lidar": 3105
+  },
+  "mallo-pison": {
+   "lon": -0.72811,
+   "lat": 42.350566,
+   "antes_m": 48,
+   "cota_lidar": 927
+  },
+  "punta-de-las-neis": {
+   "lon": 0.312914,
+   "lat": 42.507913,
+   "antes_m": 44,
+   "cota_lidar": 2745
+  },
+  "pic-de-la-badete-d-arratille": {
+   "lon": -0.191259,
+   "lat": 42.791653,
+   "antes_m": 40,
+   "cota_lidar": 2803
+  },
+  "torre-de-salenques": {
+   "lon": 0.66844,
+   "lat": 42.62537,
+   "antes_m": 39,
+   "cota_lidar": 3117
+  },
+  "dientes-de-scie": {
+   "lon": -0.357241,
+   "lat": 42.826335,
+   "antes_m": 39,
+   "cota_lidar": 2563
+  },
+  "forqueta-dos-guertos": {
+   "lon": -0.341245,
+   "lat": 42.672198,
+   "antes_m": 36,
+   "cota_lidar": 2070
+  },
+  "pic-entre-les-ports": {
+   "lon": -0.065808,
+   "lat": 42.70773,
+   "antes_m": 34,
+   "cota_lidar": 2477
+  },
+  "punta-inferior-del-tapou": {
+   "lon": -0.136201,
+   "lat": 42.763681,
+   "antes_m": 33,
+   "cota_lidar": 3129
+  },
+  "pic-du-col-de-palas": {
+   "lon": -0.31957,
+   "lat": 42.842792,
+   "antes_m": 30,
+   "cota_lidar": 2590
+  },
+  "punta-de-moncalbos": {
+   "lon": -0.348957,
+   "lat": 42.815611,
+   "antes_m": 30,
+   "cota_lidar": 2326
+  },
+  "pico-rabada": {
+   "lon": 0.536934,
+   "lat": 42.700062,
+   "antes_m": 28,
+   "cota_lidar": 3038
+  },
+  "tozal-de-san-vicenda": {
+   "lon": 0.069069,
+   "lat": 42.625938,
+   "antes_m": 28,
+   "cota_lidar": 2088
+  },
+  "pena-lavasar": {
+   "lon": 0.301784,
+   "lat": 42.542993,
+   "antes_m": 27,
+   "cota_lidar": 2370
+  },
+  "pico-de-guerreys-ou-de-bacou": {
+   "lon": 0.360204,
+   "lat": 42.724189,
+   "antes_m": 26,
+   "cota_lidar": 2974
+  },
+  "sommet-de-batcrabere": {
+   "lon": -0.308957,
+   "lat": 42.843926,
+   "antes_m": 25,
+   "cota_lidar": 2705
+  },
+  "muga-nord": {
+   "lon": -0.219767,
+   "lat": 42.802747,
+   "antes_m": 25,
+   "cota_lidar": 2676
+  },
+  "corona-de-los-farallones": {
+   "lon": -0.421284,
+   "lat": 42.78658,
+   "antes_m": 25,
+   "cota_lidar": 2053
+  },
+  "pena-barana": {
+   "lon": -0.30278,
+   "lat": 42.841356,
+   "antes_m": 24,
+   "cota_lidar": 2702
+  },
+  "pico-de-cambales": {
+   "lon": -0.243319,
+   "lat": 42.8236,
+   "antes_m": 23,
+   "cota_lidar": 2965
+  },
+  "pico-dera-garganta": {
+   "lon": -0.425343,
+   "lat": 42.776119,
+   "antes_m": 23,
+   "cota_lidar": 2142
+  },
+  "campanil-d-izas": {
+   "lon": -0.458365,
+   "lat": 42.747129,
+   "antes_m": 22,
+   "cota_lidar": 2268
+  },
+  "as-gralleras": {
+   "lon": -0.43921,
+   "lat": 42.79702,
+   "antes_m": 22,
+   "cota_lidar": 2262
+  },
+  "petite-fache": {
+   "lon": -0.235712,
+   "lat": 42.817711,
+   "antes_m": 21,
+   "cota_lidar": 2948
+  },
+  "pico-de-serrato-tablato": {
+   "lon": -0.209847,
+   "lat": 42.739153,
+   "antes_m": 21,
+   "cota_lidar": 2692
+  },
+  "tozal-de-paco-pana": {
+   "lon": -0.082784,
+   "lat": 42.346535,
+   "antes_m": 21,
+   "cota_lidar": 1281
+  },
+  "tuque-blanque": {
+   "lon": -0.164802,
+   "lat": 42.795738,
+   "antes_m": 20,
+   "cota_lidar": 2761
+  }
+ }
+}
