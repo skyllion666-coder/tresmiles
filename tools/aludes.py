@@ -1,64 +1,166 @@
 #!/usr/bin/env python3
-"""Peligro de aludes: lee el boletín diario de AEMET del Pirineo navarro y aragonés (PDF) → data/aludes.json, para la ficha de cada cumbre.
+"""Peligro de aludes → data/aludes.json, para la ficha de cada cumbre (web) y la lista de rutas (app de campo).
 
-{fecha (elaborado), valido (día del pronóstico), temporada (bool), macizos: {Jacetania: {nivel 1–5, problemas [..]}, …}, situacion, evolucion, iso0, iso10, url}
-Fuera de temporada (de mayo a noviembre) AEMET publica solo un aviso: temporada = false.
-Uso: python3 tools/aludes.py [boletín.pdf]   (sin argumento lo descarga). Necesita pdftotext (poppler-utils)."""
-import json, os, re, subprocess, sys, tempfile, urllib.request, datetime as dt
-ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-URL = 'https://www.aemet.es/documentos/es/eltiempo/prediccion/montana/boletin_peligro_aludes/BPA_Pirineo_Nav_Ara.pdf'
-MACIZOS = ['Navarra', 'Jacetania', 'Gállego', 'Sobrarbe', 'Ribagorza']
-NIVELES = {'Débil': 1, 'Limitado': 2, 'Notable': 3, 'Fuerte': 4, 'Muy fuerte': 5}
-PROBLEMAS = ['Nieve reciente', 'Placas de viento', 'Capas débiles persistentes', 'Nieve húmeda', 'Deslizamientos basales', 'Sin problema evidente']
-MESES = {m: i + 1 for i, m in enumerate('enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split())}
+Fuentes (desde el invierno 2026-27 AEMET ya no publica el boletín conjunto en PDF que leía tools/aludes_pdf_viejo.py):
+- Pirineo aragonés: boletín de aludes.aragon.es (Gobierno de Aragón y AEMET, plataforma ALBINA), en CAAMLv6:
+  https://static-aludes.aragon.es/bulletins/<día>/<día>_ES-AR_<es|en>_CAAMLv6.json
+  Trae 20 zonas (ES-AR-01…20) con el nivel, los problemas (orientaciones y cotas) y los textos.
+- Cataluña (con el Arán) y Andorra: solo el nivel, del resumen europeo de EAWS:
+  https://static.avalanche.report/eaws_bulletins/<día>/<día>.ratings.json
+- El lado francés no está en ninguno de los dos: la ficha enlaza al BRA de Météo-France.
 
-def fecha_es(txt, anio=None):
-    m = re.search(r'(\d{1,2}) de (' + '|'.join(MESES) + r')(?: de (\d{4}))?', txt)
-    if not m: return None
-    return dt.date(int(m.group(3) or anio or dt.date.today().year), MESES[m.group(2)], int(m.group(1))).isoformat()
+El boletín del día D vale del día D-1 a las 17 h al día D a las 17 h. Se guardan los dos que puede haber (el que vale ahora y el
+de mañana, si ya ha salido), y la página elige el que vale en ese momento.
 
-def lee(pdf):
-    txt = subprocess.run(['pdftotext', '-layout', pdf, '-'], capture_output=True, text=True, check=True).stdout
-    lineas = [l.strip() for l in txt.splitlines() if l.strip()]
-    plano = ' '.join(lineas)
-    out = {'url': URL, 'leido': dt.datetime.now().isoformat(timespec='minutes')}
-    cab = re.search(r'Pirineo Navarro y Aragonés\s+\w+, (\d{1,2} de \w+ de \d{4})', plano)
-    if not cab:   # aviso de fuera de temporada
-        out.update(temporada=False, fecha=fecha_es(plano), aviso=re.sub(r'\s+', ' ', plano.split('Grupo de Predicción')[0]).strip()[:600])
-        return out
-    out['temporada'] = True; out['fecha'] = fecha_es(cab.group(1))
-    v = re.search(r'Pronóstico hasta las 24 horas del \w+, día (\d{1,2} de \w+)', plano)
-    out['valido'] = fecha_es(v.group(1), int(out['fecha'][:4])) if v else None
-    if out['valido'] and out['valido'] < out['fecha']: out['valido'] = fecha_es(v.group(1), int(out['fecha'][:4]) + 1)   # pronóstico del 31-12 para el 1-1
-    # tabla: en el orden del texto, cada macizo va seguido de su nivel; los problemas, entre el nivel anterior y el suyo
-    ini = next(i for i, l in enumerate(lineas) if l.startswith('Macizo'))
-    fin = next(i for i, l in enumerate(lineas) if l.startswith('Estado del manto'))
-    macizos, actual, probs = {}, None, set()
-    for l in lineas[ini + 1:fin]:
-        for p in PROBLEMAS:
-            if l.startswith(p): probs.add(p)
-        if l in MACIZOS: actual = l
-        niv = next((n for n in sorted(NIVELES, key=len, reverse=True) if re.fullmatch(n, l, re.I)), None)
-        if niv and actual:
-            macizos[actual] = {'nivel': NIVELES[niv], 'problemas': [p for p in PROBLEMAS if p in probs]}
-            actual, probs = None, set()
-    out['macizos'] = macizos
-    m = re.search(r'Evolución del manto y peligro de aludes para [^\n]*?\n(.*?)\n', '\n'.join(lineas))
-    if m: out['situacion'] = m.group(1).strip()
-    m = re.search(r'Evolución para el \w+ día \d+\s+(.*?)(?:\(Información|Escala europea)', plano)
-    if m: out['evolucion'] = m.group(1).strip()
-    for k, pat in (('iso0', r'isoterma de 0 ºC: ([\d.]+) m'), ('iso10', r'isoterma de -10 ºC: ([\d.]+) m')):
-        m = re.search(pat, plano)
-        if m: out[k] = int(m.group(1).replace('.', ''))
-    return out
+Cada cumbre (data/peaks.json + data/menores.json) se asigna a su zona con los contornos de EAWS (tools/datos/aludes_zonas.geojson).
+Uso: python3 tools/aludes.py   (lo llama tools/diario.sh)
+"""
+import json, os, sys, time, urllib.request, urllib.error
+from datetime import datetime, timedelta, timezone
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SALIDA = os.path.join(RAIZ, 'data', 'aludes.json')
+ZONAS = os.path.join(RAIZ, 'tools', 'datos', 'aludes_zonas.geojson')
+UA = {'user-agent': 'Mozilla/5.0 (tresmiles)'}
+NIVEL = {'low': 1, 'moderate': 2, 'considerable': 3, 'high': 4, 'very_high': 5}
+LIMITE_EAWS = 0   # en el resumen europeo no viene la cota que separa «alto» y «bajo»
+
+
+def baja(url):
+    try:
+        return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40))
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 404): return None
+        raise
+
+
+def dentro(poly, x, y):
+    s = False
+    for anillo in poly:   # el primero es el contorno; los demás, agujeros (cada cruce cambia el lado)
+        for i in range(len(anillo)):
+            (x1, y1), (x2, y2) = anillo[i - 1][:2], anillo[i][:2]
+            if (y1 > y) != (y2 > y) and x < x1 + (y - y1) * (x2 - x1) / (y2 - y1): s = not s
+    return s
+
+
+def zona_de(zonas, lon, lat):
+    for z in zonas:
+        g = z['geometry']
+        polys = g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']]
+        if any(dentro(p, lon, lat) for p in polys): return z['properties']['id']
+    return None
+
+
+def km_a_zona(zonas, lon, lat):
+    """la zona más cercana y a cuántos km está su borde (para las cumbres que quedan justo fuera, en la frontera)"""
+    import math
+    kx, ky = 111.32 * math.cos(math.radians(lat)), 110.57
+    mejor = (None, 1e9)
+    for z in zonas:
+        g = z['geometry']
+        for poly in (g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']]):
+            for anillo in poly:
+                for i in range(len(anillo)):
+                    (x1, y1), (x2, y2) = anillo[i - 1][:2], anillo[i][:2]
+                    ax, ay, bx, by = (x1 - lon) * kx, (y1 - lat) * ky, (x2 - lon) * kx, (y2 - lat) * ky
+                    dx, dy = bx - ax, by - ay; L = dx * dx + dy * dy
+                    t = 0 if L == 0 else max(0, min(1, -(ax * dx + ay * dy) / L))
+                    d = math.hypot(ax + t * dx, ay + t * dy)
+                    if d < mejor[1]: mejor = (z['properties']['id'], d)
+    return mejor
+
+
+def limpia(txt):
+    return ' '.join((txt or '').replace('<br/>', ' ').replace('<br>', ' ').split()) or None
+
+
+def aragon(dia):
+    """las zonas de Aragón del boletín del día «dia» (o None si no ha salido)"""
+    es = baja(f'https://static-aludes.aragon.es/bulletins/{dia}/{dia}_ES-AR_es_CAAMLv6.json')
+    if not es: return None
+    en = baja(f'https://static-aludes.aragon.es/bulletins/{dia}/{dia}_ES-AR_en_CAAMLv6.json') or {}
+    en_por_id = {b['bulletinID']: b for b in en.get('bulletins', [])}
+    regiones, textos, nombres, desde, hasta, pub = {}, [], {}, None, None, None
+    for b in es['bulletins']:
+        vt = b['validTime']; desde = min(desde or vt['startTime'], vt['startTime']); hasta = max(hasta or vt['endTime'], vt['endTime'])
+        pub = max(pub or b['publicationTime'], b['publicationTime'])
+        dr = [r for r in b.get('dangerRatings', []) if r.get('mainValue') in NIVEL]
+        if not dr: continue
+        alto = [NIVEL[r['mainValue']] for r in dr if r.get('elevation', {}).get('lowerBound')]
+        bajo = [NIVEL[r['mainValue']] for r in dr if r.get('elevation', {}).get('upperBound')]
+        lim = next((r['elevation'].get('lowerBound') or r['elevation'].get('upperBound') for r in dr if r.get('elevation')), None)
+        z = {'n': max(NIVEL[r['mainValue']] for r in dr)}
+        if alto and bajo and max(alto) != max(bajo): z.update(alto=max(alto), bajo=max(bajo), limite=int(lim) if str(lim).isdigit() else lim)
+        z['prob'] = [{k: v for k, v in (('t', p['problemType']), ('asp', p.get('aspects')),
+                      ('min', int(p['elevation']['lowerBound']) if str(p.get('elevation', {}).get('lowerBound', '')).isdigit() else None),
+                      ('max', int(p['elevation']['upperBound']) if str(p.get('elevation', {}).get('upperBound', '')).isdigit() else None)) if v}
+                     for p in b.get('avalancheProblems', [])]
+        e = en_por_id.get(b['bulletinID'], {})
+        textos.append({'es': limpia(b.get('avalancheActivity', {}).get('highlights')), 'en': limpia(e.get('avalancheActivity', {}).get('highlights')),
+                       'manto_es': limpia(b.get('snowpackStructure', {}).get('comment'))})
+        z['tx'] = len(textos) - 1
+        for r in b.get('regions', []):
+            regiones[r['regionID']] = z; nombres[r['regionID']] = r['name'].strip()
+    return {'desde': desde, 'hasta': hasta, 'publicado': pub, 'regiones': regiones, 'textos': textos}, nombres
+
+
+def eaws(dia, prefijos=('ES-CT', 'AD')):
+    """el nivel de Cataluña y Andorra del resumen europeo del día «dia» (D-1 17 h → D 17 h, hora de Madrid)"""
+    r = baja(f'https://static.avalanche.report/eaws_bulletins/{dia}/{dia}.ratings.json')
+    if not r: return None
+    m = r.get('maxDangerRatings', {})
+    reg = {}
+    for k, v in m.items():
+        if ':' in k or not k.startswith(prefijos) or not isinstance(v, int) or not 1 <= v <= 5: continue
+        z = {'n': v}
+        a, b = m.get(k + ':high'), m.get(k + ':low')
+        if isinstance(a, int) and isinstance(b, int) and a != b: z.update(alto=a, bajo=b)
+        reg[k] = z
+    if not reg: return None
+    d = datetime.fromisoformat(dia)
+    ini = (d - timedelta(days=1)).replace(hour=16, tzinfo=timezone.utc)   # 17 h de Madrid en invierno
+    return {'desde': ini.isoformat().replace('+00:00', 'Z'), 'hasta': (ini + timedelta(days=1)).isoformat().replace('+00:00', 'Z'), 'regiones': reg}
+
+
+def main():
+    zonas = json.load(open(ZONAS))['features']
+    ahora = datetime.now(timezone.utc)
+    dias = [(ahora + timedelta(days=k)).date().isoformat() for k in (0, 1)]   # el que vale ahora y el de mañana
+    partes, nombres = [], {}
+    for dia in dias:
+        a = aragon(dia)
+        if a: partes.append({'fuente': 'ES-AR', 'dia': dia, **a[0]}); nombres.update(a[1])
+        e = eaws(dia)
+        if e: partes.append({'fuente': 'EAWS', 'dia': dia, **e})
+    # quitar lo que ya ha caducado
+    partes = [p for p in partes if datetime.fromisoformat(p['hasta'].replace('Z', '+00:00')) > ahora]
+    # cada cumbre, en su zona (los contornos no cambian: se recalcula siempre, son 1.200 puntos)
+    picos = json.load(open(os.path.join(RAIZ, 'data', 'peaks.json')))['picos']
+    try: picos += json.load(open(os.path.join(RAIZ, 'data', 'menores.json'))).get('picos', [])
+    except FileNotFoundError: pass
+    cumbres = {}
+    for p in picos:
+        if p.get('lat') is None: continue
+        z = zona_de(zonas, p['lon'], p['lat'])
+        if z: cumbres[p['id']] = z; continue
+        z, d = km_a_zona(zonas, p['lon'], p['lat'])
+        if z and d <= 1.5: cumbres[p['id']] = '~' + z   # «~»: fuera de la zona por poco (en la frontera): la ficha lo dice
+    nuevo = {'temporada': bool(partes), 'partes': partes, 'nombres': nombres, 'cumbres': cumbres}
+    viejo = {}
+    if os.path.exists(SALIDA):
+        try: viejo = json.load(open(SALIDA))
+        except Exception: pass
+    viejo.pop('leido', None)
+    if viejo == nuevo:
+        print('aludes: sin cambios'); return
+    nuevo['leido'] = time.strftime('%Y-%m-%dT%H:%M')
+    json.dump(nuevo, open(SALIDA, 'w'), ensure_ascii=False, separators=(',', ':'))
+    for p in partes:
+        niv = {}
+        for z in p['regiones'].values(): niv[z['n']] = niv.get(z['n'], 0) + 1
+        print(p['fuente'], p['dia'], p['desde'], '→', p['hasta'], 'zonas por nivel:', dict(sorted(niv.items())))
+    print('cumbres con zona:', len(cumbres), 'de', len(picos))
+
 
 if __name__ == '__main__':
-    if len(sys.argv) > 1: pdf = sys.argv[1]
-    else:
-        pdf = tempfile.mktemp(suffix='.pdf')
-        urllib.request.urlretrieve(URL, pdf)
-    d = lee(pdf)
-    if len(sys.argv) > 2 and sys.argv[2] == '-':
-        print(json.dumps(d, ensure_ascii=False, indent=1)); sys.exit()
-    json.dump(d, open(os.path.join(ROOT, 'data/aludes.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
-    print(d.get('fecha'), 'temporada' if d['temporada'] else 'fuera de temporada', {k: v['nivel'] for k, v in d.get('macizos', {}).items()})
+    main()

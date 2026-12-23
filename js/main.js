@@ -28,7 +28,7 @@ import { zonasWebPosible, listaWeb, bajaWeb, abreArchivoWeb, borraWeb, fuenteWeb
 import { crearRealidad } from './realidad.js?v=33';
 import { crearSelector } from './selector.js?v=34';
 import { crearGlaciares, COLOR_EPOCA } from './glaciar.js?v=2';
-import { t, EN_INGLES } from './i18n.js?v=69';
+import { t, EN_INGLES } from './i18n.js?v=70';
 import { reglaTexto, reglaCampo } from './i18n_reglas.js?v=4';
 import { crearGlosario } from './glosario.js?v=6';
 import { crearEnciclopedia } from './enciclopedia.js?v=6';
@@ -758,43 +758,48 @@ async function boot() {
     }
   }
   // refugios cercanos a una cumbre, para la ficha: los guardados a menos de 10 km y los libres a menos de 5 km (los 4 más cerca)
-  // peligro de aludes: boletín diario de AEMET para el Pirineo navarro y aragonés (de diciembre a mayo; fuera de temporada, solo el enlace)
+  // peligro de aludes: boletín diario del Pirineo aragonés de aludes.aragon.es (Gobierno de Aragón y AEMET, CAAMLv6), leído por tools/aludes.py
+  // → data/aludes.json: los partes que valen ahora y mañana, y la zona del boletín de cada cumbre («~zona»: en la frontera, la zona aragonesa más cercana)
   function aludesHTML(p) {
     if (p.altitud < 2000) return '';
-    const mes = new Date().getMonth(), temporada = mes >= 11 || mes <= 4;
-    return `<h3>${t('Peligro de aludes')}</h3><div class="aludes-hoy" data-macizo="${macizoAEMET(p) ?? ''}"></div><p>${t(temporada ? 'Con nieve, consulta antes de salir el boletín de peligro de aludes de AEMET para el Pirineo navarro y aragonés, que se publica cada día en temporada.' : 'Fuera de temporada (AEMET publica el boletín de diciembre a mayo). Si hay nieve, el peligro de aludes existe igualmente.')}</p>
-      <p class="enlace-ruta"><a href="https://www.aemet.es/documentos/es/eltiempo/prediccion/montana/boletin_peligro_aludes/BPA_Pirineo_Nav_Ara.pdf" target="_blank" rel="noopener">${t('Boletín de peligro de aludes (AEMET)')} ↗</a></p>
-      <p class="ruta-credito"><a href="https://www.aemet.es/es/conocermas/montana/detalles/escala_peligro_aludes" target="_blank" rel="noopener">${t('Escala europea de peligro de aludes')}</a>: ${t('1 débil, 2 limitado, 3 notable, 4 fuerte, 5 muy fuerte.')}</p>`;
+    return `<h3>${t('Peligro de aludes')}</h3><div class="aludes-hoy" data-id="${esc(p.id)}"></div><p>${t('Con nieve, consulta antes de salir el boletín de peligro de aludes del Pirineo aragonés: se publica cada día a las 17 h en temporada (de diciembre a mayo). Si hay nieve, el peligro de aludes existe siempre.')}</p>
+      <p class="enlace-ruta"><a href="https://aludes.aragon.es/" target="_blank" rel="noopener">${t('Boletín de peligro de aludes del Pirineo aragonés')} ↗</a></p>
+      <p class="ruta-credito"><a href="https://aludes.aragon.es/escala-de-peligro/" target="_blank" rel="noopener">${t('Escala europea de peligro de aludes')}</a>: ${t('1 débil, 2 limitado, 3 notable, 4 fuerte, 5 muy fuerte.')}</p>`;
   }
-  // zona del boletín de AEMET de cada cumbre (Jacetania, Gállego, Sobrarbe, Ribagorza); las sierras exteriores y Guara no tienen boletín
-  function macizoAEMET(p) {
-    const m = p.macizo;
-    if (['z-guara', 'z-exteriores'].includes(m)) return null;
-    if (m === 'z-anayet') return p.lon < -0.44 ? 'Jacetania' : 'Gállego';
-    if (['bal', 'z-tendenera'].includes(m)) return 'Gállego';
-    if (['vig', 'per', 'z-sobrarbe', 'z-chistau', 'bac'].includes(m)) return 'Sobrarbe';
-    if (['pos', 'prd', 'ane', 'z-cerler'].includes(m)) return 'Ribagorza';
-    return p.lon < -0.44 ? 'Jacetania' : p.lon < -0.13 ? 'Gállego' : p.lon < 0.4 ? 'Sobrarbe' : 'Ribagorza';
-  }
-  // el nivel de hoy, de data/aludes.json (tools/aludes.py lee cada día el PDF de AEMET); en la app, el de la web
+  // el nivel de hoy, de data/aludes.json; en la app, el de la web
   let aludesCarga = null;
   const cargaAludes = () => (aludesCarga ??= (async () => {
     for (const b of NIEVE_BASES) {
-      try { const r = await fetch(`${b}data/aludes.json?dv=${window.DATOS_V || 0}`, { cache: 'no-cache', signal: AbortSignal.timeout?.(6000) }); if (r.ok) return await r.json(); } catch {}
+      try { const r = await fetch(`${b}data/aludes.json?h=${Math.floor(Date.now() / 36e5)}`, { cache: 'no-cache', signal: AbortSignal.timeout?.(10000) }); if (r.ok) return await r.json(); } catch {}
     }
+    setTimeout(() => { aludesCarga = null; }, 60e3);   // sin conexión: se vuelve a intentar al minuto
     return null;
   })());
   const COLOR_ALUD = ['', '#c8e66e', '#ffe14d', '#ff9f2e', '#e8402f', '#7a1f1a'];
+  const NOMBRE_ALUD = ['', 'Débil', 'Limitado', 'Notable', 'Fuerte', 'Muy fuerte'];
+  const PROBLEMA_ALUD = { new_snow: 'Nieve reciente', wind_slab: 'Placas de viento', persistent_weak_layers: 'Capas débiles persistentes', wet_snow: 'Nieve húmeda', gliding_snow: 'Deslizamientos basales', cornices: 'Cornisas', no_distinct_avalanche_problem: 'Sin problema evidente', favourable_situation: 'Situación favorable' };
+  const CARA_ES = { N: 'N', NE: 'NE', E: 'E', SE: 'SE', S: 'S', SW: 'SO', W: 'O', NW: 'NO' };
+  // el parte que vale en este momento para una zona (y el de mañana, si ya ha salido)
+  function parteAlud(d, zona, cuando = Date.now()) {
+    return (d?.partes ?? []).find((x) => x.regiones?.[zona] && Date.parse(x.desde) <= cuando && cuando < Date.parse(x.hasta)) ?? null;
+  }
+  const horaAlud = (iso) => new Date(iso).toLocaleString(EN_INGLES ? 'en-GB' : 'es-ES', { timeZone: 'Europe/Madrid', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
   async function pintaAludes(p) {
-    const h = fichaBody.querySelector('.aludes-hoy'); if (!h || !h.dataset.macizo) return;
-    const d = await cargaAludes(); if (!d?.temporada || S.active !== p.id) return;
-    const z = d.macizos?.[h.dataset.macizo]; if (!z) return;
-    const hoy = new Date().toISOString().slice(0, 10), vale = d.valido ?? d.fecha;
-    if (vale < hoy) return;   // boletín caducado: queda solo el enlace
-    const nombre = ['', 'Débil', 'Limitado', 'Notable', 'Fuerte', 'Muy fuerte'][z.nivel];
-    h.innerHTML = `<div class="alud-nivel" style="--c:${COLOR_ALUD[z.nivel]}"><b>${z.nivel}</b><span>${t(nombre)}<small>${t('{m}, para el {f}', { m: h.dataset.macizo, f: fechaCorta(vale) })}</small></span></div>
-      ${z.problemas.length ? `<p>${t('Problemas')}: ${z.problemas.map((x) => t(x).toLowerCase()).join(', ')}.</p>` : ''}
-      ${d.situacion ? `<p>${esc(d.situacion)}${d.iso0 ? ' ' + t('Isoterma de 0 °C a {h} m.', { h: d.iso0.toLocaleString(EN_INGLES ? 'en' : 'es') }) : ''}</p>` : ''}`;
+    if (!fichaBody.querySelector('.aludes-hoy')) return;
+    const d = await cargaAludes(), h = fichaBody.querySelector('.aludes-hoy'); if (S.active !== p.id || !h) return;   // (se busca otra vez: la ficha se puede haber vuelto a pintar mientras llegaba)
+    const zid = d?.cumbres?.[p.id]; if (!zid) return;
+    const frontera = zid.startsWith('~'), zona = zid.replace('~', ''), pa = parteAlud(d, zona); if (!pa) return;   // sin boletín en vigor: queda el enlace
+    const z = pa.regiones[zona], nom = d.nombres?.[zona] ?? zona, man = parteAlud(d, zona, Date.parse(pa.hasta) + 60e3)?.regiones?.[zona];
+    const caras = (a) => (!a?.length ? '' : a.length >= 8 ? t('todas las caras') : t('caras {c}', { c: [...a].sort((x, y) => Object.keys(CARA_ES).indexOf(x) - Object.keys(CARA_ES).indexOf(y)).map((c) => (EN_INGLES ? c : CARA_ES[c] ?? c)).join(', ') }));
+    const prob = (z.prob ?? []).map((x) => { const c = [caras(x.asp), x.min ? t('por encima de {h} m', { h: fmt(x.min) }) : '', x.max ? t('por debajo de {h} m', { h: fmt(x.max) }) : ''].filter(Boolean).join(', ');
+      return t(PROBLEMA_ALUD[x.t] ?? x.t).toLowerCase() + (c ? ` (${c})` : ''); });
+    const tx = pa.textos?.[z.tx], resumen = tx ? (EN_INGLES ? tx.en ?? tx.es : tx.es) : null;
+    h.innerHTML = `<div class="alud-nivel" style="--c:${COLOR_ALUD[z.n]}"><b>${z.n}</b><span>${t(NOMBRE_ALUD[z.n])}<small>${t('{m}, hasta el {f}', { m: esc(nom), f: horaAlud(pa.hasta) })}</small></span></div>
+      ${z.alto ? `<p>${t('Por encima de {h} m: {a} ({na}); por debajo: {b} ({nb}).', { h: fmt(z.limite), a: z.alto, na: t(NOMBRE_ALUD[z.alto]).toLowerCase(), b: z.bajo, nb: t(NOMBRE_ALUD[z.bajo]).toLowerCase() })}</p>` : ''}
+      ${prob.length ? `<p>${t('Problemas')}: ${prob.join('; ')}.</p>` : ''}${resumen ? `<p>${esc(resumen)}</p>` : ''}
+      ${man ? `<p>${t('Para mañana: {n} ({nn}).', { n: man.n, nn: t(NOMBRE_ALUD[man.n]).toLowerCase() })}</p>` : ''}
+      ${frontera ? `<p>${t('La cumbre está en la frontera: es el parte de la zona aragonesa más cercana. La cara francesa la cubre el boletín de Météo-France.')} <a href="https://meteofrance.com/meteo-montagne/pyrenees" target="_blank" rel="noopener">Météo-France ↗</a></p>` : ''}
+      <p class="ruta-credito">${t('Boletín de {o}, datos abiertos.', { o: '<a href="https://aludes.aragon.es/" target="_blank" rel="noopener">aludes.aragon.es (Gobierno de Aragón y AEMET)</a>' })}</p>`;
   }
   function refugiosCerca(p) {
     const d = (r) => Math.hypot((r.lon - p.lon) * geo.mLon, (r.lat - p.lat) * geo.mLat);
@@ -1853,7 +1858,7 @@ async function boot() {
         if (c?.visto && c.r > 0.5) { txt += ' ' + t('La ruta pisa nieve desde unos {h} m, a {k} km del inicio.', { h: Math.round(ruta[i][2] / 50) * 50, k: (ruta[i][3] / 1000).toLocaleString(EN_INGLES ? 'en' : 'es', { maximumFractionDigits: 1 }) }); break; }
       }
     }
-    hueco.innerHTML = `<h3>${t('Nieve ahora')}</h3><p>${txt}</p>
+    (fichaBody.querySelector('.nieve-hueco') ?? hueco).innerHTML = `<h3>${t('Nieve ahora')}</h3><p>${txt}</p>
       <label class="meteo-mapa"><input type="checkbox" data-act="nieve-mapa"${nieveSat.on ? ' checked' : ''}><span>${t('Ver la nieve en el mapa')}</span></label>
       <p class="ruta-credito">${t('Satélite Sentinel-2 de Copernicus: para cada punto, la última imagen sin nubes (la más reciente, del {f}). Ve si hay nieve, no cómo está: puede estar dura o helada; con nieve, crampones y piolet.', { f: fechaCorta(m.ultima) })}</p>${e0 ? `<p class="ruta-credito">${t('Estaciones de nieve: {o}, datos provisionales.', { o: '<a href="https://www.saihebro.com/tiempo-real/mapa-telenivometros-TN1-pirineos" target="_blank" rel="noopener">SAIH Ebro (Confederación Hidrográfica del Ebro)</a>' })}</p>` : ''}`;
   }
