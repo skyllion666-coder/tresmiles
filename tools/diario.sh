@@ -2,11 +2,13 @@
 # Datos que cambian cada día, para ejecutar una vez al día (p. ej. desde cron a las 13:30, cuando ya está el boletín de AEMET y las pasadas de la mañana):
 #   - «Nieve ahora»: tools/nieve_ahora.py (Sentinel-2) → data/nieve
 #   - peligro de aludes: tools/aludes.py (boletín de AEMET) → data/aludes.json
+#   - nieve medida en las estaciones del SAIH Ebro: tools/nieve_estaciones.py → data/nieve/estaciones.json
 # Publica (solo esos ficheros) si algo ha cambiado. Registro: ~/tresmiles-fuentes/diario.log
 R=~/tresmiles; exec >> ~/tresmiles-fuentes/diario.log 2>&1
 echo "$(date '+%F %T') empieza"; cd $R || exit 1
 python3 tools/aludes.py || git checkout -- data/aludes.json
 nice -n 15 timeout 3000 ~/.venvs/lidar/bin/python tools/nieve_ahora.py 20 | tail -2 || git checkout -- data/nieve
+timeout 300 python3 tools/nieve_estaciones.py | tail -1 || git checkout -- data/nieve/estaciones.json
 # solo cuenta como cambio una imagen de nieve nueva o un boletín nuevo (no la hora de lectura)
 cambio=$(git diff --quiet -- data/nieve || echo nieve; python3 -c "
 import json,subprocess

@@ -28,7 +28,7 @@ import { zonasWebPosible, listaWeb, bajaWeb, abreArchivoWeb, borraWeb, fuenteWeb
 import { crearRealidad } from './realidad.js?v=33';
 import { crearSelector } from './selector.js?v=34';
 import { crearGlaciares, COLOR_EPOCA } from './glaciar.js?v=2';
-import { t, EN_INGLES } from './i18n.js?v=68';
+import { t, EN_INGLES } from './i18n.js?v=69';
 import { reglaTexto, reglaCampo } from './i18n_reglas.js?v=4';
 import { crearGlosario } from './glosario.js?v=6';
 import { crearEnciclopedia } from './enciclopedia.js?v=6';
@@ -861,13 +861,16 @@ async function boot() {
     if (!fichaBody.contains(caja) || S.active !== p.id) return;
     if (diaSel.id !== p.id) diaSel = { id: p.id, i: 0 };
     const dat = forzar(m.d), vis0 = vistaDia(dat, diaSel.i);
-    const nCm = vis0.current.nieveCm ?? nieveSuelo(m.n, (vis0.current.time ?? '').slice(0, 10));
+    // la corrección con las estaciones de nieve, sin hacer esperar al tiempo: si aún no han llegado, se vuelve a pintar cuando lleguen
+    if (!estNieve) cargaEstaciones().then((L) => { if (L.length && S.active === p.id && fichaBody.contains(caja)) pintaMeteo(p); });
+    const fac = factorNieve(estacionesCerca(p, estNieve));
+    const nCm = vis0.current.nieveCm ?? corrige(nieveSuelo(m.n, (vis0.current.time ?? '').slice(0, 10)), fac);
     const vis = { ...vis0, current: { ...vis0.current, nieveCm: nCm } }; m.vis = vis; aplicaTiempo(p, vis);   // m.vis: lo que se ve en el mapa (para la casilla «Ver este tiempo en el mapa»)
     const { current: c, daily: d, hourly: h } = dat, cielo = (k) => CIELO[k] ?? ['·', ''];
     const iso = (dia) => { const v = h.time.map((x, i) => [x, h.freezing_level_height[i]]).filter(([x]) => x.startsWith(dia) && +x.slice(11, 13) >= 10 && +x.slice(11, 13) <= 16).map(([, v]) => v); return v.length ? Math.round(v.reduce((a, b) => a + b) / v.length / 50) * 50 : null; };
     const dia = (s, i) => i === 0 ? t('Hoy') : i === 1 ? (EN_INGLES ? 'Tomorrow' : 'Mañana') : new Date(s + 'T12:00').toLocaleDateString(EN_INGLES ? 'en-GB' : 'es-ES', { weekday: 'short' }).replace('.', '');
     const r0 = (v) => Math.round(v);
-    caja.innerHTML = `<div class="meteo-ahora"><span class="meteo-ic" aria-hidden="true">${cielo(c.weather_code)[0]}</span><div><b>${r0(c.temperature_2m)} °C</b><span>${t(cielo(c.weather_code)[1])} · ${t('sensación {n} °C', { n: r0(c.apparent_temperature) })}</span><span>${t('Viento del {d}, {v} km/h, rachas de {r}', { d: rumbo(c.wind_direction_10m), v: r0(c.wind_speed_10m), r: r0(c.wind_gusts_10m) })}</span>${nCm != null ? `<span>${nCm >= 1 ? t('Nieve en el suelo (estimada): {n} cm', { n: nCm }) : t('Sin nieve en el suelo (estimada)')}</span>` : ''}</div></div>
+    caja.innerHTML = `<div class="meteo-ahora"><span class="meteo-ic" aria-hidden="true">${cielo(c.weather_code)[0]}</span><div><b>${r0(c.temperature_2m)} °C</b><span>${t(cielo(c.weather_code)[1])} · ${t('sensación {n} °C', { n: r0(c.apparent_temperature) })}</span><span>${t('Viento del {d}, {v} km/h, rachas de {r}', { d: rumbo(c.wind_direction_10m), v: r0(c.wind_speed_10m), r: r0(c.wind_gusts_10m) })}</span>${nCm != null ? `<span>${nCm >= 1 ? t(fac ? 'Nieve en el suelo (estimada y corregida con las estaciones de nieve cercanas): {n} cm' : 'Nieve en el suelo (estimada): {n} cm', { n: nCm }) : t('Sin nieve en el suelo (estimada)')}</span>` : ''}</div></div>
       <label class="meteo-mapa"><input type="checkbox" data-act="tiempo-mapa"${tiempoEnMapa() ? ' checked' : ''}><span>${t('Ver este tiempo en el mapa')}</span></label><p class="meteo-nota">${notaMapa(vis.current, diaSel.i ? (diaSel.i === 1 ? dia(d.time[1], 1).toLowerCase() : new Date(d.time[diaSel.i] + 'T12:00').toLocaleDateString(EN_INGLES ? 'en-GB' : 'es-ES', { weekday: 'long' })) : null)}</p>
       <ol class="meteo-dias">${d.time.map((s, i) => `<li><button type="button" class="meteo-dia" data-dia="${i}" aria-pressed="${i === diaSel.i}" title="${t('Ver ese día en el mapa')}"><span>${dia(s, i)}</span><i aria-hidden="true">${cielo(d.weather_code[i])[0]}</i><b>${r0(d.temperature_2m_max[i])}° <small>${r0(d.temperature_2m_min[i])}°</small></b><span title="${t('Rachas máximas')}">💨 ${r0(d.wind_gusts_10m_max[i])}</span>${d.precipitation_sum[i] >= 0.5 ? `<span>💧 ${r0(d.precipitation_sum[i])} mm</span>` : ''}${iso(s) != null ? `<span title="${t('Cota de nieve aproximada: isocero a mediodía')}">${t('isocero')} ${fmt(iso(s))} m</span>` : ''}</button></li>`).join('')}</ol>
       <p class="ruta-credito">${t('Previsión de')} <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a> (CC BY 4.0) ${t('para el punto de la cumbre, con la temperatura calculada a {a} m. Viento en km/h; la «isocero» es la altura a la que el aire está a 0 °C a mediodía. Es orientativa: en montaña el tiempo cambia rápido; consulta también la predicción de montaña de AEMET.', { a: fmt(p.altitud) })}</p>`;
@@ -1792,6 +1795,30 @@ async function boot() {
     if (fn) return t('En la zona hay nieve hasta el fondo de los valles (unos {n} m) en las caras norte; en las sur empieza hacia los {s} m.', { n: f(co['0']), s: f(co['4']) });
     return co['0'] === co['4'] ? t('En la zona la nieve empieza hacia los {h} m en todas las caras.', { h: f(co['0']) }) : t('En la zona la nieve empieza hacia los {n} m en las caras norte y los {s} m en las sur.', { n: f(co['0']), s: f(co['4']) });
   }
+  // — nieve MEDIDA: estaciones automáticas del SAIH Ebro (tools/nieve_estaciones.py → data/nieve/estaciones.json, dos veces al día) —
+  // cada estación trae lo medido (cm) y lo que da nuestro cálculo (nieveSuelo) en ese punto: así se sabe cuánto se equivoca el modelo en la zona
+  let estNieveP = null, estNieve = null;   // estNieve: la lista ya cargada (para pintar sin esperar)
+  const cargaEstaciones = () => (estNieveP ??= (async () => {
+    for (const b of NIEVE_BASES) {
+      try { const r = await fetch(`${b}data/nieve/estaciones.json?h=${Math.floor(Date.now() / 36e5)}`, { cache: 'no-cache', signal: AbortSignal.timeout?.(10000) }); if (r.ok) return (estNieve = (await r.json()).estaciones ?? []); } catch {}
+    }
+    setTimeout(() => { estNieveP = null; }, 60e3);   // sin conexión o muy lenta: se vuelve a intentar al minuto (no se queda vacía para siempre)
+    return [];
+  })());
+  const kmEntre = (la1, lo1, la2, lo2) => { const R = Math.PI / 180; return 6371 * Math.hypot((lo2 - lo1) * R * Math.cos((la1 + la2) / 2 * R), (la2 - la1) * R); };
+  // estaciones a menos de 20 km de la cumbre, la más cercana primero, con medida de los 3 últimos días
+  const estacionesCerca = (p, L) => (L || []).map((e) => ({ ...e, km: kmEntre(p.lat, p.lon, e.lat, e.lon) }))
+    .filter((e) => e.km <= 20 && Date.now() - Date.parse(e.fecha) < 3.5 * 864e5).sort((a, b) => a.km - b.km);
+  // cuánto hay que multiplicar el espesor del modelo: medido / modelo en esas estaciones, media geométrica con más peso la más cercana (1/d²).
+  // Cada estación cuenta entre ×0,5 y ×2 (un sensor raro no dispara la cumbre); sin estaciones con modelo ≥ 10 cm, sin corrección
+  function factorNieve(cerca) {
+    const v = cerca.filter((e) => e.modelo >= 10); if (!v.length) return null;
+    let s = 0, w = 0; for (const e of v) { const k = 1 / Math.max(1, e.km) ** 2; s += k * Math.log(Math.min(2, Math.max(0.5, Math.max(1, e.cm) / e.modelo))); w += k; }
+    return Math.exp(s / w);
+  }
+  const corrige = (cm, f) => (cm == null || !f ? cm : Math.round(cm * f));
+  const cuandoMedida = (f) => { const d = Math.round((Date.parse(new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' })) - Date.parse(f.slice(0, 10))) / 864e5);
+    return d <= 0 ? t('hoy') : d === 1 ? t('ayer') : t('el {f}', { f: fechaCorta(f.slice(0, 10)) }); };
   async function pintaNieve(p) {
     const hueco = fichaBody.querySelector('.nieve-hueco'); if (!hueco || !p) return;
     const m = await cargaNieve(); if (!m || S.active !== p.id) { hueco.innerHTML = ''; return; }
@@ -1811,8 +1838,11 @@ async function boot() {
       else if (f <= 0.12) txt += ' ' + t('Tampoco hay nieve alrededor.');
     }
     // espesor en la cima hoy (modelo de Open-Meteo y balance de 14 días, el mismo que el del tiempo de la ficha): el satélite ve si hay nieve, no cuánta
-    const mt = meteoCache.get(p.id), cm = mt?.n ? nieveSuelo(mt.n, new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' })) : null;
-    if (cm != null) txt += ' ' + (cm >= 3 ? t('Espesor calculado en la cima: unos {c} cm (modelo meteorológico, orientativo: el viento la acumula en unos sitios y la barre en otros).', { c: cm < 20 ? Math.round(cm) : Math.round(cm / 5) * 5 }) : t('El modelo meteorológico no calcula nieve acumulada en la cima.'));
+    const cerca = estacionesCerca(p, await cargaEstaciones()), fac = factorNieve(cerca); if (S.active !== p.id) return;
+    const mt = meteoCache.get(p.id), cm = corrige(mt?.n ? nieveSuelo(mt.n, new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' })) : null, fac);
+    if (cm != null) txt += ' ' + (cm >= 3 ? t(fac ? 'Espesor calculado en la cima: unos {c} cm (modelo meteorológico corregido con lo que miden las estaciones de nieve cercanas; orientativo: el viento la acumula en unos sitios y la barre en otros).' : 'Espesor calculado en la cima: unos {c} cm (modelo meteorológico, orientativo: el viento la acumula en unos sitios y la barre en otros).', { c: cm < 20 ? Math.round(cm) : Math.round(cm / 5) * 5 }) : t('El modelo meteorológico no calcula nieve acumulada en la cima.'));
+    const e0 = cerca[0];
+    if (e0) txt += ' ' + t('Medido {d} en la estación de nieve de {n} ({a} m, a {k} km): {c} cm.', { d: cuandoMedida(e0.fecha), n: e0.nombre, a: fmt(e0.alt), k: Math.round(e0.km), c: e0.cm });
     // por la ruta: el primer punto de la subida con nieve
     const ruta = rutasDe(p.id)[0]?.ruta?.puntos;
     if (ruta?.length && vistos.length) {
@@ -1825,7 +1855,7 @@ async function boot() {
     }
     hueco.innerHTML = `<h3>${t('Nieve ahora')}</h3><p>${txt}</p>
       <label class="meteo-mapa"><input type="checkbox" data-act="nieve-mapa"${nieveSat.on ? ' checked' : ''}><span>${t('Ver la nieve en el mapa')}</span></label>
-      <p class="ruta-credito">${t('Satélite Sentinel-2 de Copernicus: para cada punto, la última imagen sin nubes (la más reciente, del {f}). Ve si hay nieve, no cómo está: puede estar dura o helada; con nieve, crampones y piolet.', { f: fechaCorta(m.ultima) })}</p>`;
+      <p class="ruta-credito">${t('Satélite Sentinel-2 de Copernicus: para cada punto, la última imagen sin nubes (la más reciente, del {f}). Ve si hay nieve, no cómo está: puede estar dura o helada; con nieve, crampones y piolet.', { f: fechaCorta(m.ultima) })}</p>${e0 ? `<p class="ruta-credito">${t('Estaciones de nieve: {o}, datos provisionales.', { o: '<a href="https://www.saihebro.com/tiempo-real/mapa-telenivometros-TN1-pirineos" target="_blank" rel="noopener">SAIH Ebro (Confederación Hidrográfica del Ebro)</a>' })}</p>` : ''}`;
   }
 
   if (!SIN_APK) { $('#descarga-app').hidden = false; $('#descarga-minima').hidden = false; }   // enlace de la portada para bajar la app
