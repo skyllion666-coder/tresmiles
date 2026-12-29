@@ -4709,5 +4709,20 @@
    60500.0
   ],
   "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-montidinera-1/pico-de-montidinera.zip"
+ },
+ {
+  "id": "punta-bisaurin",
+  "cumbre": "punta-bisaurin",
+  "nombre": "Lizara y Bisaurín",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 186,
+  "version": 1,
+  "caja": [
+   -65500.0,
+   -3000.0,
+   -57500.0,
+   4000.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-bisaurin-1/punta-bisaurin.zip"
  }
 ]
