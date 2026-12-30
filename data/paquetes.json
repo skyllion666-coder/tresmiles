@@ -4799,5 +4799,20 @@
    15500.0
   ],
   "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-somola-baxa-1/pena-somola-baxa.zip"
+ },
+ {
+  "id": "punta-cuculo",
+  "cumbre": "punta-cuculo",
+  "nombre": "San Juan de la Peña",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 116,
+  "version": 1,
+  "caja": [
+   -68500.0,
+   27500.0,
+   -61500.0,
+   31000.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-cuculo-1/punta-cuculo.zip"
  }
 ]
