@@ -4784,5 +4784,20 @@
    -4500.0
   ],
   "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-forca-1/pena-forca.zip"
+ },
+ {
+  "id": "pena-somola-baxa",
+  "cumbre": "pena-somola-baxa",
+  "nombre": "Somola y la Ralla",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 174,
+  "version": 1,
+  "caja": [
+   -52500.0,
+   8000.0,
+   -44500.0,
+   15500.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-somola-baxa-1/pena-somola-baxa.zip"
  }
 ]
