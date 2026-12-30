@@ -4814,5 +4814,20 @@
    31000.0
   ],
   "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-cuculo-1/punta-cuculo.zip"
+ },
+ {
+  "id": "pena-oroel",
+  "cumbre": "pena-oroel",
+  "nombre": "Peña Oroel",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 24,
+  "version": 1,
+  "caja": [
+   -54000.0,
+   27000.0,
+   -52000.0,
+   29000.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-oroel-1/pena-oroel.zip"
  }
 ]
