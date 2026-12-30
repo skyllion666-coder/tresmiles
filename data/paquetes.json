@@ -4829,5 +4829,20 @@
    29000.0
   ],
   "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-oroel-1/pena-oroel.zip"
+ },
+ {
+  "id": "punta-comun",
+  "cumbre": "punta-comun",
+  "nombre": "Mallos de Agüero",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 104,
+  "version": 1,
+  "caja": [
+   -75000.0,
+   43000.0,
+   -70000.0,
+   49500.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-comun-1/punta-comun.zip"
  }
 ]
