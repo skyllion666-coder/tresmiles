@@ -4739,5 +4739,20 @@
    -8000.0
   ],
   "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-mesa-de-los-tres-reyes-1/mesa-de-los-tres-reyes.zip"
+ },
+ {
+  "id": "pico-de-aspe",
+  "cumbre": "pico-de-aspe",
+  "nombre": "Aspe y Borau",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 435,
+  "version": 1,
+  "caja": [
+   -58000.0,
+   -4500.0,
+   -50500.0,
+   11500.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-aspe-1/pico-de-aspe.zip"
  }
 ]
