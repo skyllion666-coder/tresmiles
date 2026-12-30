@@ -4754,5 +4754,20 @@
    11500.0
   ],
   "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pico-de-aspe-1/pico-de-aspe.zip"
+ },
+ {
+  "id": "castiello-dacher",
+  "cumbre": "castiello-dacher",
+  "nombre": "Castillo de Acher y Oza",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 200,
+  "version": 1,
+  "caja": [
+   -68500.0,
+   -8000.0,
+   -57500.0,
+   1000.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-castiello-dacher-1/castiello-dacher.zip"
  }
 ]
