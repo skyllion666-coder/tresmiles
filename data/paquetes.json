@@ -4769,5 +4769,20 @@
    1000.0
   ],
   "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-castiello-dacher-1/castiello-dacher.zip"
+ },
+ {
+  "id": "pena-forca",
+  "cumbre": "pena-forca",
+  "nombre": "Peña Forca y Alano (Zuriza)",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 219,
+  "version": 1,
+  "caja": [
+   -76000.0,
+   -10500.0,
+   -64500.0,
+   -4500.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pena-forca-1/pena-forca.zip"
  }
 ]
