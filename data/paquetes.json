@@ -4844,5 +4844,20 @@
    49500.0
   ],
   "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-comun-1/punta-comun.zip"
+ },
+ {
+  "id": "puxilibro",
+  "cumbre": "puxilibro",
+  "nombre": "Sierra de Loarre",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 237,
+  "version": 1,
+  "caja": [
+   -65000.0,
+   43000.0,
+   -56000.0,
+   52000.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-puxilibro-1/puxilibro.zip"
  }
 ]
