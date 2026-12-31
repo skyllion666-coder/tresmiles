@@ -4889,5 +4889,20 @@
    53000.0
   ],
   "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-pardina-o-lomaplana-1/tozal-de-la-pardina-o-lomaplana.zip"
+ },
+ {
+  "id": "zerro-larrain",
+  "cumbre": "zerro-larrain",
+  "nombre": "Gabardiella y Larraín",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 170,
+  "version": 1,
+  "caja": [
+   -58500.0,
+   28000.0,
+   -52000.0,
+   34000.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-larrain-1/zerro-larrain.zip"
  }
 ]
