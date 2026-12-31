@@ -4874,5 +4874,20 @@
    53000.0
   ],
   "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-caballera-1/caballera.zip"
+ },
+ {
+  "id": "tozal-de-la-pardina-o-lomaplana",
+  "cumbre": "tozal-de-la-pardina-o-lomaplana",
+  "nombre": "Tozal de la Pardina y Postillero",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 223,
+  "version": 1,
+  "caja": [
+   -57000.0,
+   44000.0,
+   -51000.0,
+   53000.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-tozal-de-la-pardina-o-lomaplana-1/tozal-de-la-pardina-o-lomaplana.zip"
  }
 ]
