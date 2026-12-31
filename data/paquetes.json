@@ -4934,5 +4934,20 @@
    31000.0
   ],
   "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pomardan-1/pomardan.zip"
+ },
+ {
+  "id": "pic-rouge",
+  "cumbre": "pic-rouge",
+  "nombre": "Pic Rouge",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 78,
+  "version": 1,
+  "caja": [
+   -62000.0,
+   -10000.0,
+   -59000.0,
+   -7000.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pic-rouge-1/pic-rouge.zip"
  }
 ]
