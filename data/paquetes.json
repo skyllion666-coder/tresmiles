@@ -4949,5 +4949,20 @@
    -7000.0
   ],
   "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-pic-rouge-1/pic-rouge.zip"
+ },
+ {
+  "id": "cerro-del-tito",
+  "cumbre": "cerro-del-tito",
+  "nombre": "Cerro del Tito, Pinar y Quizans",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m (0,5 m en la parte francesa) y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 92,
+  "version": 1,
+  "caja": [
+   -10500.0,
+   61500.0,
+   -6500.0,
+   65500.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-cerro-del-tito-1/cerro-del-tito.zip"
  }
 ]
