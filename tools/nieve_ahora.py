@@ -8,7 +8,7 @@ Se lee a 20 m (resolución propia de las bandas SCL y SWIR) en una rejilla FINA 
                             el mapa los carga cerca de la cámara (js/terrain.js) y lejos usa la imagen general
 Salida general (rejilla en lon/lat como data/terrain/meta.json, 1,5 veces más gruesa: ~34 × 46 m; la media de 3 × 3 celdas finas):
   data/nieve/nieve.png  R = fracción de nieve (0–250), G = 255 si se ha visto el suelo (sin nubes) en esos días, B = antigüedad de la observación en días
-  data/nieve/nieve.json {fecha (la más reciente), desde (la más antigua usada), visto (%), caja [oeste, sur, este, norte], ancho, alto, escenas}
+  data/nieve/nieve.json {fecha (la más reciente), hecho (el día del cálculo: la B de nieve.png cuenta los días desde él), desde (la más antigua usada), visto (%), caja [oeste, sur, este, norte], ancho, alto, escenas}
 Uso: ~/.venvs/lidar/bin/python tools/nieve_ahora.py [días=20]   (tools/nieve_ahora.sh lo ejecuta cada día y publica si hay imagen nueva)"""
 import json, os, sys, urllib.request, warnings, datetime as dt
 import numpy as np, rasterio
@@ -169,7 +169,7 @@ fechas = sorted(u['fecha'] for u in usadas)
 pordia = {}
 for u in usadas: pordia[u['fecha']] = pordia.get(u['fecha'], 0) + u['px']
 principal = max(pordia, key=pordia.get)
-json.dump({'fecha': principal, 'ultima': fechas[-1], 'desde': fechas[0], 'visto': round(float(visto.mean()) * 100, 1),
+json.dump({'fecha': principal, 'ultima': fechas[-1], 'hecho': hoy.date().isoformat(), 'desde': fechas[0], 'visto': round(float(visto.mean()) * 100, 1),
            'caja': [round(oeste, 7), round(sur, 7), round(este, 7), round(norte, 7)], 'ancho': W, 'alto': H,
            'escenas': usadas, 'finos': finos, 'estimado': round(float(estimado.mean()) * 100, 1), 'cotas': {k: {str(o): ([str(x) for x in v] if o == 'fondo' else None if v is None else int(v)) for o, v in d.items()} for k, d in cotas.items()}, 'fuente': 'Copernicus Sentinel-2 (ESA), procesado por Tresmiles'},
           open(os.path.join(OUT, 'nieve.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
