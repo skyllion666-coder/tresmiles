@@ -4904,5 +4904,20 @@
    34000.0
   ],
   "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-zerro-larrain-1/zerro-larrain.zip"
+ },
+ {
+  "id": "punta-solaniella",
+  "cumbre": "punta-solaniella",
+  "nombre": "Solaniella y Casterella",
+  "detalle": "Todas sus rutas. Relieve LiDAR de 1 m y ortofoto de 25 cm · mapa IGN sin cobertura",
+  "mb": 98,
+  "version": 1,
+  "caja": [
+   -75500.0,
+   40500.0,
+   -71000.0,
+   44500.0
+  ],
+  "url": "https://github.com/skyllion666-coder/tresmiles/releases/download/paquete-punta-solaniella-1/punta-solaniella.zip"
  }
 ]
